@@ -37,3 +37,9 @@ npm.cmd run test:project-intent
 ```
 
 The database test creates and removes its own isolated fixture. It checks concurrent/duplicate acceptance, ownership, projections, locks, restoration, clarification, cancellation, provider-failure presentation, attachment integrity, failed imports and transaction rollback. Regular tests require no database credentials. Real engineering solvers and evaluated retrieval remain future work. These instructions supersede the README's earlier browser-only saving, repeated-floor and authentication notes.
+
+## Workspace interface checks
+
+The workspace now has scoped layout styles, a compact project sidebar, explicit 2D/3D controls, a bounded scrolling inspector and a brief dialog. Inputs display clean dimensions while preserving untouched model precision. Read-only comparisons remain non-interactive, and plan targets support keyboard selection. Connection errors offer recovery without discarding the accepted drawing; slower responses from previously selected projects cannot replace the current view.
+
+`npm.cmd run test:workspace` renders 452 plan/inspector/brief states with the real components. `node scripts/render-workspace-preview.mjs` creates an offline visual fixture under ignored `data/ui-preview`, with synthetic template geometry and no credentials or saved customer project. Isolated headless screenshots can verify that fixture's layout; this does not replace interactive checks of the running application.

@@ -1,4 +1,5 @@
 import { colors, type Brief, type Proposal } from '../model';
+import type { KeyboardEvent } from 'react';
 
 function linesFor(name:string,width:number){
  const limit=Math.max(8,Math.floor(width/.24)),words=name.split(/\s+/),lines:string[]=[];
@@ -7,7 +8,7 @@ function linesFor(name:string,width:number){
 }
 export default function PlanDrawing({drawing,brief,selected=[],pick,zoom=1}:{drawing:Proposal;brief:Brief;selected?:string[];pick?:(id:string,multiple:boolean)=>void;zoom?:number}){
  const width=(brief.width+1.2)/zoom,height=(brief.depth+1.2)/zoom;
- const keyPick=(event:React.KeyboardEvent,id:string)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();pick?.(id,event.shiftKey||event.ctrlKey||event.metaKey);}};
+ const keyPick=(event:KeyboardEvent,id:string)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();pick?.(id,event.shiftKey||event.ctrlKey||event.metaKey);}};
  return <svg className="workspace-plan-svg" viewBox={`${brief.width/2-width/2} ${brief.depth/2-height/2} ${width} ${height}`} role="group" aria-label={pick?'Interactive floor plan':'Floor plan comparison'}>
   <rect width={brief.width} height={brief.depth} rx=".02" fill="#fbfaf5" stroke="#b5bdae" strokeWidth=".045"/>
   <rect x={brief.side} y={brief.rear} width={brief.width-2*brief.side} height={brief.depth-brief.front-brief.rear} fill="none" stroke="#bcc6b3" strokeWidth=".035" strokeDasharray=".16 .14"/>

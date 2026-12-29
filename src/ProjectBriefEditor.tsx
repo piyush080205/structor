@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { buildingTypes } from './model';
 import type { BuildingModelV2 } from './buildingModel';
 
-export default function ProjectBriefEditor({model,floorId,selectedIds,propose}:{model:BuildingModelV2;floorId:string;selectedIds:string[];propose:(operations:unknown[])=>void}){
+export default function ProjectBriefEditor({model,floorId,selectedIds,propose,expanded=false}:{model:BuildingModelV2;floorId:string;selectedIds:string[];propose:(operations:unknown[])=>void;expanded?:boolean}){
  const brief=model.brief;
  const editable=['name','use','width','depth','front','rear','side','roadWidth','budget','rate','orientation','access','preferences','prompt'] as const;
  const initial=Object.fromEntries(editable.map(key=>[key,key in brief?brief[key as keyof typeof brief]:model.briefValues[key]?.value??null]));
@@ -10,10 +10,10 @@ export default function ProjectBriefEditor({model,floorId,selectedIds,propose}:{
  const names:Record<string,string>={name:'Project name',use:'Building use',width:'Plot width (m)',depth:'Plot depth (m)',front:'Front clearance (m)',rear:'Rear clearance (m)',side:'Side clearance (m)',roadWidth:'Road width (m)',budget:'Budget (INR)',rate:'Indicative rate (INR/m²)',orientation:'Orientation',access:'Site access',preferences:'Preferences',prompt:'Room and use requirements'};
  const field=(key:typeof editable[number])=><label key={key}>{names[key]}{key==='use'?<select value={String(values[key])} onChange={e=>setValues({...values,[key]:e.target.value})}>{buildingTypes.map(use=><option key={use}>{use}</option>)}</select>:<input type={typeof initial[key]==='number'?'number':'text'} value={values[key]===null?'':String(values[key])} onChange={e=>setValues({...values,[key]:typeof initial[key]==='number'?e.target.valueAsNumber:e.target.value===''&&!(key in brief)?null:e.target.value})}/>}<small>{model.briefValues[key]?.status??'unknown'}</small></label>;
  const floorName=(id:string|null)=>id?model.designs.flatMap(d=>d.floors.map(f=>({id:f.id,name:`${d.title} · ${f.name}`}))).find(f=>f.id===id)?.name??'Unknown floor':'All designs';
- return <details><summary>Edit brief and requirements</summary>
-  <h3>Site and access</h3>{(['width','depth','front','rear','side','roadWidth','orientation','access'] as const).map(field)}
-  <h3>Building and floors</h3>{(['name','use'] as const).map(field)}<p>{brief.floors} independently editable floors. Adding or removing floors requires a new design alternative.</p>
-  <h3>Budget and preferences</h3>{(['budget','rate','preferences','prompt'] as const).map(field)}
+ return <details open={expanded||undefined}><summary>Edit brief and requirements</summary>
+  <h3>Site and access</h3><div className="brief-field-grid">{(['width','depth','front','rear','side','roadWidth','orientation','access'] as const).map(field)}</div>
+  <h3>Building and floors</h3><div className="brief-field-grid">{(['name','use'] as const).map(field)}</div><p>{brief.floors} independently editable floors. Adding or removing floors requires a new design alternative.</p>
+  <h3>Budget and preferences</h3><div className="brief-field-grid">{(['budget','rate','preferences','prompt'] as const).map(field)}</div>
   <button onClick={()=>{const changed=Object.fromEntries(Object.entries(values).filter(([key,value])=>value!==initial[key]));if(Object.keys(changed).length)propose([{kind:'brief',values:changed}]);}}>Preview brief changes</button>
   <p className="muted">Site and use changes retain your layout and must pass the same geometry checks. Clearances remain user assumptions.</p>
   <h3>Required rooms and desired areas</h3>

@@ -18,7 +18,8 @@
     "db:check": "node --env-file-if-exists=.env scripts/database.ts",
     "db:migrate": "node --env-file-if-exists=.env scripts/database.ts --migrate",
     "test:database": "node scripts/test-database.mjs",
-    "test:project-intent": "node --env-file-if-exists=.env scripts/smoke-project-intent.ts"
+    "test:project-intent": "node --env-file-if-exists=.env scripts/smoke-project-intent.ts",
+    "test:workspace": "node scripts/check-workspace-ui.mjs"
   },
   "dependencies": {
     "pg": "8.23.1",
