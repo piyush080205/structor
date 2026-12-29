@@ -1,0 +1,291 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "House",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "comfort",
+    "title": "Balanced living",
+    "priority": "comfort",
+    "revision": 1,
+    "rooms": [
+      {
+        "id": "comfort-room-0",
+        "name": "Living & dining",
+        "kind": "living",
+        "x": 2.04,
+        "y": 2,
+        "w": 4.71,
+        "h": 5.45
+      },
+      {
+        "id": "comfort-room-1",
+        "name": "Bedroom 1",
+        "kind": "living",
+        "x": 8.25,
+        "y": 2,
+        "w": 4.71,
+        "h": 5.45
+      },
+      {
+        "id": "comfort-room-2",
+        "name": "Bedroom 2",
+        "kind": "bed",
+        "x": 2.04,
+        "y": 7.45,
+        "w": 4.71,
+        "h": 5.45
+      },
+      {
+        "id": "comfort-room-3",
+        "name": "Bedroom 3",
+        "kind": "bed",
+        "x": 8.25,
+        "y": 7.45,
+        "w": 4.71,
+        "h": 5.45
+      },
+      {
+        "id": "comfort-room-4",
+        "name": "Kitchen",
+        "kind": "wet",
+        "x": 2.04,
+        "y": 12.9,
+        "w": 4.71,
+        "h": 5.4399999999999995
+      },
+      {
+        "id": "comfort-room-5",
+        "name": "Bath",
+        "kind": "wet",
+        "x": 8.25,
+        "y": 12.9,
+        "w": 4.71,
+        "h": 5.4399999999999995
+      },
+      {
+        "id": "comfort-hall",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 6.75,
+        "y": 2,
+        "w": 1.5,
+        "h": 16.34
+      }
+    ],
+    "walls": [
+      {
+        "id": "comfort-south",
+        "x": 2.04,
+        "y": 2,
+        "length": 10.92,
+        "vertical": false
+      },
+      {
+        "id": "comfort-north",
+        "x": 2.04,
+        "y": 18.34,
+        "length": 10.92,
+        "vertical": false
+      },
+      {
+        "id": "comfort-west",
+        "x": 2.04,
+        "y": 2,
+        "length": 16.34,
+        "vertical": true
+      },
+      {
+        "id": "comfort-east",
+        "x": 12.96,
+        "y": 2,
+        "length": 16.34,
+        "vertical": true
+      },
+      {
+        "id": "comfort-hall-l",
+        "x": 6.75,
+        "y": 2,
+        "length": 16.34,
+        "vertical": true
+      },
+      {
+        "id": "comfort-hall-r",
+        "x": 8.25,
+        "y": 2,
+        "length": 16.34,
+        "vertical": true
+      },
+      {
+        "id": "comfort-partition-l1",
+        "x": 2.04,
+        "y": 7.45,
+        "length": 4.71,
+        "vertical": false
+      },
+      {
+        "id": "comfort-partition-r1",
+        "x": 8.25,
+        "y": 7.45,
+        "length": 4.71,
+        "vertical": false
+      },
+      {
+        "id": "comfort-partition-l2",
+        "x": 2.04,
+        "y": 12.9,
+        "length": 4.71,
+        "vertical": false
+      },
+      {
+        "id": "comfort-partition-r2",
+        "x": 8.25,
+        "y": 12.9,
+        "length": 4.71,
+        "vertical": false
+      }
+    ],
+    "openings": [
+      {
+        "id": "comfort-entry",
+        "wallId": "comfort-north",
+        "offset": 4.71,
+        "width": 1.2,
+        "kind": "door"
+      },
+      {
+        "id": "comfort-window",
+        "wallId": "comfort-west",
+        "offset": 1,
+        "width": 1.5,
+        "kind": "window"
+      }
+    ]
+  },
+  "derived": {
+    "area": 178.43,
+    "total": 356.87,
+    "coverage": 49.56,
+    "far": 0.99,
+    "people": 15,
+    "wet": 4,
+    "water": 2025,
+    "load": 16.06,
+    "cooling": 11.9,
+    "base": 8564880,
+    "cost": 9421368,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 4453737.6
+      },
+      {
+        "label": "Finishes",
+        "value": 1884273.6
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 770839.2
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 599541.6
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 513892.8
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 342595.2
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 4
+      },
+      {
+        "label": "Structure",
+        "start": 6,
+        "duration": 7
+      },
+      {
+        "label": "Envelope & services",
+        "start": 13,
+        "duration": 5
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 18,
+        "duration": 5
+      }
+    ],
+    "weeks": 23,
+    "wallLength": 212.08,
+    "openingArea": 8.64
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Circulation is reserved schematically. Door connectivity, stair flights, risers, headroom and multi-floor escape have not been verified."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

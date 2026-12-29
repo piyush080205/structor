@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "sourceType": "original-parameterized-templates",
+  "units": "metres",
+  "catalog": [
+    {
+      "id": "side-spine",
+      "title": "Side-corridor home",
+      "commercialTitle": "Side-corridor workspace",
+      "uses": [
+        "House",
+        "Apartments",
+        "Office",
+        "Shops"
+      ],
+      "description": "Rooms arranged beside a continuous side circulation strip.",
+      "minWidth": 8,
+      "minDepth": 8,
+      "referenceIds": [
+        "simple-house"
+      ]
+    },
+    {
+      "id": "front-living",
+      "title": "Front living / private rear",
+      "commercialTitle": "Front reception / private rear",
+      "uses": [
+        "House",
+        "Apartments"
+      ],
+      "description": "A full-width public room faces the road, with private rooms behind.",
+      "minWidth": 8,
+      "minDepth": 9,
+      "referenceIds": [
+        "sample-home"
+      ]
+    },
+    {
+      "id": "courtyard",
+      "title": "Courtyard house",
+      "commercialTitle": "Courtyard workplace",
+      "uses": [
+        "House",
+        "Apartments",
+        "Office",
+        "Shops"
+      ],
+      "description": "Built wings enclose an open central court; the court is excluded from room area.",
+      "minWidth": 9,
+      "minDepth": 10,
+      "referenceIds": [
+        "courtyard-layout"
+      ]
+    },
+    {
+      "id": "l-wing",
+      "title": "L-wing garden home",
+      "commercialTitle": "L-wing workspace",
+      "uses": [
+        "House",
+        "Apartments",
+        "Office",
+        "Shops"
+      ],
+      "description": "Two connected wings leave an open garden or forecourt beside the building.",
+      "minWidth": 8,
+      "minDepth": 9,
+      "referenceIds": [
+        "sample-home"
+      ]
+    },
+    {
+      "id": "twin-unit",
+      "title": "Twin-unit apartments",
+      "commercialTitle": "Twin-unit apartments",
+      "uses": [
+        "House",
+        "Apartments"
+      ],
+      "description": "Two compact dwelling zones share a central circulation reserve.",
+      "minWidth": 10,
+      "minDepth": 10,
+      "referenceIds": [
+        "riverside-apartments"
+      ]
+    },
+    {
+      "id": "open-plan",
+      "title": "Open-plan workspace",
+      "commercialTitle": "Open-plan office",
+      "uses": [
+        "Office",
+        "Shops"
+      ],
+      "description": "A large flexible work area and reception share a rear service band.",
+      "minWidth": 8,
+      "minDepth": 8,
+      "referenceIds": [
+        "office-landscape"
+      ]
+    },
+    {
+      "id": "cellular",
+      "title": "Cellular workspace",
+      "commercialTitle": "Cellular office",
+      "uses": [
+        "Office"
+      ],
+      "description": "Enclosed work rooms open from a cross-circulation band.",
+      "minWidth": 8,
+      "minDepth": 9,
+      "referenceIds": [
+        "office-landscape"
+      ]
+    },
+    {
+      "id": "retail-frontage",
+      "title": "Retail frontage",
+      "commercialTitle": "Retail frontage and stock",
+      "uses": [
+        "Shops"
+      ],
+      "description": "Two road-facing retail zones with storage and wet services behind.",
+      "minWidth": 8,
+      "minDepth": 8,
+      "referenceIds": []
+    }
+  ],
+  "sourceManifest": "sources.json",
+  "note": "Normalized layouts are original code in src/designLibrary.ts. External source images are research references and are not traced."
+}

@@ -1,0 +1,526 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Office",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "courtyard",
+    "title": "Courtyard workplace",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "courtyard",
+    "referenceIds": [
+      "courtyard-layout"
+    ],
+    "rooms": [
+      {
+        "id": "courtyard-room-0",
+        "name": "Reception",
+        "kind": "work",
+        "x": 1.7400000000000002,
+        "y": 16.592,
+        "w": 7.4879999999999995,
+        "h": 3.6479999999999997
+      },
+      {
+        "id": "courtyard-room-1",
+        "name": "Pantry",
+        "kind": "wet",
+        "x": 9.228,
+        "y": 16.592,
+        "w": 4.032,
+        "h": 3.6479999999999997
+      },
+      {
+        "id": "courtyard-room-2",
+        "name": "Work area",
+        "kind": "work",
+        "x": 1.7400000000000002,
+        "y": 5.648,
+        "w": 3.456,
+        "h": 5.4719999999999995
+      },
+      {
+        "id": "courtyard-room-3",
+        "name": "Meeting room",
+        "kind": "work",
+        "x": 1.7400000000000002,
+        "y": 11.12,
+        "w": 3.456,
+        "h": 5.4719999999999995
+      },
+      {
+        "id": "courtyard-room-4",
+        "name": "Office",
+        "kind": "work",
+        "x": 9.804,
+        "y": 5.648,
+        "w": 3.456,
+        "h": 7.295999999999999
+      },
+      {
+        "id": "courtyard-room-5",
+        "name": "Toilet",
+        "kind": "wet",
+        "x": 9.804,
+        "y": 12.943999999999999,
+        "w": 3.456,
+        "h": 3.6479999999999997
+      },
+      {
+        "id": "courtyard-room-6",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 1.7400000000000002,
+        "y": 2,
+        "w": 11.52,
+        "h": 3.6479999999999997
+      }
+    ],
+    "walls": [
+      {
+        "id": "courtyard-wall-0",
+        "x": 1.7400000000000002,
+        "y": 2,
+        "length": 3.6479999999999997,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-1",
+        "x": 1.7400000000000002,
+        "y": 5.648,
+        "length": 5.4719999999999995,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-2",
+        "x": 1.7400000000000002,
+        "y": 11.12,
+        "length": 5.4719999999999995,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-3",
+        "x": 1.7400000000000002,
+        "y": 16.592,
+        "length": 3.6479999999999997,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-4",
+        "x": 9.228,
+        "y": 16.592,
+        "length": 3.6479999999999997,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-5",
+        "x": 1.74,
+        "y": 16.592,
+        "length": 3.4559999999999995,
+        "vertical": false
+      },
+      {
+        "id": "courtyard-wall-6",
+        "x": 5.196,
+        "y": 16.592,
+        "length": 4.032,
+        "vertical": false
+      },
+      {
+        "id": "courtyard-wall-7",
+        "x": 9.228,
+        "y": 16.592,
+        "length": 0.5760000000000005,
+        "vertical": false
+      },
+      {
+        "id": "courtyard-wall-8",
+        "x": 9.804,
+        "y": 16.592,
+        "length": 3.4559999999999995,
+        "vertical": false
+      },
+      {
+        "id": "courtyard-wall-9",
+        "x": 1.74,
+        "y": 20.24,
+        "length": 7.4879999999999995,
+        "vertical": false
+      },
+      {
+        "id": "courtyard-wall-10",
+        "x": 9.228,
+        "y": 20.24,
+        "length": 4.032,
+        "vertical": false
+      },
+      {
+        "id": "courtyard-wall-11",
+        "x": 13.26,
+        "y": 2,
+        "length": 3.6479999999999997,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-12",
+        "x": 13.26,
+        "y": 5.648,
+        "length": 7.296000000000001,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-13",
+        "x": 13.26,
+        "y": 12.944,
+        "length": 3.647999999999998,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-14",
+        "x": 13.26,
+        "y": 16.592,
+        "length": 3.6479999999999997,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-15",
+        "x": 5.196,
+        "y": 5.648,
+        "length": 5.4719999999999995,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-16",
+        "x": 5.196,
+        "y": 11.12,
+        "length": 5.4719999999999995,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-17",
+        "x": 1.74,
+        "y": 5.648,
+        "length": 3.4559999999999995,
+        "vertical": false
+      },
+      {
+        "id": "courtyard-wall-18",
+        "x": 5.196,
+        "y": 5.648,
+        "length": 4.6080000000000005,
+        "vertical": false
+      },
+      {
+        "id": "courtyard-wall-19",
+        "x": 9.804,
+        "y": 5.648,
+        "length": 3.4559999999999995,
+        "vertical": false
+      },
+      {
+        "id": "courtyard-wall-20",
+        "x": 1.74,
+        "y": 11.12,
+        "length": 3.4559999999999995,
+        "vertical": false
+      },
+      {
+        "id": "courtyard-wall-21",
+        "x": 9.804,
+        "y": 5.648,
+        "length": 7.296000000000001,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-22",
+        "x": 9.804,
+        "y": 12.944,
+        "length": 3.647999999999998,
+        "vertical": true
+      },
+      {
+        "id": "courtyard-wall-23",
+        "x": 9.804,
+        "y": 12.943999999999999,
+        "length": 3.4559999999999995,
+        "vertical": false
+      },
+      {
+        "id": "courtyard-wall-24",
+        "x": 1.74,
+        "y": 2,
+        "length": 11.52,
+        "vertical": false
+      }
+    ],
+    "openings": [
+      {
+        "id": "courtyard-window-0",
+        "wallId": "courtyard-wall-0",
+        "offset": 1.3239999999999998,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-window-1",
+        "wallId": "courtyard-wall-1",
+        "offset": 2.2359999999999998,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-window-2",
+        "wallId": "courtyard-wall-2",
+        "offset": 2.2359999999999998,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-window-3",
+        "wallId": "courtyard-wall-3",
+        "offset": 1.3239999999999998,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-door-4",
+        "wallId": "courtyard-wall-4",
+        "offset": 1.3739999999999999,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "courtyard-door-5",
+        "wallId": "courtyard-wall-5",
+        "offset": 1.2779999999999998,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "courtyard-door-6",
+        "wallId": "courtyard-wall-8",
+        "offset": 1.2779999999999998,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "courtyard-door-7",
+        "wallId": "courtyard-wall-9",
+        "offset": 3.2939999999999996,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "courtyard-window-8",
+        "wallId": "courtyard-wall-11",
+        "offset": 1.3239999999999998,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-window-9",
+        "wallId": "courtyard-wall-12",
+        "offset": 3.1480000000000006,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-window-10",
+        "wallId": "courtyard-wall-13",
+        "offset": 1.323999999999999,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-window-11",
+        "wallId": "courtyard-wall-14",
+        "offset": 1.3239999999999998,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-window-12",
+        "wallId": "courtyard-wall-15",
+        "offset": 2.2359999999999998,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-window-13",
+        "wallId": "courtyard-wall-16",
+        "offset": 2.2359999999999998,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-door-14",
+        "wallId": "courtyard-wall-17",
+        "offset": 1.2779999999999998,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "courtyard-door-15",
+        "wallId": "courtyard-wall-19",
+        "offset": 1.2779999999999998,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "courtyard-door-16",
+        "wallId": "courtyard-wall-20",
+        "offset": 1.2779999999999998,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "courtyard-window-17",
+        "wallId": "courtyard-wall-21",
+        "offset": 3.1480000000000006,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-window-18",
+        "wallId": "courtyard-wall-22",
+        "offset": 1.323999999999999,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "courtyard-door-19",
+        "wallId": "courtyard-wall-23",
+        "offset": 1.2779999999999998,
+        "width": 0.9,
+        "kind": "door"
+      }
+    ]
+  },
+  "derived": {
+    "area": 159.69,
+    "total": 319.39,
+    "coverage": 44.36,
+    "far": 0.89,
+    "people": 32,
+    "wet": 4,
+    "water": 1440,
+    "load": 25.55,
+    "cooling": 10.65,
+    "base": 7665360,
+    "cost": 8431896,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 3985987.2
+      },
+      {
+        "label": "Finishes",
+        "value": 1686379.2
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 689882.4
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 536575.2
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 459921.6
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 306614.4
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 4
+      },
+      {
+        "label": "Structure",
+        "start": 6,
+        "duration": 7
+      },
+      {
+        "label": "Envelope & services",
+        "start": 13,
+        "duration": 5
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 18,
+        "duration": 5
+      }
+    ],
+    "weeks": 23,
+    "wallLength": 230.02,
+    "openingArea": 59.04
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Circulation is reserved schematically. Door connectivity, stair flights, risers, headroom and multi-floor escape have not been verified."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

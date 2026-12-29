@@ -1,0 +1,291 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Shops",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "space",
+    "title": "Space maximizer",
+    "priority": "space",
+    "revision": 1,
+    "rooms": [
+      {
+        "id": "space-room-0",
+        "name": "Reception",
+        "kind": "work",
+        "x": 1.5,
+        "y": 2,
+        "w": 6.3,
+        "h": 6.02
+      },
+      {
+        "id": "space-room-1",
+        "name": "Work area",
+        "kind": "work",
+        "x": 9.3,
+        "y": 2,
+        "w": 4.2,
+        "h": 6.02
+      },
+      {
+        "id": "space-room-2",
+        "name": "Meeting room",
+        "kind": "work",
+        "x": 1.5,
+        "y": 8.02,
+        "w": 6.3,
+        "h": 6.02
+      },
+      {
+        "id": "space-room-3",
+        "name": "Office",
+        "kind": "work",
+        "x": 9.3,
+        "y": 8.02,
+        "w": 4.2,
+        "h": 6.02
+      },
+      {
+        "id": "space-room-4",
+        "name": "Pantry",
+        "kind": "wet",
+        "x": 1.5,
+        "y": 14.04,
+        "w": 6.3,
+        "h": 6.010000000000002
+      },
+      {
+        "id": "space-room-5",
+        "name": "Toilet",
+        "kind": "wet",
+        "x": 9.3,
+        "y": 14.04,
+        "w": 4.2,
+        "h": 6.010000000000002
+      },
+      {
+        "id": "space-hall",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 7.8,
+        "y": 2,
+        "w": 1.5,
+        "h": 18.05
+      }
+    ],
+    "walls": [
+      {
+        "id": "space-south",
+        "x": 1.5,
+        "y": 2,
+        "length": 12,
+        "vertical": false
+      },
+      {
+        "id": "space-north",
+        "x": 1.5,
+        "y": 20.05,
+        "length": 12,
+        "vertical": false
+      },
+      {
+        "id": "space-west",
+        "x": 1.5,
+        "y": 2,
+        "length": 18.05,
+        "vertical": true
+      },
+      {
+        "id": "space-east",
+        "x": 13.5,
+        "y": 2,
+        "length": 18.05,
+        "vertical": true
+      },
+      {
+        "id": "space-hall-l",
+        "x": 7.8,
+        "y": 2,
+        "length": 18.05,
+        "vertical": true
+      },
+      {
+        "id": "space-hall-r",
+        "x": 9.3,
+        "y": 2,
+        "length": 18.05,
+        "vertical": true
+      },
+      {
+        "id": "space-partition-l1",
+        "x": 1.5,
+        "y": 8.02,
+        "length": 6.3,
+        "vertical": false
+      },
+      {
+        "id": "space-partition-r1",
+        "x": 9.3,
+        "y": 8.02,
+        "length": 4.2,
+        "vertical": false
+      },
+      {
+        "id": "space-partition-l2",
+        "x": 1.5,
+        "y": 14.04,
+        "length": 6.3,
+        "vertical": false
+      },
+      {
+        "id": "space-partition-r2",
+        "x": 9.3,
+        "y": 14.04,
+        "length": 4.2,
+        "vertical": false
+      }
+    ],
+    "openings": [
+      {
+        "id": "space-entry",
+        "wallId": "space-north",
+        "offset": 6.3,
+        "width": 1.2,
+        "kind": "door"
+      },
+      {
+        "id": "space-window",
+        "wallId": "space-west",
+        "offset": 1,
+        "width": 1.5,
+        "kind": "window"
+      }
+    ]
+  },
+  "derived": {
+    "area": 216.6,
+    "total": 433.2,
+    "coverage": 60.17,
+    "far": 1.2,
+    "people": 44,
+    "wet": 4,
+    "water": 1980,
+    "load": 34.66,
+    "cooling": 14.44,
+    "base": 10396800,
+    "cost": 11436480,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 5406336
+      },
+      {
+        "label": "Finishes",
+        "value": 2287296
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 935712
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 727776
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 623808
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 415872
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 5
+      },
+      {
+        "label": "Structure",
+        "start": 7,
+        "duration": 8
+      },
+      {
+        "label": "Envelope & services",
+        "start": 15,
+        "duration": 6
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 21,
+        "duration": 6
+      }
+    ],
+    "weeks": 27,
+    "wallLength": 234.4,
+    "openingArea": 8.64
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Circulation is reserved schematically. Door connectivity, stair flights, risers, headroom and multi-floor escape have not been verified."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

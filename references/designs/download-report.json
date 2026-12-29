@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-28T22:00:12.174Z",
+  "results": [
+    {
+      "id": "simple-house",
+      "status": "failed",
+      "reason": "Outbound network access blocked (EACCES). Run from a regular local terminal with network access."
+    },
+    {
+      "id": "sample-home",
+      "status": "not-attempted",
+      "reason": "Outbound access was blocked."
+    },
+    {
+      "id": "courtyard-layout",
+      "status": "not-attempted",
+      "reason": "Outbound access was blocked."
+    },
+    {
+      "id": "office-landscape",
+      "status": "not-attempted",
+      "reason": "Outbound access was blocked."
+    },
+    {
+      "id": "riverside-apartments",
+      "status": "not-attempted",
+      "reason": "Outbound access was blocked."
+    }
+  ]
+}

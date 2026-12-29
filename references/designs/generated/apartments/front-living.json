@@ -1,0 +1,498 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Apartments",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "front-living",
+    "title": "Front living / private rear",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "front-living",
+    "referenceIds": [
+      "sample-home"
+    ],
+    "rooms": [
+      {
+        "id": "front-living-room-0",
+        "name": "Living & dining",
+        "kind": "living",
+        "x": 1.7400000000000002,
+        "y": 13.703999999999999,
+        "w": 11.52,
+        "h": 5.015999999999999
+      },
+      {
+        "id": "front-living-room-1",
+        "name": "Bedroom 1",
+        "kind": "bed",
+        "x": 1.7400000000000002,
+        "y": 2,
+        "w": 5.76,
+        "h": 5.851999999999999
+      },
+      {
+        "id": "front-living-room-2",
+        "name": "Bedroom 2",
+        "kind": "bed",
+        "x": 7.5,
+        "y": 2,
+        "w": 5.76,
+        "h": 5.851999999999999
+      },
+      {
+        "id": "front-living-room-3",
+        "name": "Bedroom 3",
+        "kind": "bed",
+        "x": 1.7400000000000002,
+        "y": 7.851999999999999,
+        "w": 4.608,
+        "h": 3.344
+      },
+      {
+        "id": "front-living-room-4",
+        "name": "Kitchen",
+        "kind": "wet",
+        "x": 6.348,
+        "y": 7.851999999999999,
+        "w": 4.032,
+        "h": 3.344
+      },
+      {
+        "id": "front-living-room-5",
+        "name": "Bath",
+        "kind": "wet",
+        "x": 10.38,
+        "y": 7.851999999999999,
+        "w": 2.88,
+        "h": 3.344
+      },
+      {
+        "id": "front-living-room-6",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 1.7400000000000002,
+        "y": 11.196,
+        "w": 11.52,
+        "h": 2.5079999999999996
+      }
+    ],
+    "walls": [
+      {
+        "id": "front-living-wall-0",
+        "x": 1.7400000000000002,
+        "y": 2,
+        "length": 5.852,
+        "vertical": true
+      },
+      {
+        "id": "front-living-wall-1",
+        "x": 1.7400000000000002,
+        "y": 7.852,
+        "length": 3.3439999999999994,
+        "vertical": true
+      },
+      {
+        "id": "front-living-wall-2",
+        "x": 1.7400000000000002,
+        "y": 11.196,
+        "length": 2.508000000000001,
+        "vertical": true
+      },
+      {
+        "id": "front-living-wall-3",
+        "x": 1.7400000000000002,
+        "y": 13.704,
+        "length": 5.015999999999998,
+        "vertical": true
+      },
+      {
+        "id": "front-living-wall-4",
+        "x": 13.26,
+        "y": 2,
+        "length": 5.852,
+        "vertical": true
+      },
+      {
+        "id": "front-living-wall-5",
+        "x": 13.26,
+        "y": 7.852,
+        "length": 3.3439999999999994,
+        "vertical": true
+      },
+      {
+        "id": "front-living-wall-6",
+        "x": 13.26,
+        "y": 11.196,
+        "length": 2.508000000000001,
+        "vertical": true
+      },
+      {
+        "id": "front-living-wall-7",
+        "x": 13.26,
+        "y": 13.704,
+        "length": 5.015999999999998,
+        "vertical": true
+      },
+      {
+        "id": "front-living-wall-8",
+        "x": 1.74,
+        "y": 13.703999999999999,
+        "length": 11.52,
+        "vertical": false
+      },
+      {
+        "id": "front-living-wall-9",
+        "x": 1.74,
+        "y": 18.72,
+        "length": 11.52,
+        "vertical": false
+      },
+      {
+        "id": "front-living-wall-10",
+        "x": 7.5,
+        "y": 2,
+        "length": 5.852,
+        "vertical": true
+      },
+      {
+        "id": "front-living-wall-11",
+        "x": 1.74,
+        "y": 2,
+        "length": 5.76,
+        "vertical": false
+      },
+      {
+        "id": "front-living-wall-12",
+        "x": 7.5,
+        "y": 2,
+        "length": 5.76,
+        "vertical": false
+      },
+      {
+        "id": "front-living-wall-13",
+        "x": 1.74,
+        "y": 7.851999999999999,
+        "length": 4.608,
+        "vertical": false
+      },
+      {
+        "id": "front-living-wall-14",
+        "x": 6.348,
+        "y": 7.851999999999999,
+        "length": 1.1520000000000001,
+        "vertical": false
+      },
+      {
+        "id": "front-living-wall-15",
+        "x": 7.5,
+        "y": 7.851999999999999,
+        "length": 2.880000000000001,
+        "vertical": false
+      },
+      {
+        "id": "front-living-wall-16",
+        "x": 10.38,
+        "y": 7.851999999999999,
+        "length": 2.879999999999999,
+        "vertical": false
+      },
+      {
+        "id": "front-living-wall-17",
+        "x": 6.348,
+        "y": 7.852,
+        "length": 3.3439999999999994,
+        "vertical": true
+      },
+      {
+        "id": "front-living-wall-18",
+        "x": 1.74,
+        "y": 11.196,
+        "length": 4.608,
+        "vertical": false
+      },
+      {
+        "id": "front-living-wall-19",
+        "x": 6.348,
+        "y": 11.196,
+        "length": 4.032000000000001,
+        "vertical": false
+      },
+      {
+        "id": "front-living-wall-20",
+        "x": 10.38,
+        "y": 11.196,
+        "length": 2.879999999999999,
+        "vertical": false
+      },
+      {
+        "id": "front-living-wall-21",
+        "x": 10.379999999999999,
+        "y": 7.852,
+        "length": 3.3439999999999994,
+        "vertical": true
+      }
+    ],
+    "openings": [
+      {
+        "id": "front-living-window-0",
+        "wallId": "front-living-wall-0",
+        "offset": 2.426,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "front-living-window-1",
+        "wallId": "front-living-wall-1",
+        "offset": 1.1719999999999997,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "front-living-window-2",
+        "wallId": "front-living-wall-2",
+        "offset": 0.7540000000000004,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "front-living-window-3",
+        "wallId": "front-living-wall-3",
+        "offset": 2.007999999999999,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "front-living-window-4",
+        "wallId": "front-living-wall-4",
+        "offset": 2.426,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "front-living-window-5",
+        "wallId": "front-living-wall-5",
+        "offset": 1.1719999999999997,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "front-living-window-6",
+        "wallId": "front-living-wall-6",
+        "offset": 0.7540000000000004,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "front-living-window-7",
+        "wallId": "front-living-wall-7",
+        "offset": 2.007999999999999,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "front-living-door-8",
+        "wallId": "front-living-wall-8",
+        "offset": 5.31,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "front-living-door-9",
+        "wallId": "front-living-wall-9",
+        "offset": 5.31,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "front-living-door-10",
+        "wallId": "front-living-wall-10",
+        "offset": 2.476,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "front-living-door-11",
+        "wallId": "front-living-wall-13",
+        "offset": 1.8539999999999999,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "front-living-door-12",
+        "wallId": "front-living-wall-15",
+        "offset": 0.9900000000000004,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "front-living-door-13",
+        "wallId": "front-living-wall-16",
+        "offset": 0.9899999999999995,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "front-living-door-14",
+        "wallId": "front-living-wall-17",
+        "offset": 1.2219999999999998,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "front-living-door-15",
+        "wallId": "front-living-wall-18",
+        "offset": 1.8539999999999999,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "front-living-door-16",
+        "wallId": "front-living-wall-19",
+        "offset": 1.5660000000000005,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "front-living-door-17",
+        "wallId": "front-living-wall-20",
+        "offset": 0.9899999999999995,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "front-living-door-18",
+        "wallId": "front-living-wall-21",
+        "offset": 1.2219999999999998,
+        "width": 0.9,
+        "kind": "door"
+      }
+    ]
+  },
+  "derived": {
+    "area": 192.61,
+    "total": 385.23,
+    "coverage": 53.5,
+    "far": 1.07,
+    "people": 16,
+    "wet": 4,
+    "water": 2160,
+    "load": 17.34,
+    "cooling": 12.84,
+    "base": 9245520,
+    "cost": 10170072,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 4807670.4
+      },
+      {
+        "label": "Finishes",
+        "value": 2034014.4
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 832096.8
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 647186.4
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 554731.2
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 369820.8
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 4
+      },
+      {
+        "label": "Structure",
+        "start": 6,
+        "duration": 7
+      },
+      {
+        "label": "Envelope & services",
+        "start": 13,
+        "duration": 5
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 18,
+        "duration": 5
+      }
+    ],
+    "weeks": 23,
+    "wallLength": 207.16,
+    "openingArea": 60.78
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Circulation is reserved schematically. Door connectivity, stair flights, risers, headroom and multi-floor escape have not been verified."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

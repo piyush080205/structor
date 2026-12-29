@@ -1,0 +1,535 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Office",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "cellular",
+    "title": "Cellular office",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "cellular",
+    "referenceIds": [
+      "office-landscape"
+    ],
+    "rooms": [
+      {
+        "id": "cellular-room-0",
+        "name": "Office 1",
+        "kind": "work",
+        "x": 1.92,
+        "y": 2,
+        "w": 3.9059999999999997,
+        "h": 7.068000000000001
+      },
+      {
+        "id": "cellular-room-1",
+        "name": "Office 2",
+        "kind": "work",
+        "x": 5.826,
+        "y": 2,
+        "w": 3.9059999999999997,
+        "h": 7.068000000000001
+      },
+      {
+        "id": "cellular-room-2",
+        "name": "Meeting room",
+        "kind": "work",
+        "x": 9.732,
+        "y": 2,
+        "w": 3.348,
+        "h": 7.068000000000001
+      },
+      {
+        "id": "cellular-room-3",
+        "name": "Reception",
+        "kind": "work",
+        "x": 1.92,
+        "y": 12.602,
+        "w": 4.464,
+        "h": 7.068000000000001
+      },
+      {
+        "id": "cellular-room-4",
+        "name": "Office 3",
+        "kind": "work",
+        "x": 6.384,
+        "y": 12.602,
+        "w": 3.348,
+        "h": 7.068000000000001
+      },
+      {
+        "id": "cellular-room-5",
+        "name": "Pantry",
+        "kind": "wet",
+        "x": 9.732,
+        "y": 12.602,
+        "w": 3.348,
+        "h": 3.5340000000000007
+      },
+      {
+        "id": "cellular-room-6",
+        "name": "Toilet",
+        "kind": "wet",
+        "x": 9.732,
+        "y": 16.136000000000003,
+        "w": 3.348,
+        "h": 3.5340000000000007
+      },
+      {
+        "id": "cellular-room-7",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 1.92,
+        "y": 9.068000000000001,
+        "w": 11.16,
+        "h": 3.5340000000000007
+      }
+    ],
+    "walls": [
+      {
+        "id": "cellular-wall-0",
+        "x": 1.92,
+        "y": 2,
+        "length": 7.068,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-1",
+        "x": 1.92,
+        "y": 9.068,
+        "length": 3.5340000000000007,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-2",
+        "x": 1.92,
+        "y": 12.602,
+        "length": 7.068000000000001,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-3",
+        "x": 5.826,
+        "y": 2,
+        "length": 7.068,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-4",
+        "x": 1.92,
+        "y": 2,
+        "length": 3.9059999999999997,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-5",
+        "x": 5.826,
+        "y": 2,
+        "length": 3.9059999999999997,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-6",
+        "x": 9.732,
+        "y": 2,
+        "length": 3.3480000000000008,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-7",
+        "x": 1.92,
+        "y": 9.068000000000001,
+        "length": 3.9059999999999997,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-8",
+        "x": 5.826,
+        "y": 9.068000000000001,
+        "length": 3.9059999999999997,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-9",
+        "x": 9.732,
+        "y": 9.068000000000001,
+        "length": 3.3480000000000008,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-10",
+        "x": 9.732,
+        "y": 2,
+        "length": 7.068,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-11",
+        "x": 9.732,
+        "y": 12.602,
+        "length": 3.533999999999999,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-12",
+        "x": 9.732,
+        "y": 16.136,
+        "length": 3.5340000000000025,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-13",
+        "x": 13.079999999999998,
+        "y": 2,
+        "length": 7.068,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-14",
+        "x": 13.079999999999998,
+        "y": 9.068,
+        "length": 3.5340000000000007,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-15",
+        "x": 13.079999999999998,
+        "y": 12.602,
+        "length": 3.533999999999999,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-16",
+        "x": 13.079999999999998,
+        "y": 16.136,
+        "length": 3.5340000000000025,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-17",
+        "x": 6.384,
+        "y": 12.602,
+        "length": 7.068000000000001,
+        "vertical": true
+      },
+      {
+        "id": "cellular-wall-18",
+        "x": 1.92,
+        "y": 12.602,
+        "length": 4.464,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-19",
+        "x": 6.384,
+        "y": 12.602,
+        "length": 3.347999999999999,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-20",
+        "x": 9.732,
+        "y": 12.602,
+        "length": 3.3480000000000008,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-21",
+        "x": 1.92,
+        "y": 19.67,
+        "length": 4.464,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-22",
+        "x": 6.384,
+        "y": 19.67,
+        "length": 3.347999999999999,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-23",
+        "x": 9.732,
+        "y": 19.67,
+        "length": 3.3480000000000008,
+        "vertical": false
+      },
+      {
+        "id": "cellular-wall-24",
+        "x": 9.732,
+        "y": 16.136000000000003,
+        "length": 3.3480000000000008,
+        "vertical": false
+      }
+    ],
+    "openings": [
+      {
+        "id": "cellular-window-0",
+        "wallId": "cellular-wall-0",
+        "offset": 3.034,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "cellular-window-1",
+        "wallId": "cellular-wall-1",
+        "offset": 1.2670000000000003,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "cellular-window-2",
+        "wallId": "cellular-wall-2",
+        "offset": 3.0340000000000007,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "cellular-door-3",
+        "wallId": "cellular-wall-3",
+        "offset": 3.0839999999999996,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-door-4",
+        "wallId": "cellular-wall-7",
+        "offset": 1.503,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-door-5",
+        "wallId": "cellular-wall-8",
+        "offset": 1.503,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-door-6",
+        "wallId": "cellular-wall-9",
+        "offset": 1.2240000000000004,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-door-7",
+        "wallId": "cellular-wall-10",
+        "offset": 3.0839999999999996,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-door-8",
+        "wallId": "cellular-wall-11",
+        "offset": 1.3169999999999995,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-door-9",
+        "wallId": "cellular-wall-12",
+        "offset": 1.3170000000000013,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-window-10",
+        "wallId": "cellular-wall-13",
+        "offset": 3.034,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "cellular-window-11",
+        "wallId": "cellular-wall-14",
+        "offset": 1.2670000000000003,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "cellular-window-12",
+        "wallId": "cellular-wall-15",
+        "offset": 1.2669999999999995,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "cellular-window-13",
+        "wallId": "cellular-wall-16",
+        "offset": 1.2670000000000012,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "cellular-door-14",
+        "wallId": "cellular-wall-17",
+        "offset": 3.0840000000000005,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-door-15",
+        "wallId": "cellular-wall-18",
+        "offset": 1.7820000000000003,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-door-16",
+        "wallId": "cellular-wall-19",
+        "offset": 1.2239999999999995,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-door-17",
+        "wallId": "cellular-wall-20",
+        "offset": 1.2240000000000004,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-door-18",
+        "wallId": "cellular-wall-21",
+        "offset": 1.7820000000000003,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "cellular-door-19",
+        "wallId": "cellular-wall-24",
+        "offset": 1.2240000000000004,
+        "width": 0.9,
+        "kind": "door"
+      }
+    ]
+  },
+  "derived": {
+    "area": 197.2,
+    "total": 394.39,
+    "coverage": 54.78,
+    "far": 1.1,
+    "people": 40,
+    "wet": 4,
+    "water": 1800,
+    "load": 31.55,
+    "cooling": 13.15,
+    "base": 9465360,
+    "cost": 10411896,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 4921987.2
+      },
+      {
+        "label": "Finishes",
+        "value": 2082379.2
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 851882.4
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 662575.2
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 567921.6
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 378614.4
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 4
+      },
+      {
+        "label": "Structure",
+        "start": 6,
+        "duration": 7
+      },
+      {
+        "label": "Envelope & services",
+        "start": 13,
+        "duration": 5
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 18,
+        "duration": 5
+      }
+    ],
+    "weeks": 23,
+    "wallLength": 223.2,
+    "openingArea": 65.94
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Circulation is reserved schematically. Door connectivity, stair flights, risers, headroom and multi-floor escape have not been verified."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

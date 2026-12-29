@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-29",
+  "purpose": "Typology research for original parameterized layouts. No reference drawing has been traced, trained on, or converted into editable geometry.",
+  "downloadStateAtResearch": "Pending. Direct command-process requests to Wikimedia were blocked with EACCES during this session. Run npm.cmd run designs:download from a network-enabled local terminal.",
+  "sources": [
+    {
+      "id": "simple-house",
+      "title": "Simple house floor plan",
+      "creator": "Shamilton77 (uploader; source author is listed as me)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simple_house_floor_plan.gif",
+      "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Simple_house_floor_plan.gif",
+      "localFile": "simple-house.gif",
+      "licenseObserved": "Public-domain dedication by the copyright holder",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Simple_house_floor_plan.gif#Licensing",
+      "summary": "Small residential plan reference, published by its uploader in 2008.",
+      "relationship": "Broad residential typology research only; original template dimensions are independent."
+    },
+    {
+      "id": "sample-home",
+      "title": "Sample Floorplan",
+      "creator": "Boereck",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sample_Floorplan.jpg",
+      "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Sample_Floorplan.jpg",
+      "localFile": "sample-home.jpg",
+      "licenseObserved": "Public-domain dedication by the copyright holder",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sample_Floorplan.jpg#Licensing",
+      "summary": "Residential room-organization reference published in 2006.",
+      "relationship": "General house-layout research; no room positions or measurements were extracted."
+    },
+    {
+      "id": "courtyard-layout",
+      "title": "Courtyard layout",
+      "creator": "Dulamas",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Courtyard_layout.png",
+      "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Courtyard_layout.png",
+      "localFile": "courtyard-layout.png",
+      "licenseObserved": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "summary": "Diagram of courtyard configurations in Saint Petersburg buildings, dated 2024.",
+      "relationship": "Courtyard typology research; the Structor courtyard geometry is original."
+    },
+    {
+      "id": "office-landscape",
+      "title": "Office landscape plan",
+      "creator": "Newell Post",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Office-landscape-plan.jpg",
+      "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Office-landscape-plan.jpg",
+      "localFile": "office-landscape.jpg",
+      "licenseObserved": "Public-domain dedication by the copyright holder",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Office-landscape-plan.jpg#Licensing",
+      "summary": "Office landscape organization reference originally uploaded in 2007.",
+      "relationship": "Office typology research; no furniture or exact plan geometry was extracted."
+    },
+    {
+      "id": "riverside-apartments",
+      "title": "Riverside Buildings apartment division plan",
+      "creator": "Jacob Riis (1849–1914)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacob_Riis_-_Floor_Plan_Of_One_Division_In_The_Riverside_Buildings,_Showing_Six_Apartments.png",
+      "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Jacob_Riis_-_Floor_Plan_Of_One_Division_In_The_Riverside_Buildings%2C_Showing_Six_Apartments.png",
+      "localFile": "riverside-apartments.png",
+      "licenseObserved": "Public domain, historical publication from 1890, as labelled by Wikimedia Commons",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Jacob_Riis_-_Floor_Plan_Of_One_Division_In_The_Riverside_Buildings,_Showing_Six_Apartments.png#Licensing",
+      "summary": "Historical example of multiple apartments organized within a shared building division.",
+      "relationship": "Historical multi-unit typology reference only, not a contemporary housing or compliance model."
+    }
+  ]
+}

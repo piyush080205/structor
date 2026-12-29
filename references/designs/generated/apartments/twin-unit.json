@@ -1,0 +1,484 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Apartments",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "twin-unit",
+    "title": "Twin-unit apartments",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "twin-unit",
+    "referenceIds": [
+      "riverside-apartments"
+    ],
+    "rooms": [
+      {
+        "id": "twin-unit-room-0",
+        "name": "Unit A living",
+        "kind": "living",
+        "x": 1.62,
+        "y": 12.602,
+        "w": 4.704,
+        "h": 7.068000000000001
+      },
+      {
+        "id": "twin-unit-room-1",
+        "name": "Unit A bedroom",
+        "kind": "bed",
+        "x": 1.62,
+        "y": 6.4175,
+        "w": 4.704,
+        "h": 6.1845
+      },
+      {
+        "id": "twin-unit-room-2",
+        "name": "Unit A kitchen / bath reserve",
+        "kind": "wet",
+        "x": 1.62,
+        "y": 2,
+        "w": 4.704,
+        "h": 4.4175
+      },
+      {
+        "id": "twin-unit-room-3",
+        "name": "Unit B living",
+        "kind": "living",
+        "x": 8.676,
+        "y": 12.602,
+        "w": 4.704,
+        "h": 7.068000000000001
+      },
+      {
+        "id": "twin-unit-room-4",
+        "name": "Unit B bedroom",
+        "kind": "bed",
+        "x": 8.676,
+        "y": 6.4175,
+        "w": 4.704,
+        "h": 6.1845
+      },
+      {
+        "id": "twin-unit-room-5",
+        "name": "Unit B kitchen / bath reserve",
+        "kind": "wet",
+        "x": 8.676,
+        "y": 2,
+        "w": 4.704,
+        "h": 4.4175
+      },
+      {
+        "id": "twin-unit-room-6",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 6.324,
+        "y": 2,
+        "w": 2.352,
+        "h": 17.67
+      }
+    ],
+    "walls": [
+      {
+        "id": "twin-unit-wall-0",
+        "x": 1.62,
+        "y": 2,
+        "length": 4.4175,
+        "vertical": true
+      },
+      {
+        "id": "twin-unit-wall-1",
+        "x": 1.62,
+        "y": 6.4175,
+        "length": 6.1845,
+        "vertical": true
+      },
+      {
+        "id": "twin-unit-wall-2",
+        "x": 1.62,
+        "y": 12.602,
+        "length": 7.068000000000001,
+        "vertical": true
+      },
+      {
+        "id": "twin-unit-wall-3",
+        "x": 6.324,
+        "y": 2,
+        "length": 4.4175,
+        "vertical": true
+      },
+      {
+        "id": "twin-unit-wall-4",
+        "x": 6.324,
+        "y": 6.4175,
+        "length": 6.1845,
+        "vertical": true
+      },
+      {
+        "id": "twin-unit-wall-5",
+        "x": 6.324,
+        "y": 12.602,
+        "length": 7.068000000000001,
+        "vertical": true
+      },
+      {
+        "id": "twin-unit-wall-6",
+        "x": 1.62,
+        "y": 12.602,
+        "length": 4.704,
+        "vertical": false
+      },
+      {
+        "id": "twin-unit-wall-7",
+        "x": 8.676,
+        "y": 12.602,
+        "length": 4.704000000000001,
+        "vertical": false
+      },
+      {
+        "id": "twin-unit-wall-8",
+        "x": 1.62,
+        "y": 19.67,
+        "length": 4.704,
+        "vertical": false
+      },
+      {
+        "id": "twin-unit-wall-9",
+        "x": 6.324,
+        "y": 19.67,
+        "length": 2.3520000000000003,
+        "vertical": false
+      },
+      {
+        "id": "twin-unit-wall-10",
+        "x": 8.676,
+        "y": 19.67,
+        "length": 4.704000000000001,
+        "vertical": false
+      },
+      {
+        "id": "twin-unit-wall-11",
+        "x": 1.62,
+        "y": 6.4175,
+        "length": 4.704,
+        "vertical": false
+      },
+      {
+        "id": "twin-unit-wall-12",
+        "x": 8.676,
+        "y": 6.4175,
+        "length": 4.704000000000001,
+        "vertical": false
+      },
+      {
+        "id": "twin-unit-wall-13",
+        "x": 1.62,
+        "y": 2,
+        "length": 4.704,
+        "vertical": false
+      },
+      {
+        "id": "twin-unit-wall-14",
+        "x": 6.324,
+        "y": 2,
+        "length": 2.3520000000000003,
+        "vertical": false
+      },
+      {
+        "id": "twin-unit-wall-15",
+        "x": 8.676,
+        "y": 2,
+        "length": 4.704000000000001,
+        "vertical": false
+      },
+      {
+        "id": "twin-unit-wall-16",
+        "x": 8.676,
+        "y": 2,
+        "length": 4.4175,
+        "vertical": true
+      },
+      {
+        "id": "twin-unit-wall-17",
+        "x": 8.676,
+        "y": 6.4175,
+        "length": 6.1845,
+        "vertical": true
+      },
+      {
+        "id": "twin-unit-wall-18",
+        "x": 8.676,
+        "y": 12.602,
+        "length": 7.068000000000001,
+        "vertical": true
+      },
+      {
+        "id": "twin-unit-wall-19",
+        "x": 13.379999999999999,
+        "y": 2,
+        "length": 4.4175,
+        "vertical": true
+      },
+      {
+        "id": "twin-unit-wall-20",
+        "x": 13.379999999999999,
+        "y": 6.4175,
+        "length": 6.1845,
+        "vertical": true
+      },
+      {
+        "id": "twin-unit-wall-21",
+        "x": 13.379999999999999,
+        "y": 12.602,
+        "length": 7.068000000000001,
+        "vertical": true
+      }
+    ],
+    "openings": [
+      {
+        "id": "twin-unit-window-0",
+        "wallId": "twin-unit-wall-0",
+        "offset": 1.7087500000000002,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "twin-unit-window-1",
+        "wallId": "twin-unit-wall-1",
+        "offset": 2.59225,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "twin-unit-window-2",
+        "wallId": "twin-unit-wall-2",
+        "offset": 3.0340000000000007,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "twin-unit-door-3",
+        "wallId": "twin-unit-wall-3",
+        "offset": 1.7587500000000003,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "twin-unit-door-4",
+        "wallId": "twin-unit-wall-4",
+        "offset": 2.6422499999999998,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "twin-unit-door-5",
+        "wallId": "twin-unit-wall-5",
+        "offset": 3.0840000000000005,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "twin-unit-door-6",
+        "wallId": "twin-unit-wall-6",
+        "offset": 1.902,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "twin-unit-door-7",
+        "wallId": "twin-unit-wall-7",
+        "offset": 1.9020000000000004,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "twin-unit-door-8",
+        "wallId": "twin-unit-wall-8",
+        "offset": 1.902,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "twin-unit-door-9",
+        "wallId": "twin-unit-wall-11",
+        "offset": 1.902,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "twin-unit-door-10",
+        "wallId": "twin-unit-wall-12",
+        "offset": 1.9020000000000004,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "twin-unit-door-11",
+        "wallId": "twin-unit-wall-16",
+        "offset": 1.7587500000000003,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "twin-unit-door-12",
+        "wallId": "twin-unit-wall-17",
+        "offset": 2.6422499999999998,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "twin-unit-door-13",
+        "wallId": "twin-unit-wall-18",
+        "offset": 3.0840000000000005,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "twin-unit-window-14",
+        "wallId": "twin-unit-wall-19",
+        "offset": 1.7087500000000002,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "twin-unit-window-15",
+        "wallId": "twin-unit-wall-20",
+        "offset": 2.59225,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "twin-unit-window-16",
+        "wallId": "twin-unit-wall-21",
+        "offset": 3.0340000000000007,
+        "width": 1,
+        "kind": "window"
+      }
+    ]
+  },
+  "derived": {
+    "area": 207.8,
+    "total": 415.6,
+    "coverage": 57.72,
+    "far": 1.15,
+    "people": 17,
+    "wet": 4,
+    "water": 2295,
+    "load": 18.7,
+    "cooling": 13.85,
+    "base": 9974400,
+    "cost": 10971840,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 5186688
+      },
+      {
+        "label": "Finishes",
+        "value": 2194368
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 897696
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 698208
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 598464
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 398976
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 4
+      },
+      {
+        "label": "Structure",
+        "start": 6,
+        "duration": 7
+      },
+      {
+        "label": "Envelope & services",
+        "start": 13,
+        "duration": 5
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 18,
+        "duration": 5
+      }
+    ],
+    "weeks": 23,
+    "wallLength": 226.03,
+    "openingArea": 55.98
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Circulation is reserved schematically. Door connectivity, stair flights, risers, headroom and multi-floor escape have not been verified."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

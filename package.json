@@ -1,0 +1,37 @@
+{
+  "name": "structor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:api": "node --env-file-if-exists=.env server/index.ts",
+    "dev:web": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test tests/*.test.ts",
+    "designs:export": "node scripts/export-design-library.ts",
+    "designs:download": "node scripts/download-design-references.mjs",
+    "test:home": "node scripts/check-homepage.mjs",
+    "test:panels": "node scripts/check-intelligence-ui.mjs",
+    "test:groq": "node --env-file-if-exists=.env scripts/smoke-groq.ts",
+    "preview": "vite preview --host 127.0.0.1",
+    "db:check": "node --env-file-if-exists=.env scripts/database.ts",
+    "db:migrate": "node --env-file-if-exists=.env scripts/database.ts --migrate",
+    "test:database": "node scripts/test-database.mjs",
+    "test:project-intent": "node --env-file-if-exists=.env scripts/smoke-project-intent.ts"
+  },
+  "dependencies": {
+    "pg": "8.23.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.3",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.2.18",
+    "@vitejs/plugin-react": "4.7.0",
+    "typescript": "6.0.3",
+    "vite": "5.4.21"
+  }
+}

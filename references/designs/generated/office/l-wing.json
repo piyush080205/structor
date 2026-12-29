@@ -1,0 +1,433 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Office",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "l-wing",
+    "title": "L-wing workspace",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "l-wing",
+    "referenceIds": [
+      "sample-home"
+    ],
+    "rooms": [
+      {
+        "id": "l-wing-room-0",
+        "name": "Office",
+        "kind": "work",
+        "x": 1.7400000000000002,
+        "y": 2,
+        "w": 4.608,
+        "h": 4.275
+      },
+      {
+        "id": "l-wing-room-1",
+        "name": "Meeting room",
+        "kind": "work",
+        "x": 1.7400000000000002,
+        "y": 6.275,
+        "w": 4.608,
+        "h": 4.275
+      },
+      {
+        "id": "l-wing-room-2",
+        "name": "Pantry",
+        "kind": "wet",
+        "x": 1.7400000000000002,
+        "y": 10.55,
+        "w": 4.608,
+        "h": 3.4200000000000004
+      },
+      {
+        "id": "l-wing-room-3",
+        "name": "Work area",
+        "kind": "work",
+        "x": 6.348,
+        "y": 13.97,
+        "w": 4.608,
+        "h": 5.13
+      },
+      {
+        "id": "l-wing-room-4",
+        "name": "Toilet",
+        "kind": "wet",
+        "x": 10.956,
+        "y": 13.97,
+        "w": 2.304,
+        "h": 5.13
+      },
+      {
+        "id": "l-wing-room-5",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 1.7400000000000002,
+        "y": 13.97,
+        "w": 4.608,
+        "h": 5.13
+      }
+    ],
+    "walls": [
+      {
+        "id": "l-wing-wall-0",
+        "x": 1.7400000000000002,
+        "y": 2,
+        "length": 4.275,
+        "vertical": true
+      },
+      {
+        "id": "l-wing-wall-1",
+        "x": 1.7400000000000002,
+        "y": 6.275,
+        "length": 4.275,
+        "vertical": true
+      },
+      {
+        "id": "l-wing-wall-2",
+        "x": 1.7400000000000002,
+        "y": 10.55,
+        "length": 3.42,
+        "vertical": true
+      },
+      {
+        "id": "l-wing-wall-3",
+        "x": 1.7400000000000002,
+        "y": 13.97,
+        "length": 5.130000000000001,
+        "vertical": true
+      },
+      {
+        "id": "l-wing-wall-4",
+        "x": 6.348,
+        "y": 2,
+        "length": 4.275,
+        "vertical": true
+      },
+      {
+        "id": "l-wing-wall-5",
+        "x": 6.348,
+        "y": 6.275,
+        "length": 4.275,
+        "vertical": true
+      },
+      {
+        "id": "l-wing-wall-6",
+        "x": 6.348,
+        "y": 10.55,
+        "length": 3.42,
+        "vertical": true
+      },
+      {
+        "id": "l-wing-wall-7",
+        "x": 6.348,
+        "y": 13.97,
+        "length": 5.130000000000001,
+        "vertical": true
+      },
+      {
+        "id": "l-wing-wall-8",
+        "x": 1.74,
+        "y": 2,
+        "length": 4.608,
+        "vertical": false
+      },
+      {
+        "id": "l-wing-wall-9",
+        "x": 1.74,
+        "y": 6.275,
+        "length": 4.608,
+        "vertical": false
+      },
+      {
+        "id": "l-wing-wall-10",
+        "x": 1.74,
+        "y": 10.55,
+        "length": 4.608,
+        "vertical": false
+      },
+      {
+        "id": "l-wing-wall-11",
+        "x": 1.74,
+        "y": 13.97,
+        "length": 4.608,
+        "vertical": false
+      },
+      {
+        "id": "l-wing-wall-12",
+        "x": 6.348,
+        "y": 13.97,
+        "length": 4.608,
+        "vertical": false
+      },
+      {
+        "id": "l-wing-wall-13",
+        "x": 10.956,
+        "y": 13.97,
+        "length": 2.3040000000000003,
+        "vertical": false
+      },
+      {
+        "id": "l-wing-wall-14",
+        "x": 10.956,
+        "y": 13.97,
+        "length": 5.130000000000001,
+        "vertical": true
+      },
+      {
+        "id": "l-wing-wall-15",
+        "x": 1.74,
+        "y": 19.1,
+        "length": 4.608,
+        "vertical": false
+      },
+      {
+        "id": "l-wing-wall-16",
+        "x": 6.348,
+        "y": 19.1,
+        "length": 4.608,
+        "vertical": false
+      },
+      {
+        "id": "l-wing-wall-17",
+        "x": 10.956,
+        "y": 19.1,
+        "length": 2.3040000000000003,
+        "vertical": false
+      },
+      {
+        "id": "l-wing-wall-18",
+        "x": 13.26,
+        "y": 13.97,
+        "length": 5.130000000000001,
+        "vertical": true
+      }
+    ],
+    "openings": [
+      {
+        "id": "l-wing-window-0",
+        "wallId": "l-wing-wall-0",
+        "offset": 1.6375000000000002,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "l-wing-window-1",
+        "wallId": "l-wing-wall-1",
+        "offset": 1.6375000000000002,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "l-wing-window-2",
+        "wallId": "l-wing-wall-2",
+        "offset": 1.21,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "l-wing-window-3",
+        "wallId": "l-wing-wall-3",
+        "offset": 2.0650000000000004,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "l-wing-window-4",
+        "wallId": "l-wing-wall-4",
+        "offset": 1.6375000000000002,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "l-wing-window-5",
+        "wallId": "l-wing-wall-5",
+        "offset": 1.6375000000000002,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "l-wing-window-6",
+        "wallId": "l-wing-wall-6",
+        "offset": 1.21,
+        "width": 1,
+        "kind": "window"
+      },
+      {
+        "id": "l-wing-door-7",
+        "wallId": "l-wing-wall-7",
+        "offset": 2.115,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "l-wing-door-8",
+        "wallId": "l-wing-wall-9",
+        "offset": 1.8539999999999999,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "l-wing-door-9",
+        "wallId": "l-wing-wall-10",
+        "offset": 1.8539999999999999,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "l-wing-door-10",
+        "wallId": "l-wing-wall-11",
+        "offset": 1.8539999999999999,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "l-wing-door-11",
+        "wallId": "l-wing-wall-14",
+        "offset": 2.115,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "l-wing-door-12",
+        "wallId": "l-wing-wall-15",
+        "offset": 1.8539999999999999,
+        "width": 0.9,
+        "kind": "door"
+      },
+      {
+        "id": "l-wing-window-13",
+        "wallId": "l-wing-wall-18",
+        "offset": 2.0650000000000004,
+        "width": 1,
+        "kind": "window"
+      }
+    ]
+  },
+  "derived": {
+    "area": 114.26,
+    "total": 228.51,
+    "coverage": 31.74,
+    "far": 0.63,
+    "people": 23,
+    "wet": 4,
+    "water": 1035,
+    "load": 18.28,
+    "cooling": 7.62,
+    "base": 5484240,
+    "cost": 6032664,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 2851804.8
+      },
+      {
+        "label": "Finishes",
+        "value": 1206532.8
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 493581.6
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 383896.8
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 329054.4
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 219369.6
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 3
+      },
+      {
+        "label": "Structure",
+        "start": 5,
+        "duration": 6
+      },
+      {
+        "label": "Envelope & services",
+        "start": 11,
+        "duration": 4
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 15,
+        "duration": 4
+      }
+    ],
+    "weeks": 19,
+    "wallLength": 162.65,
+    "openingArea": 41.88
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Circulation is reserved schematically. Door connectivity, stair flights, risers, headroom and multi-floor escape have not been verified."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}
