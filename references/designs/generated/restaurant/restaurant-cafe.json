@@ -1,0 +1,1263 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Restaurant",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "restaurant-cafe",
+    "title": "Cafe and takeaway",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "restaurant-cafe",
+    "referenceIds": [
+      "research-restaurant-service"
+    ],
+    "rooms": [
+      {
+        "id": "restaurant-cafe-room-0",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 5.920000000000001,
+        "y": 2,
+        "w": 2.2,
+        "h": 4.08,
+        "circulation": true,
+        "stairCore": true,
+        "publicAccess": false,
+        "stairReverse": true
+      },
+      {
+        "id": "restaurant-cafe-room-1",
+        "name": "Guest stair gallery",
+        "kind": "service",
+        "x": 5.920000000000001,
+        "y": 6.08,
+        "w": 2.2,
+        "h": 14.540000000000001,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "shared"
+      },
+      {
+        "id": "restaurant-cafe-room-2",
+        "name": "Staff circulation",
+        "kind": "service",
+        "x": 4.82,
+        "y": 2,
+        "w": 1.1,
+        "h": 18.62,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "restaurant-cafe-room-3",
+        "name": "Guest washroom lobby",
+        "kind": "service",
+        "x": 8.120000000000001,
+        "y": 6.08,
+        "w": 5.259999999999999,
+        "h": 1.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "guest"
+      },
+      {
+        "id": "restaurant-cafe-room-4",
+        "name": "Cook line and prep",
+        "kind": "wet",
+        "x": 1.62,
+        "y": 2,
+        "w": 3.2,
+        "h": 6.7032,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "restaurant-cafe-room-5",
+        "name": "Dry store",
+        "kind": "service",
+        "x": 1.62,
+        "y": 8.703199999999999,
+        "w": 3.2,
+        "h": 3.724,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "restaurant-cafe-room-6",
+        "name": "Wash-up",
+        "kind": "wet",
+        "x": 1.62,
+        "y": 12.4272,
+        "w": 3.2,
+        "h": 4.0964,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "restaurant-cafe-room-7",
+        "name": "Staff changing",
+        "kind": "service",
+        "x": 1.62,
+        "y": 16.5236,
+        "w": 3.2,
+        "h": 4.0964,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "restaurant-cafe-room-8",
+        "name": "Guest toilets",
+        "kind": "wet",
+        "x": 8.120000000000001,
+        "y": 2,
+        "w": 5.259999999999999,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "guest"
+      },
+      {
+        "id": "restaurant-cafe-room-9",
+        "name": "Cafe seating",
+        "kind": "living",
+        "x": 8.120000000000001,
+        "y": 7.28,
+        "w": 5.259999999999999,
+        "h": 9.740000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true,
+        "accessZone": "guest"
+      },
+      {
+        "id": "restaurant-cafe-room-10",
+        "name": "Takeaway and welcome counter",
+        "kind": "work",
+        "x": 8.120000000000001,
+        "y": 17.020000000000003,
+        "w": 5.259999999999999,
+        "h": 3.6,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true,
+        "accessZone": "guest"
+      }
+    ],
+    "walls": [
+      {
+        "id": "restaurant-cafe-wall-0",
+        "vertical": true,
+        "x": 5.920000000000001,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "restaurant-cafe-wall-1",
+        "vertical": true,
+        "x": 5.920000000000001,
+        "y": 6.08,
+        "length": 14.540000000000001
+      },
+      {
+        "id": "restaurant-cafe-wall-2",
+        "vertical": true,
+        "x": 8.120000000000001,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "restaurant-cafe-wall-3",
+        "vertical": true,
+        "x": 8.120000000000001,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "restaurant-cafe-wall-4",
+        "vertical": true,
+        "x": 8.120000000000001,
+        "y": 7.28,
+        "length": 9.739999999999998
+      },
+      {
+        "id": "restaurant-cafe-wall-5",
+        "vertical": true,
+        "x": 8.120000000000001,
+        "y": 17.02,
+        "length": 3.6000000000000014
+      },
+      {
+        "id": "restaurant-cafe-wall-6",
+        "vertical": false,
+        "x": 1.62,
+        "y": 2,
+        "length": 3.2
+      },
+      {
+        "id": "restaurant-cafe-wall-7",
+        "vertical": false,
+        "x": 4.82,
+        "y": 2,
+        "length": 1.0999999999999996
+      },
+      {
+        "id": "restaurant-cafe-wall-8",
+        "vertical": false,
+        "x": 5.92,
+        "y": 2,
+        "length": 2.1999999999999993
+      },
+      {
+        "id": "restaurant-cafe-wall-9",
+        "vertical": false,
+        "x": 8.12,
+        "y": 2,
+        "length": 5.260000000000002
+      },
+      {
+        "id": "restaurant-cafe-wall-10",
+        "vertical": false,
+        "x": 5.92,
+        "y": 6.08,
+        "length": 2.1999999999999993
+      },
+      {
+        "id": "restaurant-cafe-wall-11",
+        "vertical": false,
+        "x": 8.12,
+        "y": 6.08,
+        "length": 5.260000000000002
+      },
+      {
+        "id": "restaurant-cafe-wall-12",
+        "vertical": false,
+        "x": 1.62,
+        "y": 20.62,
+        "length": 3.2
+      },
+      {
+        "id": "restaurant-cafe-wall-13",
+        "vertical": false,
+        "x": 4.82,
+        "y": 20.62,
+        "length": 1.0999999999999996
+      },
+      {
+        "id": "restaurant-cafe-wall-14",
+        "vertical": false,
+        "x": 5.92,
+        "y": 20.62,
+        "length": 2.1999999999999993
+      },
+      {
+        "id": "restaurant-cafe-wall-15",
+        "vertical": false,
+        "x": 8.12,
+        "y": 20.62,
+        "length": 5.260000000000002
+      },
+      {
+        "id": "restaurant-cafe-wall-16",
+        "vertical": true,
+        "x": 4.82,
+        "y": 2,
+        "length": 6.703200000000001
+      },
+      {
+        "id": "restaurant-cafe-wall-17",
+        "vertical": true,
+        "x": 4.82,
+        "y": 8.7032,
+        "length": 3.7239999999999984
+      },
+      {
+        "id": "restaurant-cafe-wall-18",
+        "vertical": true,
+        "x": 4.82,
+        "y": 12.4272,
+        "length": 4.096399999999999
+      },
+      {
+        "id": "restaurant-cafe-wall-19",
+        "vertical": true,
+        "x": 4.82,
+        "y": 16.5236,
+        "length": 4.096400000000003
+      },
+      {
+        "id": "restaurant-cafe-wall-20",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "restaurant-cafe-wall-21",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "restaurant-cafe-wall-22",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 7.28,
+        "length": 9.739999999999998
+      },
+      {
+        "id": "restaurant-cafe-wall-23",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 17.02,
+        "length": 3.6000000000000014
+      },
+      {
+        "id": "restaurant-cafe-wall-24",
+        "vertical": false,
+        "x": 8.12,
+        "y": 7.28,
+        "length": 5.260000000000002
+      },
+      {
+        "id": "restaurant-cafe-wall-25",
+        "vertical": true,
+        "x": 1.62,
+        "y": 2,
+        "length": 6.703200000000001
+      },
+      {
+        "id": "restaurant-cafe-wall-26",
+        "vertical": true,
+        "x": 1.62,
+        "y": 8.7032,
+        "length": 3.7239999999999984
+      },
+      {
+        "id": "restaurant-cafe-wall-27",
+        "vertical": true,
+        "x": 1.62,
+        "y": 12.4272,
+        "length": 4.096399999999999
+      },
+      {
+        "id": "restaurant-cafe-wall-28",
+        "vertical": true,
+        "x": 1.62,
+        "y": 16.5236,
+        "length": 4.096400000000003
+      },
+      {
+        "id": "restaurant-cafe-wall-29",
+        "vertical": false,
+        "x": 1.62,
+        "y": 8.703199999999999,
+        "length": 3.2
+      },
+      {
+        "id": "restaurant-cafe-wall-30",
+        "vertical": false,
+        "x": 1.62,
+        "y": 12.4272,
+        "length": 3.2
+      },
+      {
+        "id": "restaurant-cafe-wall-31",
+        "vertical": false,
+        "x": 1.62,
+        "y": 16.5236,
+        "length": 3.2
+      },
+      {
+        "id": "restaurant-cafe-wall-32",
+        "vertical": false,
+        "x": 8.12,
+        "y": 17.020000000000003,
+        "length": 5.260000000000002
+      }
+    ],
+    "openings": [
+      {
+        "id": "restaurant-cafe-entry-0",
+        "wallId": "restaurant-cafe-wall-14",
+        "offset": 0.5999999999999996,
+        "width": 1,
+        "kind": "door",
+        "entryGenerated": true,
+        "entryRole": "main"
+      },
+      {
+        "id": "restaurant-cafe-entry-1",
+        "wallId": "restaurant-cafe-wall-13",
+        "offset": 0.04999999999999982,
+        "width": 1,
+        "kind": "door",
+        "entryGenerated": true,
+        "entryRole": "service"
+      },
+      {
+        "id": "restaurant-cafe-access-2",
+        "wallId": "restaurant-cafe-wall-0",
+        "offset": 3.13,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-3",
+        "wallId": "restaurant-cafe-wall-1",
+        "offset": 6.820000000000002,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-4",
+        "wallId": "restaurant-cafe-wall-2",
+        "offset": 3.13,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-5",
+        "wallId": "restaurant-cafe-wall-3",
+        "offset": 0.14999999999999947,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-6",
+        "wallId": "restaurant-cafe-wall-4",
+        "offset": 4.420000000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-7",
+        "wallId": "restaurant-cafe-wall-5",
+        "offset": 1.3500000000000014,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-8",
+        "wallId": "restaurant-cafe-wall-10",
+        "offset": 0.6499999999999995,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-9",
+        "wallId": "restaurant-cafe-wall-11",
+        "offset": 2.1800000000000015,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-10",
+        "wallId": "restaurant-cafe-wall-16",
+        "offset": 2.901600000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-11",
+        "wallId": "restaurant-cafe-wall-17",
+        "offset": 1.4120000000000008,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-12",
+        "wallId": "restaurant-cafe-wall-18",
+        "offset": 1.5982000000000003,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-13",
+        "wallId": "restaurant-cafe-wall-19",
+        "offset": 1.598200000000002,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-access-14",
+        "wallId": "restaurant-cafe-wall-24",
+        "offset": 2.1800000000000015,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-window-15",
+        "wallId": "restaurant-cafe-wall-25",
+        "offset": 3.0516000000000005,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-window-16",
+        "wallId": "restaurant-cafe-wall-26",
+        "offset": 1.5619999999999994,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-window-17",
+        "wallId": "restaurant-cafe-wall-27",
+        "offset": 1.748199999999997,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-window-18",
+        "wallId": "restaurant-cafe-wall-28",
+        "offset": 1.7482000000000006,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-window-19",
+        "wallId": "restaurant-cafe-wall-9",
+        "offset": 2.33,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-window-20",
+        "wallId": "restaurant-cafe-wall-22",
+        "offset": 4.269999999999999,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "restaurant-cafe-window-21",
+        "wallId": "restaurant-cafe-wall-15",
+        "offset": 2.030000000000001,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      }
+    ],
+    "floorLayouts": [
+      {
+        "floorIndex": 1,
+        "rooms": [
+          {
+            "id": "restaurant-cafe-room-0",
+            "name": "Stair / circulation reserve",
+            "kind": "service",
+            "x": 5.920000000000001,
+            "y": 2,
+            "w": 2.2,
+            "h": 4.08,
+            "circulation": true,
+            "stairCore": true,
+            "publicAccess": false,
+            "stairReverse": true
+          },
+          {
+            "id": "restaurant-cafe-room-1",
+            "name": "Guest stair gallery",
+            "kind": "service",
+            "x": 5.920000000000001,
+            "y": 6.08,
+            "w": 2.2,
+            "h": 14.540000000000001,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "shared"
+          },
+          {
+            "id": "restaurant-cafe-room-2",
+            "name": "Staff circulation",
+            "kind": "service",
+            "x": 4.82,
+            "y": 2,
+            "w": 1.1,
+            "h": 18.62,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "restaurant-cafe-room-3",
+            "name": "Guest washroom lobby",
+            "kind": "service",
+            "x": 8.120000000000001,
+            "y": 6.08,
+            "w": 5.259999999999999,
+            "h": 1.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "guest"
+          },
+          {
+            "id": "restaurant-cafe-room-4",
+            "name": "Service pantry",
+            "kind": "wet",
+            "x": 1.62,
+            "y": 2,
+            "w": 3.2,
+            "h": 6.7032,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "restaurant-cafe-room-5",
+            "name": "Staff store",
+            "kind": "service",
+            "x": 1.62,
+            "y": 8.703199999999999,
+            "w": 3.2,
+            "h": 3.724,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "restaurant-cafe-room-6",
+            "name": "Wash-up",
+            "kind": "wet",
+            "x": 1.62,
+            "y": 12.4272,
+            "w": 3.2,
+            "h": 4.0964,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "restaurant-cafe-room-7",
+            "name": "Staff changing",
+            "kind": "service",
+            "x": 1.62,
+            "y": 16.5236,
+            "w": 3.2,
+            "h": 4.0964,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "restaurant-cafe-room-8",
+            "name": "Guest toilets",
+            "kind": "wet",
+            "x": 8.120000000000001,
+            "y": 2,
+            "w": 5.259999999999999,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "guest"
+          },
+          {
+            "id": "restaurant-cafe-room-9",
+            "name": "Upper lounge seating",
+            "kind": "living",
+            "x": 8.120000000000001,
+            "y": 7.28,
+            "w": 5.259999999999999,
+            "h": 9.740000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true,
+            "accessZone": "guest"
+          },
+          {
+            "id": "restaurant-cafe-room-10",
+            "name": "Takeaway and welcome counter",
+            "kind": "work",
+            "x": 8.120000000000001,
+            "y": 17.020000000000003,
+            "w": 5.259999999999999,
+            "h": 3.6,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true,
+            "accessZone": "guest"
+          }
+        ],
+        "walls": [
+          {
+            "id": "restaurant-cafe-wall-0",
+            "vertical": true,
+            "x": 5.920000000000001,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "restaurant-cafe-wall-1",
+            "vertical": true,
+            "x": 5.920000000000001,
+            "y": 6.08,
+            "length": 14.540000000000001
+          },
+          {
+            "id": "restaurant-cafe-wall-2",
+            "vertical": true,
+            "x": 8.120000000000001,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "restaurant-cafe-wall-3",
+            "vertical": true,
+            "x": 8.120000000000001,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "restaurant-cafe-wall-4",
+            "vertical": true,
+            "x": 8.120000000000001,
+            "y": 7.28,
+            "length": 9.739999999999998
+          },
+          {
+            "id": "restaurant-cafe-wall-5",
+            "vertical": true,
+            "x": 8.120000000000001,
+            "y": 17.02,
+            "length": 3.6000000000000014
+          },
+          {
+            "id": "restaurant-cafe-wall-6",
+            "vertical": false,
+            "x": 1.62,
+            "y": 2,
+            "length": 3.2
+          },
+          {
+            "id": "restaurant-cafe-wall-7",
+            "vertical": false,
+            "x": 4.82,
+            "y": 2,
+            "length": 1.0999999999999996
+          },
+          {
+            "id": "restaurant-cafe-wall-8",
+            "vertical": false,
+            "x": 5.92,
+            "y": 2,
+            "length": 2.1999999999999993
+          },
+          {
+            "id": "restaurant-cafe-wall-9",
+            "vertical": false,
+            "x": 8.12,
+            "y": 2,
+            "length": 5.260000000000002
+          },
+          {
+            "id": "restaurant-cafe-wall-10",
+            "vertical": false,
+            "x": 5.92,
+            "y": 6.08,
+            "length": 2.1999999999999993
+          },
+          {
+            "id": "restaurant-cafe-wall-11",
+            "vertical": false,
+            "x": 8.12,
+            "y": 6.08,
+            "length": 5.260000000000002
+          },
+          {
+            "id": "restaurant-cafe-wall-12",
+            "vertical": false,
+            "x": 1.62,
+            "y": 20.62,
+            "length": 3.2
+          },
+          {
+            "id": "restaurant-cafe-wall-13",
+            "vertical": false,
+            "x": 4.82,
+            "y": 20.62,
+            "length": 1.0999999999999996
+          },
+          {
+            "id": "restaurant-cafe-wall-14",
+            "vertical": false,
+            "x": 5.92,
+            "y": 20.62,
+            "length": 2.1999999999999993
+          },
+          {
+            "id": "restaurant-cafe-wall-15",
+            "vertical": false,
+            "x": 8.12,
+            "y": 20.62,
+            "length": 5.260000000000002
+          },
+          {
+            "id": "restaurant-cafe-wall-16",
+            "vertical": true,
+            "x": 4.82,
+            "y": 2,
+            "length": 6.703200000000001
+          },
+          {
+            "id": "restaurant-cafe-wall-17",
+            "vertical": true,
+            "x": 4.82,
+            "y": 8.7032,
+            "length": 3.7239999999999984
+          },
+          {
+            "id": "restaurant-cafe-wall-18",
+            "vertical": true,
+            "x": 4.82,
+            "y": 12.4272,
+            "length": 4.096399999999999
+          },
+          {
+            "id": "restaurant-cafe-wall-19",
+            "vertical": true,
+            "x": 4.82,
+            "y": 16.5236,
+            "length": 4.096400000000003
+          },
+          {
+            "id": "restaurant-cafe-wall-20",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "restaurant-cafe-wall-21",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "restaurant-cafe-wall-22",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 7.28,
+            "length": 9.739999999999998
+          },
+          {
+            "id": "restaurant-cafe-wall-23",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 17.02,
+            "length": 3.6000000000000014
+          },
+          {
+            "id": "restaurant-cafe-wall-24",
+            "vertical": false,
+            "x": 8.12,
+            "y": 7.28,
+            "length": 5.260000000000002
+          },
+          {
+            "id": "restaurant-cafe-wall-25",
+            "vertical": true,
+            "x": 1.62,
+            "y": 2,
+            "length": 6.703200000000001
+          },
+          {
+            "id": "restaurant-cafe-wall-26",
+            "vertical": true,
+            "x": 1.62,
+            "y": 8.7032,
+            "length": 3.7239999999999984
+          },
+          {
+            "id": "restaurant-cafe-wall-27",
+            "vertical": true,
+            "x": 1.62,
+            "y": 12.4272,
+            "length": 4.096399999999999
+          },
+          {
+            "id": "restaurant-cafe-wall-28",
+            "vertical": true,
+            "x": 1.62,
+            "y": 16.5236,
+            "length": 4.096400000000003
+          },
+          {
+            "id": "restaurant-cafe-wall-29",
+            "vertical": false,
+            "x": 1.62,
+            "y": 8.703199999999999,
+            "length": 3.2
+          },
+          {
+            "id": "restaurant-cafe-wall-30",
+            "vertical": false,
+            "x": 1.62,
+            "y": 12.4272,
+            "length": 3.2
+          },
+          {
+            "id": "restaurant-cafe-wall-31",
+            "vertical": false,
+            "x": 1.62,
+            "y": 16.5236,
+            "length": 3.2
+          },
+          {
+            "id": "restaurant-cafe-wall-32",
+            "vertical": false,
+            "x": 8.12,
+            "y": 17.020000000000003,
+            "length": 5.260000000000002
+          }
+        ],
+        "openings": [
+          {
+            "id": "restaurant-cafe-entry-0",
+            "wallId": "restaurant-cafe-wall-14",
+            "offset": 0.5999999999999996,
+            "width": 1,
+            "kind": "door",
+            "entryGenerated": true,
+            "entryRole": "main"
+          },
+          {
+            "id": "restaurant-cafe-entry-1",
+            "wallId": "restaurant-cafe-wall-13",
+            "offset": 0.04999999999999982,
+            "width": 1,
+            "kind": "door",
+            "entryGenerated": true,
+            "entryRole": "service"
+          },
+          {
+            "id": "restaurant-cafe-access-2",
+            "wallId": "restaurant-cafe-wall-0",
+            "offset": 3.13,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-3",
+            "wallId": "restaurant-cafe-wall-1",
+            "offset": 6.820000000000002,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-4",
+            "wallId": "restaurant-cafe-wall-2",
+            "offset": 3.13,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-5",
+            "wallId": "restaurant-cafe-wall-3",
+            "offset": 0.14999999999999947,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-6",
+            "wallId": "restaurant-cafe-wall-4",
+            "offset": 4.420000000000001,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-7",
+            "wallId": "restaurant-cafe-wall-5",
+            "offset": 1.3500000000000014,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-8",
+            "wallId": "restaurant-cafe-wall-10",
+            "offset": 0.6499999999999995,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-9",
+            "wallId": "restaurant-cafe-wall-11",
+            "offset": 2.1800000000000015,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-10",
+            "wallId": "restaurant-cafe-wall-16",
+            "offset": 2.901600000000001,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-11",
+            "wallId": "restaurant-cafe-wall-17",
+            "offset": 1.4120000000000008,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-12",
+            "wallId": "restaurant-cafe-wall-18",
+            "offset": 1.5982000000000003,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-13",
+            "wallId": "restaurant-cafe-wall-19",
+            "offset": 1.598200000000002,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-access-14",
+            "wallId": "restaurant-cafe-wall-24",
+            "offset": 2.1800000000000015,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-window-15",
+            "wallId": "restaurant-cafe-wall-25",
+            "offset": 3.0516000000000005,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-window-16",
+            "wallId": "restaurant-cafe-wall-26",
+            "offset": 1.5619999999999994,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-window-17",
+            "wallId": "restaurant-cafe-wall-27",
+            "offset": 1.748199999999997,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-window-18",
+            "wallId": "restaurant-cafe-wall-28",
+            "offset": 1.7482000000000006,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-window-19",
+            "wallId": "restaurant-cafe-wall-9",
+            "offset": 2.33,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-window-20",
+            "wallId": "restaurant-cafe-wall-22",
+            "offset": 4.269999999999999,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "restaurant-cafe-window-21",
+            "wallId": "restaurant-cafe-wall-15",
+            "offset": 2.030000000000001,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          }
+        ]
+      }
+    ]
+  },
+  "derived": {
+    "area": 218.97,
+    "total": 437.94,
+    "coverage": 60.83,
+    "far": 1.22,
+    "people": 44,
+    "wet": 6,
+    "water": 1980,
+    "load": 35.04,
+    "cooling": 14.6,
+    "base": 10510617.600000001,
+    "cost": 11561679.36,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 5465521.15
+      },
+      {
+        "label": "Finishes",
+        "value": 2312335.87
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 945955.58
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 735743.23
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 630637.06
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 420424.7
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 5
+      },
+      {
+        "label": "Structure",
+        "start": 7,
+        "duration": 8
+      },
+      {
+        "label": "Envelope & services",
+        "start": 15,
+        "duration": 6
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 21,
+        "duration": 6
+      }
+    ],
+    "weeks": 27,
+    "wallLength": 288.4,
+    "openingArea": 66.3
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Concept stair fits: two 1 m flights, 18 risers over an assumed 3.2 m storey, 260 mm treads and 1 m landings. Floor alignment, room access, headroom, guarding and escape require review."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

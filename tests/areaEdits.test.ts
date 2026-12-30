@@ -5,7 +5,8 @@ import { generate, geometryIssues, round } from '../src/engine.ts';
 import { applyPlan, validatePlan, type IntentContext } from '../src/harness.ts';
 import { applyRoomAreas, AreaEditError } from '../src/areaEdits.ts';
 import { createAgent, AgentError, systemPrompt } from '../server/agent.ts';
-const proposal=generate(defaults)[1];
+// Preserve the original narrow-corridor geometry for this historical area-edit regression.
+const proposal=generate({...defaults,floors:1})[1];
 const kitchen=proposal.rooms.find(r=>r.name==='Kitchen')!,hall=proposal.rooms.find(r=>r.kind==='service')!;
 const prompt='i want you to decrease size of kitchen to 33.32 sqm and increase circulation reserve from 27.08 sqm to 28.08 sqm';
 const ctx:IntentContext={prompt,brief:defaults,proposal};

@@ -1,0 +1,749 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "House",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "house-side",
+    "title": "Side-gallery family home",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "house-side",
+    "referenceIds": [
+      "research-house-court"
+    ],
+    "rooms": [
+      {
+        "id": "house-side-room-0",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 11.18,
+        "y": 2,
+        "w": 2.2,
+        "h": 4.08,
+        "circulation": true,
+        "stairCore": true,
+        "publicAccess": false,
+        "stairReverse": true
+      },
+      {
+        "id": "house-side-room-1",
+        "name": "Side circulation gallery",
+        "kind": "service",
+        "x": 11.18,
+        "y": 6.08,
+        "w": 2.2,
+        "h": 14.540000000000001,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "house-side-room-2",
+        "name": "Bedroom 1",
+        "kind": "bed",
+        "x": 1.62,
+        "y": 2,
+        "w": 9.559999999999999,
+        "h": 5.2,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "house-side-room-3",
+        "name": "Bath",
+        "kind": "wet",
+        "x": 1.62,
+        "y": 7.2,
+        "w": 9.559999999999999,
+        "h": 2.4,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "house-side-room-4",
+        "name": "Kitchen",
+        "kind": "wet",
+        "x": 1.62,
+        "y": 9.6,
+        "w": 9.559999999999999,
+        "h": 3.4,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "house-side-room-5",
+        "name": "Living and dining",
+        "kind": "living",
+        "x": 1.62,
+        "y": 13,
+        "w": 9.559999999999999,
+        "h": 7.620000000000001,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true
+      }
+    ],
+    "walls": [
+      {
+        "id": "house-side-wall-0",
+        "vertical": true,
+        "x": 11.18,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "house-side-wall-1",
+        "vertical": true,
+        "x": 11.18,
+        "y": 6.08,
+        "length": 1.12
+      },
+      {
+        "id": "house-side-wall-2",
+        "vertical": true,
+        "x": 11.18,
+        "y": 7.2,
+        "length": 2.3999999999999995
+      },
+      {
+        "id": "house-side-wall-3",
+        "vertical": true,
+        "x": 11.18,
+        "y": 9.6,
+        "length": 3.4000000000000004
+      },
+      {
+        "id": "house-side-wall-4",
+        "vertical": true,
+        "x": 11.18,
+        "y": 13,
+        "length": 7.620000000000001
+      },
+      {
+        "id": "house-side-wall-5",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "house-side-wall-6",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 6.08,
+        "length": 14.540000000000001
+      },
+      {
+        "id": "house-side-wall-7",
+        "vertical": false,
+        "x": 1.62,
+        "y": 2,
+        "length": 9.559999999999999
+      },
+      {
+        "id": "house-side-wall-8",
+        "vertical": false,
+        "x": 11.18,
+        "y": 2,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "house-side-wall-9",
+        "vertical": false,
+        "x": 11.18,
+        "y": 6.08,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "house-side-wall-10",
+        "vertical": false,
+        "x": 1.62,
+        "y": 20.62,
+        "length": 9.559999999999999
+      },
+      {
+        "id": "house-side-wall-11",
+        "vertical": false,
+        "x": 11.18,
+        "y": 20.62,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "house-side-wall-12",
+        "vertical": true,
+        "x": 1.62,
+        "y": 2,
+        "length": 5.2
+      },
+      {
+        "id": "house-side-wall-13",
+        "vertical": true,
+        "x": 1.62,
+        "y": 7.2,
+        "length": 2.3999999999999995
+      },
+      {
+        "id": "house-side-wall-14",
+        "vertical": true,
+        "x": 1.62,
+        "y": 9.6,
+        "length": 3.4000000000000004
+      },
+      {
+        "id": "house-side-wall-15",
+        "vertical": true,
+        "x": 1.62,
+        "y": 13,
+        "length": 7.620000000000001
+      },
+      {
+        "id": "house-side-wall-16",
+        "vertical": false,
+        "x": 1.62,
+        "y": 7.2,
+        "length": 9.559999999999999
+      },
+      {
+        "id": "house-side-wall-17",
+        "vertical": false,
+        "x": 1.62,
+        "y": 9.6,
+        "length": 9.559999999999999
+      },
+      {
+        "id": "house-side-wall-18",
+        "vertical": false,
+        "x": 1.62,
+        "y": 13,
+        "length": 9.559999999999999
+      }
+    ],
+    "openings": [
+      {
+        "id": "house-side-entry-0",
+        "wallId": "house-side-wall-11",
+        "offset": 0.6000000000000005,
+        "width": 1,
+        "kind": "door",
+        "entryGenerated": true,
+        "entryRole": "main"
+      },
+      {
+        "id": "house-side-access-1",
+        "wallId": "house-side-wall-0",
+        "offset": 3.13,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-side-access-2",
+        "wallId": "house-side-wall-1",
+        "offset": 0.11000000000000032,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-side-access-3",
+        "wallId": "house-side-wall-2",
+        "offset": 0.75,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-side-access-4",
+        "wallId": "house-side-wall-3",
+        "offset": 1.2500000000000018,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-side-access-5",
+        "wallId": "house-side-wall-4",
+        "offset": 3.360000000000003,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-side-access-6",
+        "wallId": "house-side-wall-9",
+        "offset": 0.6500000000000021,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-side-window-7",
+        "wallId": "house-side-wall-7",
+        "offset": 4.180000000000001,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "house-side-window-8",
+        "wallId": "house-side-wall-13",
+        "offset": 0.8999999999999995,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "house-side-window-9",
+        "wallId": "house-side-wall-14",
+        "offset": 1.4000000000000004,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "house-side-window-10",
+        "wallId": "house-side-wall-10",
+        "offset": 4.180000000000001,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      }
+    ],
+    "floorLayouts": [
+      {
+        "floorIndex": 1,
+        "rooms": [
+          {
+            "id": "house-side-room-0",
+            "name": "Stair / circulation reserve",
+            "kind": "service",
+            "x": 11.18,
+            "y": 2,
+            "w": 2.2,
+            "h": 4.08,
+            "circulation": true,
+            "stairCore": true,
+            "publicAccess": false,
+            "stairReverse": true
+          },
+          {
+            "id": "house-side-room-1",
+            "name": "Side circulation gallery",
+            "kind": "service",
+            "x": 11.18,
+            "y": 6.08,
+            "w": 2.2,
+            "h": 14.540000000000001,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "house-side-room-2",
+            "name": "Bedroom 2",
+            "kind": "bed",
+            "x": 1.62,
+            "y": 2,
+            "w": 9.559999999999999,
+            "h": 5.2,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "house-side-room-3",
+            "name": "Bath",
+            "kind": "wet",
+            "x": 1.62,
+            "y": 7.2,
+            "w": 9.559999999999999,
+            "h": 2.4,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "house-side-room-4",
+            "name": "Bedroom 3",
+            "kind": "bed",
+            "x": 1.62,
+            "y": 9.6,
+            "w": 9.559999999999999,
+            "h": 3.4,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "house-side-room-5",
+            "name": "Family lounge",
+            "kind": "living",
+            "x": 1.62,
+            "y": 13,
+            "w": 9.559999999999999,
+            "h": 7.620000000000001,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true
+          }
+        ],
+        "walls": [
+          {
+            "id": "house-side-wall-0",
+            "vertical": true,
+            "x": 11.18,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "house-side-wall-1",
+            "vertical": true,
+            "x": 11.18,
+            "y": 6.08,
+            "length": 1.12
+          },
+          {
+            "id": "house-side-wall-2",
+            "vertical": true,
+            "x": 11.18,
+            "y": 7.2,
+            "length": 2.3999999999999995
+          },
+          {
+            "id": "house-side-wall-3",
+            "vertical": true,
+            "x": 11.18,
+            "y": 9.6,
+            "length": 3.4000000000000004
+          },
+          {
+            "id": "house-side-wall-4",
+            "vertical": true,
+            "x": 11.18,
+            "y": 13,
+            "length": 7.620000000000001
+          },
+          {
+            "id": "house-side-wall-5",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "house-side-wall-6",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 6.08,
+            "length": 14.540000000000001
+          },
+          {
+            "id": "house-side-wall-7",
+            "vertical": false,
+            "x": 1.62,
+            "y": 2,
+            "length": 9.559999999999999
+          },
+          {
+            "id": "house-side-wall-8",
+            "vertical": false,
+            "x": 11.18,
+            "y": 2,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "house-side-wall-9",
+            "vertical": false,
+            "x": 11.18,
+            "y": 6.08,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "house-side-wall-10",
+            "vertical": false,
+            "x": 1.62,
+            "y": 20.62,
+            "length": 9.559999999999999
+          },
+          {
+            "id": "house-side-wall-11",
+            "vertical": false,
+            "x": 11.18,
+            "y": 20.62,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "house-side-wall-12",
+            "vertical": true,
+            "x": 1.62,
+            "y": 2,
+            "length": 5.2
+          },
+          {
+            "id": "house-side-wall-13",
+            "vertical": true,
+            "x": 1.62,
+            "y": 7.2,
+            "length": 2.3999999999999995
+          },
+          {
+            "id": "house-side-wall-14",
+            "vertical": true,
+            "x": 1.62,
+            "y": 9.6,
+            "length": 3.4000000000000004
+          },
+          {
+            "id": "house-side-wall-15",
+            "vertical": true,
+            "x": 1.62,
+            "y": 13,
+            "length": 7.620000000000001
+          },
+          {
+            "id": "house-side-wall-16",
+            "vertical": false,
+            "x": 1.62,
+            "y": 7.2,
+            "length": 9.559999999999999
+          },
+          {
+            "id": "house-side-wall-17",
+            "vertical": false,
+            "x": 1.62,
+            "y": 9.6,
+            "length": 9.559999999999999
+          },
+          {
+            "id": "house-side-wall-18",
+            "vertical": false,
+            "x": 1.62,
+            "y": 13,
+            "length": 9.559999999999999
+          }
+        ],
+        "openings": [
+          {
+            "id": "house-side-entry-0",
+            "wallId": "house-side-wall-11",
+            "offset": 0.6000000000000005,
+            "width": 1,
+            "kind": "door",
+            "entryGenerated": true,
+            "entryRole": "main"
+          },
+          {
+            "id": "house-side-access-1",
+            "wallId": "house-side-wall-0",
+            "offset": 3.13,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-side-access-2",
+            "wallId": "house-side-wall-1",
+            "offset": 0.11000000000000032,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-side-access-3",
+            "wallId": "house-side-wall-2",
+            "offset": 0.75,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-side-access-4",
+            "wallId": "house-side-wall-3",
+            "offset": 1.2500000000000018,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-side-access-5",
+            "wallId": "house-side-wall-4",
+            "offset": 3.360000000000003,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-side-access-6",
+            "wallId": "house-side-wall-9",
+            "offset": 0.6500000000000021,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-side-window-7",
+            "wallId": "house-side-wall-7",
+            "offset": 4.180000000000001,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "house-side-window-8",
+            "wallId": "house-side-wall-13",
+            "offset": 0.8999999999999995,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "house-side-window-9",
+            "wallId": "house-side-wall-14",
+            "offset": 1.1000000000000014,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "house-side-window-10",
+            "wallId": "house-side-wall-10",
+            "offset": 4.180000000000001,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          }
+        ]
+      }
+    ]
+  },
+  "derived": {
+    "area": 218.97,
+    "total": 437.94,
+    "coverage": 60.83,
+    "far": 1.22,
+    "people": 18,
+    "wet": 3,
+    "water": 2430,
+    "load": 19.71,
+    "cooling": 14.6,
+    "base": 10510617.6,
+    "cost": 11561679.36,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 5465521.15
+      },
+      {
+        "label": "Finishes",
+        "value": 2312335.87
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 945955.58
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 735743.23
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 630637.06
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 420424.7
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 5
+      },
+      {
+        "label": "Structure",
+        "start": 7,
+        "duration": 8
+      },
+      {
+        "label": "Envelope & services",
+        "start": 15,
+        "duration": 6
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 21,
+        "duration": 6
+      }
+    ],
+    "weeks": 27,
+    "wallLength": 220.52,
+    "openingArea": 34.14
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Concept stair fits: two 1 m flights, 18 risers over an assumed 3.2 m storey, 260 mm treads and 1 m landings. Floor alignment, room access, headroom, guarding and escape require review."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

@@ -6,7 +6,8 @@ import { validatePlan } from '../src/harness.ts';
 import { createAgent, AgentError } from '../server/agent.ts';
 import { validationFeedback } from '../server/validationFeedback.ts';
 import { buildChangePreview } from '../src/changePreview.ts';
-const proposal=generate(defaults)[1],kitchen=proposal.rooms.find(r=>r.name==='Kitchen')!,hall=proposal.rooms.find(r=>r.kind==='service')!;
+// Preserve the original narrow-corridor geometry for this historical area-edit regression.
+const proposal=generate({...defaults,floors:1})[1],kitchen=proposal.rooms.find(r=>r.name==='Kitchen')!,hall=proposal.rooms.find(r=>r.kind==='service')!;
 const prompt='Reduce the Kitchen’s floor area to 33.32 m² and increase the Circulation Reserve from 27.08 m² to 28.08 m².';
 const ctx={prompt,brief:defaults,proposal};
 const plan={status:'proposed',commands:[{operation:'set_room_area',target:'Kitchen',field:'area',number:33.32,text:null,evidence:"Kitchen's floor area to 33.32 m2"},{operation:'set_room_area',target:'Circulation Reserve',field:'area',number:28.08,text:null,evidence:'Circulation Reserve from 27.08 m2 to 28.08 m2'}],missing:[]};

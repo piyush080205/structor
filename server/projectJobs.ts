@@ -47,7 +47,7 @@ async function execute(owner:string,projectId:string,id:string,input:Instruction
   if(signal.aborted)return;
   await database().query("UPDATE structor.jobs SET progress=65,updated_at=now() WHERE id=$1 AND status='running'",[id]);
   if(intent.status==='needs_information'){await finish(owner,projectId,id,input,{status:'needs_information',question:intentQuestion(intent),intent});return;}
-  if(intent.status==='unsupported'){await finish(owner,projectId,id,input,{status:'unsupported',message:'This request needs specialist design work. Supported changes include room names and sizes, internal partitions, doors, windows, brief requirements and indicative allowances.',intent});return;}
+  if(intent.status==='unsupported'){await finish(owner,projectId,id,input,{status:'unsupported',message:'This request needs specialist review. For Siliguri rule questions, open Approval documents and choose Ask rulebook AI. Plan changes can include room names and sizes, internal partitions, doors, windows, brief requirements and indicative allowances.',intent});return;}
   await finish(owner,projectId,id,input,{status:'ready',intent},operations);
  }catch(error){
   if(signal.aborted)return;

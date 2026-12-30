@@ -1,0 +1,1227 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Office",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "office-suite",
+    "title": "Cellular office suite",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "office-suite",
+    "referenceIds": [
+      "research-office-zones"
+    ],
+    "rooms": [
+      {
+        "id": "office-suite-room-0",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 6.3999999999999995,
+        "y": 2,
+        "w": 2.2,
+        "h": 4.08,
+        "circulation": true,
+        "stairCore": true,
+        "publicAccess": false,
+        "stairReverse": true
+      },
+      {
+        "id": "office-suite-room-1",
+        "name": "Central office corridor",
+        "kind": "service",
+        "x": 6.3999999999999995,
+        "y": 6.08,
+        "w": 2.2,
+        "h": 14.540000000000001,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-suite-room-2",
+        "name": "Meeting cross corridor",
+        "kind": "service",
+        "x": 1.62,
+        "y": 6.08,
+        "w": 4.779999999999999,
+        "h": 1.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-suite-room-3",
+        "name": "Support cross corridor",
+        "kind": "service",
+        "x": 8.6,
+        "y": 6.08,
+        "w": 4.78,
+        "h": 1.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-suite-room-4",
+        "name": "Conference room",
+        "kind": "work",
+        "x": 1.62,
+        "y": 2,
+        "w": 4.779999999999999,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-suite-room-5",
+        "name": "Pantry",
+        "kind": "wet",
+        "x": 8.6,
+        "y": 2,
+        "w": 2.39,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-suite-room-6",
+        "name": "Toilet",
+        "kind": "wet",
+        "x": 10.989999999999998,
+        "y": 2,
+        "w": 2.39,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-suite-room-7",
+        "name": "Office 1",
+        "kind": "work",
+        "x": 1.62,
+        "y": 7.28,
+        "w": 4.779999999999999,
+        "h": 6.67,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-suite-room-8",
+        "name": "Office 2",
+        "kind": "work",
+        "x": 1.62,
+        "y": 13.95,
+        "w": 4.779999999999999,
+        "h": 6.67,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-suite-room-9",
+        "name": "Office 3",
+        "kind": "work",
+        "x": 8.6,
+        "y": 7.28,
+        "w": 4.78,
+        "h": 6.67,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-suite-room-10",
+        "name": "Reception and waiting",
+        "kind": "work",
+        "x": 8.6,
+        "y": 13.95,
+        "w": 4.78,
+        "h": 6.67,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true
+      }
+    ],
+    "walls": [
+      {
+        "id": "office-suite-wall-0",
+        "vertical": true,
+        "x": 6.3999999999999995,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "office-suite-wall-1",
+        "vertical": true,
+        "x": 6.3999999999999995,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "office-suite-wall-2",
+        "vertical": true,
+        "x": 6.3999999999999995,
+        "y": 7.28,
+        "length": 6.669999999999999
+      },
+      {
+        "id": "office-suite-wall-3",
+        "vertical": true,
+        "x": 6.3999999999999995,
+        "y": 13.95,
+        "length": 6.670000000000002
+      },
+      {
+        "id": "office-suite-wall-4",
+        "vertical": true,
+        "x": 8.6,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "office-suite-wall-5",
+        "vertical": true,
+        "x": 8.6,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "office-suite-wall-6",
+        "vertical": true,
+        "x": 8.6,
+        "y": 7.28,
+        "length": 6.669999999999999
+      },
+      {
+        "id": "office-suite-wall-7",
+        "vertical": true,
+        "x": 8.6,
+        "y": 13.95,
+        "length": 6.670000000000002
+      },
+      {
+        "id": "office-suite-wall-8",
+        "vertical": false,
+        "x": 1.62,
+        "y": 2,
+        "length": 4.78
+      },
+      {
+        "id": "office-suite-wall-9",
+        "vertical": false,
+        "x": 6.4,
+        "y": 2,
+        "length": 2.1999999999999993
+      },
+      {
+        "id": "office-suite-wall-10",
+        "vertical": false,
+        "x": 8.6,
+        "y": 2,
+        "length": 2.3900000000000006
+      },
+      {
+        "id": "office-suite-wall-11",
+        "vertical": false,
+        "x": 10.99,
+        "y": 2,
+        "length": 2.3900000000000006
+      },
+      {
+        "id": "office-suite-wall-12",
+        "vertical": false,
+        "x": 1.62,
+        "y": 6.08,
+        "length": 4.78
+      },
+      {
+        "id": "office-suite-wall-13",
+        "vertical": false,
+        "x": 6.4,
+        "y": 6.08,
+        "length": 2.1999999999999993
+      },
+      {
+        "id": "office-suite-wall-14",
+        "vertical": false,
+        "x": 8.6,
+        "y": 6.08,
+        "length": 2.3900000000000006
+      },
+      {
+        "id": "office-suite-wall-15",
+        "vertical": false,
+        "x": 10.99,
+        "y": 6.08,
+        "length": 2.3900000000000006
+      },
+      {
+        "id": "office-suite-wall-16",
+        "vertical": false,
+        "x": 1.62,
+        "y": 20.62,
+        "length": 4.78
+      },
+      {
+        "id": "office-suite-wall-17",
+        "vertical": false,
+        "x": 6.4,
+        "y": 20.62,
+        "length": 2.1999999999999993
+      },
+      {
+        "id": "office-suite-wall-18",
+        "vertical": false,
+        "x": 8.6,
+        "y": 20.62,
+        "length": 4.780000000000001
+      },
+      {
+        "id": "office-suite-wall-19",
+        "vertical": true,
+        "x": 1.62,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "office-suite-wall-20",
+        "vertical": true,
+        "x": 1.62,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "office-suite-wall-21",
+        "vertical": true,
+        "x": 1.62,
+        "y": 7.28,
+        "length": 6.669999999999999
+      },
+      {
+        "id": "office-suite-wall-22",
+        "vertical": true,
+        "x": 1.62,
+        "y": 13.95,
+        "length": 6.670000000000002
+      },
+      {
+        "id": "office-suite-wall-23",
+        "vertical": false,
+        "x": 1.62,
+        "y": 7.28,
+        "length": 4.78
+      },
+      {
+        "id": "office-suite-wall-24",
+        "vertical": false,
+        "x": 8.6,
+        "y": 7.28,
+        "length": 4.780000000000001
+      },
+      {
+        "id": "office-suite-wall-25",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "office-suite-wall-26",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "office-suite-wall-27",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 7.28,
+        "length": 6.669999999999999
+      },
+      {
+        "id": "office-suite-wall-28",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 13.95,
+        "length": 6.670000000000002
+      },
+      {
+        "id": "office-suite-wall-29",
+        "vertical": true,
+        "x": 10.99,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "office-suite-wall-30",
+        "vertical": false,
+        "x": 1.62,
+        "y": 13.95,
+        "length": 4.78
+      },
+      {
+        "id": "office-suite-wall-31",
+        "vertical": false,
+        "x": 8.6,
+        "y": 13.95,
+        "length": 4.780000000000001
+      }
+    ],
+    "openings": [
+      {
+        "id": "office-suite-entry-0",
+        "wallId": "office-suite-wall-17",
+        "offset": 0.5999999999999996,
+        "width": 1,
+        "kind": "door",
+        "entryGenerated": true,
+        "entryRole": "main"
+      },
+      {
+        "id": "office-suite-access-1",
+        "wallId": "office-suite-wall-0",
+        "offset": 3.13,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-2",
+        "wallId": "office-suite-wall-1",
+        "offset": 0.14999999999999947,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-3",
+        "wallId": "office-suite-wall-2",
+        "offset": 2.8850000000000007,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-4",
+        "wallId": "office-suite-wall-3",
+        "offset": 2.8850000000000016,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-5",
+        "wallId": "office-suite-wall-4",
+        "offset": 3.13,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-6",
+        "wallId": "office-suite-wall-5",
+        "offset": 0.14999999999999947,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-7",
+        "wallId": "office-suite-wall-6",
+        "offset": 2.8850000000000007,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-8",
+        "wallId": "office-suite-wall-7",
+        "offset": 2.8850000000000016,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-9",
+        "wallId": "office-suite-wall-12",
+        "offset": 1.9399999999999995,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-10",
+        "wallId": "office-suite-wall-13",
+        "offset": 0.6499999999999995,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-11",
+        "wallId": "office-suite-wall-14",
+        "offset": 0.745000000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-12",
+        "wallId": "office-suite-wall-15",
+        "offset": 0.745000000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-13",
+        "wallId": "office-suite-wall-23",
+        "offset": 1.9399999999999995,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-access-14",
+        "wallId": "office-suite-wall-24",
+        "offset": 1.9400000000000013,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-suite-window-15",
+        "wallId": "office-suite-wall-8",
+        "offset": 1.7900000000000005,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-suite-window-16",
+        "wallId": "office-suite-wall-10",
+        "offset": 0.8949999999999996,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-suite-window-17",
+        "wallId": "office-suite-wall-25",
+        "offset": 1.7400000000000002,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-suite-window-18",
+        "wallId": "office-suite-wall-21",
+        "offset": 2.7350000000000003,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-suite-window-19",
+        "wallId": "office-suite-wall-22",
+        "offset": 2.7349999999999994,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-suite-window-20",
+        "wallId": "office-suite-wall-27",
+        "offset": 2.7350000000000003,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-suite-window-21",
+        "wallId": "office-suite-wall-28",
+        "offset": 2.7349999999999994,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      }
+    ],
+    "floorLayouts": [
+      {
+        "floorIndex": 1,
+        "rooms": [
+          {
+            "id": "office-suite-room-0",
+            "name": "Stair / circulation reserve",
+            "kind": "service",
+            "x": 6.3999999999999995,
+            "y": 2,
+            "w": 2.2,
+            "h": 4.08,
+            "circulation": true,
+            "stairCore": true,
+            "publicAccess": false,
+            "stairReverse": true
+          },
+          {
+            "id": "office-suite-room-1",
+            "name": "Central office corridor",
+            "kind": "service",
+            "x": 6.3999999999999995,
+            "y": 6.08,
+            "w": 2.2,
+            "h": 14.540000000000001,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-suite-room-2",
+            "name": "Meeting cross corridor",
+            "kind": "service",
+            "x": 1.62,
+            "y": 6.08,
+            "w": 4.779999999999999,
+            "h": 1.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-suite-room-3",
+            "name": "Support cross corridor",
+            "kind": "service",
+            "x": 8.6,
+            "y": 6.08,
+            "w": 4.78,
+            "h": 1.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-suite-room-4",
+            "name": "Conference room",
+            "kind": "work",
+            "x": 1.62,
+            "y": 2,
+            "w": 4.779999999999999,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-suite-room-5",
+            "name": "Pantry",
+            "kind": "wet",
+            "x": 8.6,
+            "y": 2,
+            "w": 2.39,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-suite-room-6",
+            "name": "Toilet",
+            "kind": "wet",
+            "x": 10.989999999999998,
+            "y": 2,
+            "w": 2.39,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-suite-room-7",
+            "name": "Office 1",
+            "kind": "work",
+            "x": 1.62,
+            "y": 7.28,
+            "w": 4.779999999999999,
+            "h": 6.67,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-suite-room-8",
+            "name": "Office 2",
+            "kind": "work",
+            "x": 1.62,
+            "y": 13.95,
+            "w": 4.779999999999999,
+            "h": 6.67,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-suite-room-9",
+            "name": "Office 3",
+            "kind": "work",
+            "x": 8.6,
+            "y": 7.28,
+            "w": 4.78,
+            "h": 6.67,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-suite-room-10",
+            "name": "Reception and waiting",
+            "kind": "work",
+            "x": 8.6,
+            "y": 13.95,
+            "w": 4.78,
+            "h": 6.67,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true
+          }
+        ],
+        "walls": [
+          {
+            "id": "office-suite-wall-0",
+            "vertical": true,
+            "x": 6.3999999999999995,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "office-suite-wall-1",
+            "vertical": true,
+            "x": 6.3999999999999995,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "office-suite-wall-2",
+            "vertical": true,
+            "x": 6.3999999999999995,
+            "y": 7.28,
+            "length": 6.669999999999999
+          },
+          {
+            "id": "office-suite-wall-3",
+            "vertical": true,
+            "x": 6.3999999999999995,
+            "y": 13.95,
+            "length": 6.670000000000002
+          },
+          {
+            "id": "office-suite-wall-4",
+            "vertical": true,
+            "x": 8.6,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "office-suite-wall-5",
+            "vertical": true,
+            "x": 8.6,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "office-suite-wall-6",
+            "vertical": true,
+            "x": 8.6,
+            "y": 7.28,
+            "length": 6.669999999999999
+          },
+          {
+            "id": "office-suite-wall-7",
+            "vertical": true,
+            "x": 8.6,
+            "y": 13.95,
+            "length": 6.670000000000002
+          },
+          {
+            "id": "office-suite-wall-8",
+            "vertical": false,
+            "x": 1.62,
+            "y": 2,
+            "length": 4.78
+          },
+          {
+            "id": "office-suite-wall-9",
+            "vertical": false,
+            "x": 6.4,
+            "y": 2,
+            "length": 2.1999999999999993
+          },
+          {
+            "id": "office-suite-wall-10",
+            "vertical": false,
+            "x": 8.6,
+            "y": 2,
+            "length": 2.3900000000000006
+          },
+          {
+            "id": "office-suite-wall-11",
+            "vertical": false,
+            "x": 10.99,
+            "y": 2,
+            "length": 2.3900000000000006
+          },
+          {
+            "id": "office-suite-wall-12",
+            "vertical": false,
+            "x": 1.62,
+            "y": 6.08,
+            "length": 4.78
+          },
+          {
+            "id": "office-suite-wall-13",
+            "vertical": false,
+            "x": 6.4,
+            "y": 6.08,
+            "length": 2.1999999999999993
+          },
+          {
+            "id": "office-suite-wall-14",
+            "vertical": false,
+            "x": 8.6,
+            "y": 6.08,
+            "length": 2.3900000000000006
+          },
+          {
+            "id": "office-suite-wall-15",
+            "vertical": false,
+            "x": 10.99,
+            "y": 6.08,
+            "length": 2.3900000000000006
+          },
+          {
+            "id": "office-suite-wall-16",
+            "vertical": false,
+            "x": 1.62,
+            "y": 20.62,
+            "length": 4.78
+          },
+          {
+            "id": "office-suite-wall-17",
+            "vertical": false,
+            "x": 6.4,
+            "y": 20.62,
+            "length": 2.1999999999999993
+          },
+          {
+            "id": "office-suite-wall-18",
+            "vertical": false,
+            "x": 8.6,
+            "y": 20.62,
+            "length": 4.780000000000001
+          },
+          {
+            "id": "office-suite-wall-19",
+            "vertical": true,
+            "x": 1.62,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "office-suite-wall-20",
+            "vertical": true,
+            "x": 1.62,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "office-suite-wall-21",
+            "vertical": true,
+            "x": 1.62,
+            "y": 7.28,
+            "length": 6.669999999999999
+          },
+          {
+            "id": "office-suite-wall-22",
+            "vertical": true,
+            "x": 1.62,
+            "y": 13.95,
+            "length": 6.670000000000002
+          },
+          {
+            "id": "office-suite-wall-23",
+            "vertical": false,
+            "x": 1.62,
+            "y": 7.28,
+            "length": 4.78
+          },
+          {
+            "id": "office-suite-wall-24",
+            "vertical": false,
+            "x": 8.6,
+            "y": 7.28,
+            "length": 4.780000000000001
+          },
+          {
+            "id": "office-suite-wall-25",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "office-suite-wall-26",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "office-suite-wall-27",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 7.28,
+            "length": 6.669999999999999
+          },
+          {
+            "id": "office-suite-wall-28",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 13.95,
+            "length": 6.670000000000002
+          },
+          {
+            "id": "office-suite-wall-29",
+            "vertical": true,
+            "x": 10.99,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "office-suite-wall-30",
+            "vertical": false,
+            "x": 1.62,
+            "y": 13.95,
+            "length": 4.78
+          },
+          {
+            "id": "office-suite-wall-31",
+            "vertical": false,
+            "x": 8.6,
+            "y": 13.95,
+            "length": 4.780000000000001
+          }
+        ],
+        "openings": [
+          {
+            "id": "office-suite-entry-0",
+            "wallId": "office-suite-wall-17",
+            "offset": 0.5999999999999996,
+            "width": 1,
+            "kind": "door",
+            "entryGenerated": true,
+            "entryRole": "main"
+          },
+          {
+            "id": "office-suite-access-1",
+            "wallId": "office-suite-wall-0",
+            "offset": 3.13,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-2",
+            "wallId": "office-suite-wall-1",
+            "offset": 0.14999999999999947,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-3",
+            "wallId": "office-suite-wall-2",
+            "offset": 2.8850000000000007,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-4",
+            "wallId": "office-suite-wall-3",
+            "offset": 2.8850000000000016,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-5",
+            "wallId": "office-suite-wall-4",
+            "offset": 3.13,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-6",
+            "wallId": "office-suite-wall-5",
+            "offset": 0.14999999999999947,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-7",
+            "wallId": "office-suite-wall-6",
+            "offset": 2.8850000000000007,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-8",
+            "wallId": "office-suite-wall-7",
+            "offset": 2.8850000000000016,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-9",
+            "wallId": "office-suite-wall-12",
+            "offset": 1.9399999999999995,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-10",
+            "wallId": "office-suite-wall-13",
+            "offset": 0.6499999999999995,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-11",
+            "wallId": "office-suite-wall-14",
+            "offset": 0.745000000000001,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-12",
+            "wallId": "office-suite-wall-15",
+            "offset": 0.745000000000001,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-13",
+            "wallId": "office-suite-wall-23",
+            "offset": 1.9399999999999995,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-access-14",
+            "wallId": "office-suite-wall-24",
+            "offset": 1.9400000000000013,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-suite-window-15",
+            "wallId": "office-suite-wall-8",
+            "offset": 1.7900000000000005,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-suite-window-16",
+            "wallId": "office-suite-wall-10",
+            "offset": 0.8949999999999996,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-suite-window-17",
+            "wallId": "office-suite-wall-25",
+            "offset": 1.7400000000000002,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-suite-window-18",
+            "wallId": "office-suite-wall-21",
+            "offset": 2.7350000000000003,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-suite-window-19",
+            "wallId": "office-suite-wall-22",
+            "offset": 2.7349999999999994,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-suite-window-20",
+            "wallId": "office-suite-wall-27",
+            "offset": 2.7350000000000003,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-suite-window-21",
+            "wallId": "office-suite-wall-28",
+            "offset": 2.7349999999999994,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          }
+        ]
+      }
+    ]
+  },
+  "derived": {
+    "area": 218.97,
+    "total": 437.94,
+    "coverage": 60.83,
+    "far": 1.22,
+    "people": 44,
+    "wet": 4,
+    "water": 1980,
+    "load": 35.04,
+    "cooling": 14.6,
+    "base": 10510617.6,
+    "cost": 11561679.36,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 5465521.15
+      },
+      {
+        "label": "Finishes",
+        "value": 2312335.87
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 945955.58
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 735743.23
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 630637.06
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 420424.7
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 5
+      },
+      {
+        "label": "Structure",
+        "start": 7,
+        "duration": 8
+      },
+      {
+        "label": "Envelope & services",
+        "start": 15,
+        "duration": 6
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 21,
+        "duration": 6
+      }
+    ],
+    "weeks": 27,
+    "wallLength": 265.92,
+    "openingArea": 72.3
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Concept stair fits: two 1 m flights, 18 risers over an assumed 3.2 m storey, 260 mm treads and 1 m landings. Floor alignment, room access, headroom, guarding and escape require review."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

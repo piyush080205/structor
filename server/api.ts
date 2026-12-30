@@ -9,6 +9,9 @@ import { generate } from '../src/engine.ts';
 import { briefSchema } from '../src/model.ts';
 import { startInstruction, cancelInstruction, answerInstruction, retryInstruction } from './instructions.ts';
 import { uploadAsset, downloadAsset, cleanupAbandonedAssets } from './assets.ts';
+import { createPlanningAssistant, planningErrorMessage, planningQuestionSchema } from './planningAssistant.ts';
+import { AgentError } from './agent.ts';
+const planningAssistant=createPlanningAssistant({key:process.env.GROQ_API_KEY,model:process.env.GROQ_MODEL||'openai/gpt-oss-120b'});
 const uuid=z.string().uuid();
 let ready=false;
 try{await migrate();await initializeOwner();await database().query("UPDATE structor.jobs SET status='interrupted',updated_at=now() WHERE status IN ('queued','running')");ready=true;console.log('Database ready. Owner sessions enabled.');await cleanupAbandonedAssets().catch(()=>console.error('Abandoned attachment cleanup could not finish. Existing files were preserved.'));}
@@ -43,6 +46,7 @@ export const server=createServer(async(req,res)=>{
   const projectId=uuid.parse(match[1]),tail=match[2]??'',project=await ownedProject(owner,projectId);
   if((tail===''||tail==='export')&&req.method==='GET'){reply(200,tail==='export'?project.snapshot:{id:projectId,revisionId:project.current_revision,model:project.snapshot});return;}
   if(tail==='instructions'&&req.method==='POST'){reply(202,await startInstruction(owner,projectId,await json(req)));return;}
+  if(tail==='planning-question'&&req.method==='POST'){const b=planningQuestionSchema.parse(await json(req));reply(200,{...await planningAssistant(project.snapshot,b.designId,b.text),revisionId:project.current_revision});return;}
   if(tail==='proposals'&&req.method==='POST'){const b=z.object({baseRevision:uuid,designId:uuid,operations:z.array(z.unknown())}).strict().parse(await json(req));reply(201,await createProposal(owner,projectId,b.baseRevision,b.designId,b.operations));return;}
   if(tail==='revisions'&&req.method==='GET'){reply(200,(await database().query('SELECT id,parent_id,design_id,summary,created_at FROM structor.revisions WHERE project_id=$1 ORDER BY created_at DESC',[projectId])).rows);return;}
   const revisionMatch=tail.match(/^revisions\/([^/]+)(?:\/elements\/([^/]+))?$/);
@@ -76,6 +80,7 @@ export const server=createServer(async(req,res)=>{
   throw new HttpError(404,'Not found.');
  }catch(error){
   if(error instanceof HttpError)reply(error.status,{message:error.message});
+  else if(error instanceof AgentError)reply(error.status,{message:planningErrorMessage(error)});
   else if(error instanceof z.ZodError)reply(400,{message:'Some values are missing or outside the supported limits.'});
   else if((error as {code?:string}).code){console.error(`Request failed (${(error as {code:string}).code}).`);reply(503,{message:'Project storage is temporarily unavailable. Nothing was accepted. Retry after checking the connection.'});}
   else reply(422,{message:error instanceof Error?error.message:'The change could not be completed.'});

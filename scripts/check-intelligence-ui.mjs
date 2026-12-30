@@ -34,7 +34,7 @@ const result=await build({stdin:{resolveDir:root,loader:'tsx',contents:`
   assert.equal((comparison.match(/<button/g)||[]).length,designs.length);
   for(const d of designs)assert.ok(comparison.includes(d.title));
   if(tab==='Overview'||tab==='Structure'||tab==='Cost'||tab==='Schedule'||tab==='Planning')assert.ok(content.includes(data.title));
-  if(tab==='MEP'){assert.ok(content.includes(data.metrics.load+' kW'));assert.ok(content.includes(data.mep.roomLoads[0].name.replaceAll('&','&amp;')));assert.ok(overlay.includes('polyline'));}
+  if(tab==='MEP'){assert.ok(content.includes(data.metrics.load+' kW'));assert.ok(content.includes(data.mep.roomLoads[0].name.replaceAll('&','&amp;')));assert.ok(!overlay.includes('polyline'),'MEP must not invent service routes from room centres');}
   if(tab==='Fire'){assert.ok(content.includes(data.fire.connected+' / '+data.overview.roomCount));assert.ok(overlay.includes('polyline'));}
   if(tab==='Structure')assert.equal((overlay.match(/<rect/g)||[]).length,9);
   if(tab==='Cost')assert.ok(content.includes(money(data.cost.budget)));

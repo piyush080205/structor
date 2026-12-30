@@ -25,64 +25,73 @@
       {
         "id": "comfort-room-0",
         "name": "Living & dining",
+        "publicAccess": true,
         "kind": "living",
         "x": 2.04,
         "y": 2,
-        "w": 4.71,
+        "w": 4.36,
         "h": 5.45
       },
       {
         "id": "comfort-room-1",
         "name": "Bedroom 1",
+        "publicAccess": false,
         "kind": "living",
-        "x": 8.25,
+        "x": 8.600000000000001,
         "y": 2,
-        "w": 4.71,
+        "w": 4.359999999999999,
         "h": 5.45
       },
       {
         "id": "comfort-room-2",
         "name": "Bedroom 2",
+        "publicAccess": false,
         "kind": "bed",
         "x": 2.04,
         "y": 7.45,
-        "w": 4.71,
+        "w": 4.36,
         "h": 5.45
       },
       {
         "id": "comfort-room-3",
         "name": "Bedroom 3",
+        "publicAccess": false,
         "kind": "bed",
-        "x": 8.25,
+        "x": 8.600000000000001,
         "y": 7.45,
-        "w": 4.71,
+        "w": 4.359999999999999,
         "h": 5.45
       },
       {
         "id": "comfort-room-4",
         "name": "Kitchen",
+        "publicAccess": false,
         "kind": "wet",
         "x": 2.04,
         "y": 12.9,
-        "w": 4.71,
+        "w": 4.36,
         "h": 5.4399999999999995
       },
       {
         "id": "comfort-room-5",
         "name": "Bath",
+        "publicAccess": false,
         "kind": "wet",
-        "x": 8.25,
+        "x": 8.600000000000001,
         "y": 12.9,
-        "w": 4.71,
+        "w": 4.359999999999999,
         "h": 5.4399999999999995
       },
       {
         "id": "comfort-hall",
         "name": "Stair / circulation reserve",
         "kind": "service",
-        "x": 6.75,
+        "circulation": true,
+        "stairCore": true,
+        "stairReverse": true,
+        "x": 6.4,
         "y": 2,
-        "w": 1.5,
+        "w": 2.2,
         "h": 16.34
       }
     ],
@@ -117,14 +126,14 @@
       },
       {
         "id": "comfort-hall-l",
-        "x": 6.75,
+        "x": 6.4,
         "y": 2,
         "length": 16.34,
         "vertical": true
       },
       {
         "id": "comfort-hall-r",
-        "x": 8.25,
+        "x": 8.600000000000001,
         "y": 2,
         "length": 16.34,
         "vertical": true
@@ -133,28 +142,28 @@
         "id": "comfort-partition-l1",
         "x": 2.04,
         "y": 7.45,
-        "length": 4.71,
+        "length": 4.36,
         "vertical": false
       },
       {
         "id": "comfort-partition-r1",
-        "x": 8.25,
+        "x": 8.600000000000001,
         "y": 7.45,
-        "length": 4.71,
+        "length": 4.359999999999999,
         "vertical": false
       },
       {
         "id": "comfort-partition-l2",
         "x": 2.04,
         "y": 12.9,
-        "length": 4.71,
+        "length": 4.36,
         "vertical": false
       },
       {
         "id": "comfort-partition-r2",
-        "x": 8.25,
+        "x": 8.600000000000001,
         "y": 12.9,
-        "length": 4.71,
+        "length": 4.359999999999999,
         "vertical": false
       }
     ],
@@ -162,9 +171,10 @@
       {
         "id": "comfort-entry",
         "wallId": "comfort-north",
-        "offset": 4.71,
+        "offset": 4.36,
         "width": 1.2,
-        "kind": "door"
+        "kind": "door",
+        "entryGenerated": true
       },
       {
         "id": "comfort-window",
@@ -172,6 +182,94 @@
         "offset": 1,
         "width": 1.5,
         "kind": "window"
+      },
+      {
+        "id": "comfort-access-2",
+        "wallId": "comfort-hall-l",
+        "offset": 3.8150000000000004,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "comfort-access-3",
+        "wallId": "comfort-hall-l",
+        "offset": 7.725000000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "comfort-access-4",
+        "wallId": "comfort-hall-l",
+        "offset": 13.170000000000002,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "comfort-access-5",
+        "wallId": "comfort-hall-r",
+        "offset": 3.8150000000000004,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "comfort-access-6",
+        "wallId": "comfort-hall-r",
+        "offset": 7.725000000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "comfort-access-7",
+        "wallId": "comfort-hall-r",
+        "offset": 13.170000000000002,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "comfort-window-8",
+        "wallId": "comfort-east",
+        "offset": 2.125000000000001,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "comfort-window-9",
+        "wallId": "comfort-west",
+        "offset": 7.575000000000001,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "comfort-window-10",
+        "wallId": "comfort-east",
+        "offset": 7.575000000000001,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "comfort-window-11",
+        "wallId": "comfort-west",
+        "offset": 13.319999999999999,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "comfort-window-12",
+        "wallId": "comfort-east",
+        "offset": 13.319999999999999,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
       }
     ]
   },
@@ -185,32 +283,32 @@
     "water": 2025,
     "load": 16.06,
     "cooling": 11.9,
-    "base": 8564880,
-    "cost": 9421368,
+    "base": 8564774.4,
+    "cost": 9421251.84,
     "costs": [
       {
         "label": "Civil & structure",
-        "value": 4453737.6
+        "value": 4453682.69
       },
       {
         "label": "Finishes",
-        "value": 1884273.6
+        "value": 1884250.37
       },
       {
         "label": "Electrical allowance",
-        "value": 770839.2
+        "value": 770829.7
       },
       {
         "label": "Plumbing allowance",
-        "value": 599541.6
+        "value": 599534.21
       },
       {
         "label": "Mechanical allowance",
-        "value": 513892.8
+        "value": 513886.46
       },
       {
         "label": "Fire provision allowance",
-        "value": 342595.2
+        "value": 342590.98
       }
     ],
     "schedule": [
@@ -241,8 +339,8 @@
       }
     ],
     "weeks": 23,
-    "wallLength": 212.08,
-    "openingArea": 8.64
+    "wallLength": 209.28,
+    "openingArea": 40.32
   },
   "checks": [
     {
@@ -280,7 +378,7 @@
     {
       "label": "Room connectivity & stair design",
       "status": "unverified",
-      "detail": "Circulation is reserved schematically. Door connectivity, stair flights, risers, headroom and multi-floor escape have not been verified."
+      "detail": "Concept stair fits: two 1 m flights, 18 risers over an assumed 3.2 m storey, 260 mm treads and 1 m landings. Floor alignment, room access, headroom, guarding and escape require review."
     },
     {
       "label": "Commercial feasibility",

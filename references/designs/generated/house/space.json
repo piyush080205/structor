@@ -25,64 +25,73 @@
       {
         "id": "space-room-0",
         "name": "Living & dining",
+        "publicAccess": true,
         "kind": "living",
         "x": 1.5,
         "y": 2,
-        "w": 6.3,
+        "w": 5.88,
         "h": 6.02
       },
       {
         "id": "space-room-1",
         "name": "Bedroom 1",
+        "publicAccess": false,
         "kind": "living",
-        "x": 9.3,
+        "x": 9.58,
         "y": 2,
-        "w": 4.2,
+        "w": 3.92,
         "h": 6.02
       },
       {
         "id": "space-room-2",
         "name": "Bedroom 2",
+        "publicAccess": false,
         "kind": "bed",
         "x": 1.5,
         "y": 8.02,
-        "w": 6.3,
+        "w": 5.88,
         "h": 6.02
       },
       {
         "id": "space-room-3",
         "name": "Bedroom 3",
+        "publicAccess": false,
         "kind": "bed",
-        "x": 9.3,
+        "x": 9.58,
         "y": 8.02,
-        "w": 4.2,
+        "w": 3.92,
         "h": 6.02
       },
       {
         "id": "space-room-4",
         "name": "Kitchen",
+        "publicAccess": false,
         "kind": "wet",
         "x": 1.5,
         "y": 14.04,
-        "w": 6.3,
+        "w": 5.88,
         "h": 6.010000000000002
       },
       {
         "id": "space-room-5",
         "name": "Bath",
+        "publicAccess": false,
         "kind": "wet",
-        "x": 9.3,
+        "x": 9.58,
         "y": 14.04,
-        "w": 4.2,
+        "w": 3.92,
         "h": 6.010000000000002
       },
       {
         "id": "space-hall",
         "name": "Stair / circulation reserve",
         "kind": "service",
-        "x": 7.8,
+        "circulation": true,
+        "stairCore": true,
+        "stairReverse": true,
+        "x": 7.38,
         "y": 2,
-        "w": 1.5,
+        "w": 2.2,
         "h": 18.05
       }
     ],
@@ -117,14 +126,14 @@
       },
       {
         "id": "space-hall-l",
-        "x": 7.8,
+        "x": 7.38,
         "y": 2,
         "length": 18.05,
         "vertical": true
       },
       {
         "id": "space-hall-r",
-        "x": 9.3,
+        "x": 9.58,
         "y": 2,
         "length": 18.05,
         "vertical": true
@@ -133,28 +142,28 @@
         "id": "space-partition-l1",
         "x": 1.5,
         "y": 8.02,
-        "length": 6.3,
+        "length": 5.88,
         "vertical": false
       },
       {
         "id": "space-partition-r1",
-        "x": 9.3,
+        "x": 9.58,
         "y": 8.02,
-        "length": 4.2,
+        "length": 3.92,
         "vertical": false
       },
       {
         "id": "space-partition-l2",
         "x": 1.5,
         "y": 14.04,
-        "length": 6.3,
+        "length": 5.88,
         "vertical": false
       },
       {
         "id": "space-partition-r2",
-        "x": 9.3,
+        "x": 9.58,
         "y": 14.04,
-        "length": 4.2,
+        "length": 3.92,
         "vertical": false
       }
     ],
@@ -162,9 +171,10 @@
       {
         "id": "space-entry",
         "wallId": "space-north",
-        "offset": 6.3,
+        "offset": 5.88,
         "width": 1.2,
-        "kind": "door"
+        "kind": "door",
+        "entryGenerated": true
       },
       {
         "id": "space-window",
@@ -172,6 +182,94 @@
         "offset": 1,
         "width": 1.5,
         "kind": "window"
+      },
+      {
+        "id": "space-access-2",
+        "wallId": "space-hall-l",
+        "offset": 4.1,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "space-access-3",
+        "wallId": "space-hall-l",
+        "offset": 8.58,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "space-access-4",
+        "wallId": "space-hall-l",
+        "offset": 14.595000000000002,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "space-access-5",
+        "wallId": "space-hall-r",
+        "offset": 4.1,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "space-access-6",
+        "wallId": "space-hall-r",
+        "offset": 8.58,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "space-access-7",
+        "wallId": "space-hall-r",
+        "offset": 14.595000000000002,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "space-window-8",
+        "wallId": "space-east",
+        "offset": 2.41,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "space-window-9",
+        "wallId": "space-west",
+        "offset": 8.43,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "space-window-10",
+        "wallId": "space-east",
+        "offset": 8.43,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "space-window-11",
+        "wallId": "space-west",
+        "offset": 14.744999999999997,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "space-window-12",
+        "wallId": "space-east",
+        "offset": 14.744999999999997,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
       }
     ]
   },
@@ -185,7 +283,7 @@
     "water": 2430,
     "load": 19.49,
     "cooling": 14.44,
-    "base": 10396800,
+    "base": 10396800.000000002,
     "cost": 11436480,
     "costs": [
       {
@@ -241,8 +339,8 @@
       }
     ],
     "weeks": 27,
-    "wallLength": 234.4,
-    "openingArea": 8.64
+    "wallLength": 231.6,
+    "openingArea": 40.32
   },
   "checks": [
     {
@@ -280,7 +378,7 @@
     {
       "label": "Room connectivity & stair design",
       "status": "unverified",
-      "detail": "Circulation is reserved schematically. Door connectivity, stair flights, risers, headroom and multi-floor escape have not been verified."
+      "detail": "Concept stair fits: two 1 m flights, 18 risers over an assumed 3.2 m storey, 260 mm treads and 1 m landings. Floor alignment, room access, headroom, guarding and escape require review."
     },
     {
       "label": "Commercial feasibility",

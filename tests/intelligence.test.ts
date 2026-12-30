@@ -16,7 +16,7 @@ test('all three designs derive distinct quantities and reference bounds from the
   assert.deepEqual(d.metrics,calculate(proposal,p.brief));
   assert.equal(d.structure.footprint!.x,Math.min(...proposal.rooms.map(r=>r.x)));
   assert.equal(d.structure.grid[0].x,d.structure.footprint!.x);
-  assert.ok(d.mep.roomLoads.every(row=>proposal.rooms.some(r=>r.id===row.id)));
+  assert.ok(d.mep.roomLoads.every(row=>proposal.rooms.some(r=>r.id===row.sourceId)));
   assert.ok(d.fire.paths.every(path=>proposal.rooms.some(r=>r.id===path.roomId)));
  }
 });
@@ -50,17 +50,12 @@ test('service references follow actual moved wet zones and disappear when circul
  assert.equal(without.mep.spine,null);assert.equal(without.mep.branches.length,0);
 });
 
-test('classic templates report missing internal door links rather than claiming a full escape route',()=>{
- for(const p of generate(defaults).slice(0,3)){
-  const d=deriveIntelligence(p,defaults);assert.equal(d.fire.exits.length,1);assert.equal(d.fire.internalDoors,0);
-  assert.equal(d.fire.connected,1);assert.equal(d.fire.disconnected.length,6);
-  assert.equal(d.fire.paths[0].roomId,p.rooms.find(r=>r.kind==='service')!.id);
-  assert.equal(d.fire.upperFloorsVerified,false);
- }
+test('classic templates now model internal door links without certifying escape',()=>{
+ for(const p of generate(defaults).slice(0,3)){const d=deriveIntelligence(p,defaults);assert.equal(d.fire.exits.length,1);assert.ok(d.fire.internalDoors>=6);assert.equal(d.fire.connected,p.rooms.length);assert.equal(d.fire.disconnected.length,0);assert.equal(d.fire.upperFloorsVerified,false);}
 });
 
 test('door graph connects rooms only through actual aligned doors and updates after door deletion',()=>{
- const p=generate(defaults)[1],wall=p.walls.find(w=>w.id.endsWith('hall-l'))!;
+ const p=generate(defaults)[1],wall=p.walls.find(w=>w.id.endsWith('hall-l'))!;p.openings=p.openings.filter(o=>o.kind==='window'||o.id.endsWith('-entry'));
  p.openings.push({id:'living-door',wallId:wall.id,kind:'door',offset:1,width:.9});
  const d=deriveIntelligence(p,defaults);assert.equal(d.fire.internalDoors,1);assert.equal(d.fire.connected,2);
  assert.ok(d.fire.paths.some(path=>path.roomId===p.rooms[0].id));
@@ -74,7 +69,7 @@ test('a window does not create a door connection or exit',()=>{
 });
 
 test('unmatched doors and doors crossing room partitions are reported without inventing links',()=>{
- const p=generate(defaults)[1],wall=p.walls.find(w=>w.id.endsWith('hall-l'))!;
+ const p=generate(defaults)[1],wall=p.walls.find(w=>w.id.endsWith('hall-l'))!;p.openings=p.openings.filter(o=>o.kind==='window'||o.id.endsWith('-entry'));
  p.openings.push({id:'cross-partition',wallId:wall.id,offset:p.rooms[0].h-.3,width:.9,kind:'door'});
  const d=deriveIntelligence(p,defaults);assert.ok(d.fire.unattachedDoors.includes('cross-partition'));assert.equal(d.fire.internalDoors,0);
 });
@@ -97,6 +92,6 @@ test('budget, floor count and rate changes update all design comparisons consist
  for(let i=0;i<3;i++){
   assert.equal(after[i].cost.budget,brief.budget);assert.equal(after[i].cost.balance,Math.round((brief.budget-after[i].metrics.cost)*100)/100);
   assert.ok(after[i].metrics.total>before[i].metrics.total);assert.ok(after[i].metrics.weeks>=before[i].metrics.weeks);
-  assert.equal(after[i].structure.height,3*3.2);assert.equal(after[i].mep.roomLoads[0].totalArea,Math.round(p.proposals[i].rooms[0].w*p.proposals[i].rooms[0].h*3*100)/100);
+  assert.equal(after[i].structure.height,3*3.2);assert.equal(after[i].mep.roomLoads[0].totalArea,Math.round(p.proposals[i].rooms[0].w*p.proposals[i].rooms[0].h*(p.proposals[i].floorLayouts?1:3)*100)/100);
  }
 });

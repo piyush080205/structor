@@ -1,0 +1,1145 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Shops",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "retail-showroom",
+    "title": "Showroom and rear stock",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "retail-showroom",
+    "referenceIds": [],
+    "rooms": [
+      {
+        "id": "retail-showroom-room-0",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 11.18,
+        "y": 2,
+        "w": 2.2,
+        "h": 4.08,
+        "circulation": true,
+        "stairCore": true,
+        "publicAccess": false,
+        "stairReverse": true
+      },
+      {
+        "id": "retail-showroom-room-1",
+        "name": "Entry and stair gallery",
+        "kind": "service",
+        "x": 11.18,
+        "y": 6.08,
+        "w": 2.2,
+        "h": 14.540000000000001,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "shared"
+      },
+      {
+        "id": "retail-showroom-room-2",
+        "name": "Rear support corridor",
+        "kind": "service",
+        "x": 1.62,
+        "y": 6.08,
+        "w": 9.559999999999999,
+        "h": 1.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "retail-showroom-room-3",
+        "name": "Stock room",
+        "kind": "work",
+        "x": 1.62,
+        "y": 2,
+        "w": 5.927199999999999,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "retail-showroom-room-4",
+        "name": "Packing room",
+        "kind": "service",
+        "x": 7.547199999999999,
+        "y": 2,
+        "w": 1.912,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "retail-showroom-room-5",
+        "name": "Staff toilet",
+        "kind": "wet",
+        "x": 9.4592,
+        "y": 2,
+        "w": 1.7207999999999997,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "retail-showroom-room-6",
+        "name": "Showroom",
+        "kind": "work",
+        "x": 1.62,
+        "y": 7.28,
+        "w": 9.559999999999999,
+        "h": 9.140000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true,
+        "accessZone": "guest"
+      },
+      {
+        "id": "retail-showroom-room-7",
+        "name": "Front cross corridor",
+        "kind": "service",
+        "x": 1.62,
+        "y": 16.42,
+        "w": 9.559999999999999,
+        "h": 1.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "guest"
+      },
+      {
+        "id": "retail-showroom-room-8",
+        "name": "Sales consultation",
+        "kind": "work",
+        "x": 1.62,
+        "y": 17.62,
+        "w": 5.927199999999999,
+        "h": 3,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true,
+        "accessZone": "guest"
+      },
+      {
+        "id": "retail-showroom-room-9",
+        "name": "Customer support",
+        "kind": "work",
+        "x": 7.547199999999999,
+        "y": 17.62,
+        "w": 3.6327999999999996,
+        "h": 3,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "guest"
+      }
+    ],
+    "walls": [
+      {
+        "id": "retail-showroom-wall-0",
+        "vertical": true,
+        "x": 11.18,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "retail-showroom-wall-1",
+        "vertical": true,
+        "x": 11.18,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "retail-showroom-wall-2",
+        "vertical": true,
+        "x": 11.18,
+        "y": 7.28,
+        "length": 9.14
+      },
+      {
+        "id": "retail-showroom-wall-3",
+        "vertical": true,
+        "x": 11.18,
+        "y": 16.42,
+        "length": 1.1999999999999993
+      },
+      {
+        "id": "retail-showroom-wall-4",
+        "vertical": true,
+        "x": 11.18,
+        "y": 17.62,
+        "length": 3
+      },
+      {
+        "id": "retail-showroom-wall-5",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "retail-showroom-wall-6",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 6.08,
+        "length": 14.540000000000001
+      },
+      {
+        "id": "retail-showroom-wall-7",
+        "vertical": false,
+        "x": 1.62,
+        "y": 2,
+        "length": 5.9272
+      },
+      {
+        "id": "retail-showroom-wall-8",
+        "vertical": false,
+        "x": 7.5472,
+        "y": 2,
+        "length": 1.911999999999999
+      },
+      {
+        "id": "retail-showroom-wall-9",
+        "vertical": false,
+        "x": 9.4592,
+        "y": 2,
+        "length": 1.7208000000000006
+      },
+      {
+        "id": "retail-showroom-wall-10",
+        "vertical": false,
+        "x": 11.18,
+        "y": 2,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "retail-showroom-wall-11",
+        "vertical": false,
+        "x": 1.62,
+        "y": 6.08,
+        "length": 5.9272
+      },
+      {
+        "id": "retail-showroom-wall-12",
+        "vertical": false,
+        "x": 7.5472,
+        "y": 6.08,
+        "length": 1.911999999999999
+      },
+      {
+        "id": "retail-showroom-wall-13",
+        "vertical": false,
+        "x": 9.4592,
+        "y": 6.08,
+        "length": 1.7208000000000006
+      },
+      {
+        "id": "retail-showroom-wall-14",
+        "vertical": false,
+        "x": 11.18,
+        "y": 6.08,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "retail-showroom-wall-15",
+        "vertical": false,
+        "x": 1.62,
+        "y": 20.62,
+        "length": 5.9272
+      },
+      {
+        "id": "retail-showroom-wall-16",
+        "vertical": false,
+        "x": 7.5472,
+        "y": 20.62,
+        "length": 3.6327999999999996
+      },
+      {
+        "id": "retail-showroom-wall-17",
+        "vertical": false,
+        "x": 11.18,
+        "y": 20.62,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "retail-showroom-wall-18",
+        "vertical": true,
+        "x": 1.62,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "retail-showroom-wall-19",
+        "vertical": true,
+        "x": 1.62,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "retail-showroom-wall-20",
+        "vertical": true,
+        "x": 1.62,
+        "y": 7.28,
+        "length": 9.14
+      },
+      {
+        "id": "retail-showroom-wall-21",
+        "vertical": true,
+        "x": 1.62,
+        "y": 16.42,
+        "length": 1.1999999999999993
+      },
+      {
+        "id": "retail-showroom-wall-22",
+        "vertical": true,
+        "x": 1.62,
+        "y": 17.62,
+        "length": 3
+      },
+      {
+        "id": "retail-showroom-wall-23",
+        "vertical": false,
+        "x": 1.62,
+        "y": 7.28,
+        "length": 9.559999999999999
+      },
+      {
+        "id": "retail-showroom-wall-24",
+        "vertical": true,
+        "x": 7.547199999999999,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "retail-showroom-wall-25",
+        "vertical": true,
+        "x": 7.547199999999999,
+        "y": 17.62,
+        "length": 3
+      },
+      {
+        "id": "retail-showroom-wall-26",
+        "vertical": true,
+        "x": 9.4592,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "retail-showroom-wall-27",
+        "vertical": false,
+        "x": 1.62,
+        "y": 16.42,
+        "length": 9.559999999999999
+      },
+      {
+        "id": "retail-showroom-wall-28",
+        "vertical": false,
+        "x": 1.62,
+        "y": 17.62,
+        "length": 5.9272
+      },
+      {
+        "id": "retail-showroom-wall-29",
+        "vertical": false,
+        "x": 7.5472,
+        "y": 17.62,
+        "length": 3.6327999999999996
+      }
+    ],
+    "openings": [
+      {
+        "id": "retail-showroom-entry-0",
+        "wallId": "retail-showroom-wall-17",
+        "offset": 0.6000000000000005,
+        "width": 1,
+        "kind": "door",
+        "entryGenerated": true,
+        "entryRole": "main"
+      },
+      {
+        "id": "retail-showroom-entry-1",
+        "wallId": "retail-showroom-wall-19",
+        "offset": 0.10000000000000009,
+        "width": 1,
+        "kind": "door",
+        "entryGenerated": true,
+        "entryRole": "service"
+      },
+      {
+        "id": "retail-showroom-access-2",
+        "wallId": "retail-showroom-wall-1",
+        "offset": 0.14999999999999947,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "retail-showroom-access-3",
+        "wallId": "retail-showroom-wall-2",
+        "offset": 4.120000000000002,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "retail-showroom-access-4",
+        "wallId": "retail-showroom-wall-3",
+        "offset": 0.15000000000000213,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "retail-showroom-access-5",
+        "wallId": "retail-showroom-wall-4",
+        "offset": 1.0500000000000007,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "retail-showroom-access-6",
+        "wallId": "retail-showroom-wall-11",
+        "offset": 2.5136000000000003,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "retail-showroom-access-7",
+        "wallId": "retail-showroom-wall-12",
+        "offset": 0.5060000000000002,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "retail-showroom-access-8",
+        "wallId": "retail-showroom-wall-13",
+        "offset": 0.410400000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "retail-showroom-access-9",
+        "wallId": "retail-showroom-wall-14",
+        "offset": 0.6500000000000021,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "retail-showroom-access-10",
+        "wallId": "retail-showroom-wall-27",
+        "offset": 4.33,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "retail-showroom-access-11",
+        "wallId": "retail-showroom-wall-28",
+        "offset": 2.5136000000000003,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "retail-showroom-access-12",
+        "wallId": "retail-showroom-wall-29",
+        "offset": 1.3664000000000005,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "retail-showroom-window-13",
+        "wallId": "retail-showroom-wall-7",
+        "offset": 2.3636000000000004,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "retail-showroom-window-14",
+        "wallId": "retail-showroom-wall-8",
+        "offset": 0.6559999999999988,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "retail-showroom-window-15",
+        "wallId": "retail-showroom-wall-9",
+        "offset": 0.5603999999999996,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "retail-showroom-window-16",
+        "wallId": "retail-showroom-wall-20",
+        "offset": 3.9699999999999998,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "retail-showroom-window-17",
+        "wallId": "retail-showroom-wall-15",
+        "offset": 2.3636000000000004,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "retail-showroom-window-18",
+        "wallId": "retail-showroom-wall-16",
+        "offset": 1.2164000000000001,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      }
+    ],
+    "floorLayouts": [
+      {
+        "floorIndex": 1,
+        "rooms": [
+          {
+            "id": "retail-showroom-room-0",
+            "name": "Stair / circulation reserve",
+            "kind": "service",
+            "x": 11.18,
+            "y": 2,
+            "w": 2.2,
+            "h": 4.08,
+            "circulation": true,
+            "stairCore": true,
+            "publicAccess": false,
+            "stairReverse": true
+          },
+          {
+            "id": "retail-showroom-room-1",
+            "name": "Entry and stair gallery",
+            "kind": "service",
+            "x": 11.18,
+            "y": 6.08,
+            "w": 2.2,
+            "h": 14.540000000000001,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "shared"
+          },
+          {
+            "id": "retail-showroom-room-2",
+            "name": "Rear support corridor",
+            "kind": "service",
+            "x": 1.62,
+            "y": 6.08,
+            "w": 9.559999999999999,
+            "h": 1.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "retail-showroom-room-3",
+            "name": "Stock room",
+            "kind": "work",
+            "x": 1.62,
+            "y": 2,
+            "w": 5.927199999999999,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "retail-showroom-room-4",
+            "name": "Packing room",
+            "kind": "service",
+            "x": 7.547199999999999,
+            "y": 2,
+            "w": 1.912,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "retail-showroom-room-5",
+            "name": "Staff toilet",
+            "kind": "wet",
+            "x": 9.4592,
+            "y": 2,
+            "w": 1.7207999999999997,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "retail-showroom-room-6",
+            "name": "Showroom",
+            "kind": "work",
+            "x": 1.62,
+            "y": 7.28,
+            "w": 9.559999999999999,
+            "h": 9.140000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true,
+            "accessZone": "guest"
+          },
+          {
+            "id": "retail-showroom-room-7",
+            "name": "Front cross corridor",
+            "kind": "service",
+            "x": 1.62,
+            "y": 16.42,
+            "w": 9.559999999999999,
+            "h": 1.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "guest"
+          },
+          {
+            "id": "retail-showroom-room-8",
+            "name": "Sales consultation",
+            "kind": "work",
+            "x": 1.62,
+            "y": 17.62,
+            "w": 5.927199999999999,
+            "h": 3,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true,
+            "accessZone": "guest"
+          },
+          {
+            "id": "retail-showroom-room-9",
+            "name": "Customer support",
+            "kind": "work",
+            "x": 7.547199999999999,
+            "y": 17.62,
+            "w": 3.6327999999999996,
+            "h": 3,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "guest"
+          }
+        ],
+        "walls": [
+          {
+            "id": "retail-showroom-wall-0",
+            "vertical": true,
+            "x": 11.18,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "retail-showroom-wall-1",
+            "vertical": true,
+            "x": 11.18,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "retail-showroom-wall-2",
+            "vertical": true,
+            "x": 11.18,
+            "y": 7.28,
+            "length": 9.14
+          },
+          {
+            "id": "retail-showroom-wall-3",
+            "vertical": true,
+            "x": 11.18,
+            "y": 16.42,
+            "length": 1.1999999999999993
+          },
+          {
+            "id": "retail-showroom-wall-4",
+            "vertical": true,
+            "x": 11.18,
+            "y": 17.62,
+            "length": 3
+          },
+          {
+            "id": "retail-showroom-wall-5",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "retail-showroom-wall-6",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 6.08,
+            "length": 14.540000000000001
+          },
+          {
+            "id": "retail-showroom-wall-7",
+            "vertical": false,
+            "x": 1.62,
+            "y": 2,
+            "length": 5.9272
+          },
+          {
+            "id": "retail-showroom-wall-8",
+            "vertical": false,
+            "x": 7.5472,
+            "y": 2,
+            "length": 1.911999999999999
+          },
+          {
+            "id": "retail-showroom-wall-9",
+            "vertical": false,
+            "x": 9.4592,
+            "y": 2,
+            "length": 1.7208000000000006
+          },
+          {
+            "id": "retail-showroom-wall-10",
+            "vertical": false,
+            "x": 11.18,
+            "y": 2,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "retail-showroom-wall-11",
+            "vertical": false,
+            "x": 1.62,
+            "y": 6.08,
+            "length": 5.9272
+          },
+          {
+            "id": "retail-showroom-wall-12",
+            "vertical": false,
+            "x": 7.5472,
+            "y": 6.08,
+            "length": 1.911999999999999
+          },
+          {
+            "id": "retail-showroom-wall-13",
+            "vertical": false,
+            "x": 9.4592,
+            "y": 6.08,
+            "length": 1.7208000000000006
+          },
+          {
+            "id": "retail-showroom-wall-14",
+            "vertical": false,
+            "x": 11.18,
+            "y": 6.08,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "retail-showroom-wall-15",
+            "vertical": false,
+            "x": 1.62,
+            "y": 20.62,
+            "length": 5.9272
+          },
+          {
+            "id": "retail-showroom-wall-16",
+            "vertical": false,
+            "x": 7.5472,
+            "y": 20.62,
+            "length": 3.6327999999999996
+          },
+          {
+            "id": "retail-showroom-wall-17",
+            "vertical": false,
+            "x": 11.18,
+            "y": 20.62,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "retail-showroom-wall-18",
+            "vertical": true,
+            "x": 1.62,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "retail-showroom-wall-19",
+            "vertical": true,
+            "x": 1.62,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "retail-showroom-wall-20",
+            "vertical": true,
+            "x": 1.62,
+            "y": 7.28,
+            "length": 9.14
+          },
+          {
+            "id": "retail-showroom-wall-21",
+            "vertical": true,
+            "x": 1.62,
+            "y": 16.42,
+            "length": 1.1999999999999993
+          },
+          {
+            "id": "retail-showroom-wall-22",
+            "vertical": true,
+            "x": 1.62,
+            "y": 17.62,
+            "length": 3
+          },
+          {
+            "id": "retail-showroom-wall-23",
+            "vertical": false,
+            "x": 1.62,
+            "y": 7.28,
+            "length": 9.559999999999999
+          },
+          {
+            "id": "retail-showroom-wall-24",
+            "vertical": true,
+            "x": 7.547199999999999,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "retail-showroom-wall-25",
+            "vertical": true,
+            "x": 7.547199999999999,
+            "y": 17.62,
+            "length": 3
+          },
+          {
+            "id": "retail-showroom-wall-26",
+            "vertical": true,
+            "x": 9.4592,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "retail-showroom-wall-27",
+            "vertical": false,
+            "x": 1.62,
+            "y": 16.42,
+            "length": 9.559999999999999
+          },
+          {
+            "id": "retail-showroom-wall-28",
+            "vertical": false,
+            "x": 1.62,
+            "y": 17.62,
+            "length": 5.9272
+          },
+          {
+            "id": "retail-showroom-wall-29",
+            "vertical": false,
+            "x": 7.5472,
+            "y": 17.62,
+            "length": 3.6327999999999996
+          }
+        ],
+        "openings": [
+          {
+            "id": "retail-showroom-entry-0",
+            "wallId": "retail-showroom-wall-17",
+            "offset": 0.6000000000000005,
+            "width": 1,
+            "kind": "door",
+            "entryGenerated": true,
+            "entryRole": "main"
+          },
+          {
+            "id": "retail-showroom-entry-1",
+            "wallId": "retail-showroom-wall-19",
+            "offset": 0.10000000000000009,
+            "width": 1,
+            "kind": "door",
+            "entryGenerated": true,
+            "entryRole": "service"
+          },
+          {
+            "id": "retail-showroom-access-2",
+            "wallId": "retail-showroom-wall-1",
+            "offset": 0.14999999999999947,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "retail-showroom-access-3",
+            "wallId": "retail-showroom-wall-2",
+            "offset": 4.120000000000002,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "retail-showroom-access-4",
+            "wallId": "retail-showroom-wall-3",
+            "offset": 0.15000000000000213,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "retail-showroom-access-5",
+            "wallId": "retail-showroom-wall-4",
+            "offset": 1.0500000000000007,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "retail-showroom-access-6",
+            "wallId": "retail-showroom-wall-11",
+            "offset": 2.5136000000000003,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "retail-showroom-access-7",
+            "wallId": "retail-showroom-wall-12",
+            "offset": 0.5060000000000002,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "retail-showroom-access-8",
+            "wallId": "retail-showroom-wall-13",
+            "offset": 0.410400000000001,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "retail-showroom-access-9",
+            "wallId": "retail-showroom-wall-14",
+            "offset": 0.6500000000000021,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "retail-showroom-access-10",
+            "wallId": "retail-showroom-wall-27",
+            "offset": 4.33,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "retail-showroom-access-11",
+            "wallId": "retail-showroom-wall-28",
+            "offset": 2.5136000000000003,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "retail-showroom-access-12",
+            "wallId": "retail-showroom-wall-29",
+            "offset": 1.3664000000000005,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "retail-showroom-window-13",
+            "wallId": "retail-showroom-wall-7",
+            "offset": 2.3636000000000004,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "retail-showroom-window-14",
+            "wallId": "retail-showroom-wall-8",
+            "offset": 0.6559999999999988,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "retail-showroom-window-15",
+            "wallId": "retail-showroom-wall-9",
+            "offset": 0.5603999999999996,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "retail-showroom-window-16",
+            "wallId": "retail-showroom-wall-20",
+            "offset": 3.9699999999999998,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "retail-showroom-window-17",
+            "wallId": "retail-showroom-wall-15",
+            "offset": 2.3636000000000004,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "retail-showroom-window-18",
+            "wallId": "retail-showroom-wall-16",
+            "offset": 1.2164000000000001,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          }
+        ]
+      }
+    ]
+  },
+  "derived": {
+    "area": 218.97,
+    "total": 437.94,
+    "coverage": 60.83,
+    "far": 1.22,
+    "people": 44,
+    "wet": 2,
+    "water": 1980,
+    "load": 35.04,
+    "cooling": 14.6,
+    "base": 10510617.600000001,
+    "cost": 11561679.36,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 5465521.15
+      },
+      {
+        "label": "Finishes",
+        "value": 2312335.87
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 945955.58
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 735743.23
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 630637.06
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 420424.7
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 5
+      },
+      {
+        "label": "Structure",
+        "start": 7,
+        "duration": 8
+      },
+      {
+        "label": "Envelope & services",
+        "start": 15,
+        "duration": 6
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 21,
+        "duration": 6
+      }
+    ],
+    "weeks": 27,
+    "wallLength": 261.96,
+    "openingArea": 60.18
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Concept stair fits: two 1 m flights, 18 risers over an assumed 3.2 m storey, 260 mm treads and 1 m landings. Floor alignment, room access, headroom, guarding and escape require review."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

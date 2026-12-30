@@ -4,128 +4,200 @@
   "units": "metres",
   "catalog": [
     {
-      "id": "side-spine",
-      "title": "Side-corridor home",
-      "commercialTitle": "Side-corridor workspace",
+      "id": "house-court",
+      "title": "Courtyard family home",
+      "commercialTitle": "Courtyard family home",
       "uses": [
-        "House",
-        "Apartments",
-        "Office",
-        "Shops"
+        "House"
       ],
-      "description": "Rooms arranged beside a continuous side circulation strip.",
-      "minWidth": 8,
-      "minDepth": 8,
-      "referenceIds": [
-        "simple-house"
-      ]
-    },
-    {
-      "id": "front-living",
-      "title": "Front living / private rear",
-      "commercialTitle": "Front reception / private rear",
-      "uses": [
-        "House",
-        "Apartments"
-      ],
-      "description": "A full-width public room faces the road, with private rooms behind.",
-      "minWidth": 8,
-      "minDepth": 9,
-      "referenceIds": [
-        "sample-home"
-      ]
-    },
-    {
-      "id": "courtyard",
-      "title": "Courtyard house",
-      "commercialTitle": "Courtyard workplace",
-      "uses": [
-        "House",
-        "Apartments",
-        "Office",
-        "Shops"
-      ],
-      "description": "Built wings enclose an open central court; the court is excluded from room area.",
-      "minWidth": 9,
-      "minDepth": 10,
-      "referenceIds": [
-        "courtyard-layout"
-      ]
-    },
-    {
-      "id": "l-wing",
-      "title": "L-wing garden home",
-      "commercialTitle": "L-wing workspace",
-      "uses": [
-        "House",
-        "Apartments",
-        "Office",
-        "Shops"
-      ],
-      "description": "Two connected wings leave an open garden or forecourt beside the building.",
-      "minWidth": 8,
-      "minDepth": 9,
-      "referenceIds": [
-        "sample-home"
-      ]
-    },
-    {
-      "id": "twin-unit",
-      "title": "Twin-unit apartments",
-      "commercialTitle": "Twin-unit apartments",
-      "uses": [
-        "House",
-        "Apartments"
-      ],
-      "description": "Two compact dwelling zones share a central circulation reserve.",
+      "description": "Living rooms face the entry; private bedrooms open from circulation around an open court.",
       "minWidth": 10,
-      "minDepth": 10,
+      "minDepth": 15,
       "referenceIds": [
-        "riverside-apartments"
+        "research-house-court"
       ]
     },
     {
-      "id": "open-plan",
-      "title": "Open-plan workspace",
-      "commercialTitle": "Open-plan office",
+      "id": "house-garden",
+      "title": "L-shaped garden home",
+      "commercialTitle": "L-shaped garden home",
       "uses": [
-        "Office",
-        "Shops"
+        "House"
       ],
-      "description": "A large flexible work area and reception share a rear service band.",
-      "minWidth": 8,
-      "minDepth": 8,
+      "description": "A bedroom wing meets a living wing around an unbuilt garden. Upper floors have their own family program.",
+      "minWidth": 10,
+      "minDepth": 15,
       "referenceIds": [
-        "office-landscape"
+        "research-house-court"
       ]
     },
     {
-      "id": "cellular",
-      "title": "Cellular workspace",
-      "commercialTitle": "Cellular office",
+      "id": "house-side",
+      "title": "Side-gallery family home",
+      "commercialTitle": "Side-gallery family home",
+      "uses": [
+        "House"
+      ],
+      "description": "Rooms open from a side gallery; the private stair has a clear landing and upper rooms have a separate program.",
+      "minWidth": 8,
+      "minDepth": 14,
+      "referenceIds": [
+        "research-house-court"
+      ]
+    },
+    {
+      "id": "apartments-paired",
+      "title": "Paired one-bedroom apartments",
+      "commercialTitle": "Paired one-bedroom apartments",
+      "uses": [
+        "Apartments"
+      ],
+      "description": "Two self-contained apartments, each with its own foyer, living room, bedroom, kitchen and bath, share a stair lobby.",
+      "minWidth": 8,
+      "minDepth": 12,
+      "referenceIds": [
+        "research-apartment-core"
+      ]
+    },
+    {
+      "id": "apartments-family",
+      "title": "Two family apartments",
+      "commercialTitle": "Two family apartments",
+      "uses": [
+        "Apartments"
+      ],
+      "description": "Two-bedroom flats have private circulation and an open-air light court between units.",
+      "minWidth": 10,
+      "minDepth": 14,
+      "referenceIds": [
+        "research-apartment-core"
+      ]
+    },
+    {
+      "id": "apartments-mix",
+      "title": "Three-unit apartment mix",
+      "commercialTitle": "Three-unit apartment mix",
+      "uses": [
+        "Apartments"
+      ],
+      "description": "A compact rear unit and two deeper units have individual foyers off one shared stair lobby.",
+      "minWidth": 10,
+      "minDepth": 14,
+      "referenceIds": [
+        "research-apartment-core"
+      ]
+    },
+    {
+      "id": "office-studio",
+      "title": "Open studio office",
+      "commercialTitle": "Open studio office",
       "uses": [
         "Office"
       ],
-      "description": "Enclosed work rooms open from a cross-circulation band.",
-      "minWidth": 8,
-      "minDepth": 9,
+      "description": "A large work studio and reception use a side gallery; meeting and support rooms sit behind a cross corridor.",
+      "minWidth": 9,
+      "minDepth": 13,
       "referenceIds": [
-        "office-landscape"
+        "research-office-zones"
       ]
     },
     {
-      "id": "retail-frontage",
-      "title": "Retail frontage",
-      "commercialTitle": "Retail frontage and stock",
+      "id": "office-suite",
+      "title": "Cellular office suite",
+      "commercialTitle": "Cellular office suite",
+      "uses": [
+        "Office"
+      ],
+      "description": "Enclosed offices and reception open from a central corridor with a separate rear meeting and services band.",
+      "minWidth": 9,
+      "minDepth": 13,
+      "referenceIds": [
+        "research-office-zones"
+      ]
+    },
+    {
+      "id": "office-court",
+      "title": "Courtyard collaboration office",
+      "commercialTitle": "Courtyard collaboration office",
+      "uses": [
+        "Office"
+      ],
+      "description": "Team studios and breakout rooms surround a real open court; meeting and support rooms remain separate.",
+      "minWidth": 10,
+      "minDepth": 15,
+      "referenceIds": [
+        "research-office-zones",
+        "research-house-court"
+      ]
+    },
+    {
+      "id": "restaurant-bistro",
+      "title": "Dining room with rear kitchen",
+      "commercialTitle": "Dining room with rear kitchen",
+      "uses": [
+        "Restaurant"
+      ],
+      "description": "Guest dining and toilets use public circulation; cooking, prep and dry storage use a rear staff passage and service entrance.",
+      "minWidth": 9,
+      "minDepth": 14,
+      "referenceIds": [
+        "research-restaurant-service"
+      ]
+    },
+    {
+      "id": "restaurant-cafe",
+      "title": "Cafe and takeaway",
+      "commercialTitle": "Cafe and takeaway",
+      "uses": [
+        "Restaurant"
+      ],
+      "description": "A side kitchen and staff gallery serve cafe seating and a front takeaway counter, with a distinct service entry.",
+      "minWidth": 11,
+      "minDepth": 14,
+      "referenceIds": [
+        "research-restaurant-service"
+      ]
+    },
+    {
+      "id": "retail-pair",
+      "title": "Independent shopfronts",
+      "commercialTitle": "Independent shopfronts",
       "uses": [
         "Shops"
       ],
-      "description": "Two road-facing retail zones with storage and wet services behind.",
+      "description": "Two retail units have private access galleries and separate stock/service rooms off a common entrance lobby.",
       "minWidth": 8,
-      "minDepth": 8,
+      "minDepth": 12,
+      "referenceIds": []
+    },
+    {
+      "id": "retail-showroom",
+      "title": "Showroom and rear stock",
+      "commercialTitle": "Showroom and rear stock",
+      "uses": [
+        "Shops"
+      ],
+      "description": "A generous display floor uses guest circulation; stock, packing and staff support sit on a rear service passage.",
+      "minWidth": 9,
+      "minDepth": 14,
+      "referenceIds": []
+    },
+    {
+      "id": "retail-court",
+      "title": "Courtyard retail gallery",
+      "commercialTitle": "Courtyard retail gallery",
+      "uses": [
+        "Shops"
+      ],
+      "description": "Display and consultation rooms face an open central court with shared circulation and separate support rooms.",
+      "minWidth": 10,
+      "minDepth": 15,
       "referenceIds": []
     }
   ],
-  "sourceManifest": "sources.json",
-  "note": "Normalized layouts are original code in src/designLibrary.ts. External source images are research references and are not traced."
+  "sourceManifests": [
+    "sources.json",
+    "typology-research.json"
+  ],
+  "note": "Original layouts in src/typedLayouts.ts; classic house variants in src/engine.ts. Published drawings are not traced."
 }

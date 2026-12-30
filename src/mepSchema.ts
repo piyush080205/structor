@@ -1,0 +1,17 @@
+import {z} from 'zod';
+export const mepSystems=['electrical','water','drainage','cooling','condensate','exhaust','vent'] as const;
+export const mepSystemSchema=z.enum(mepSystems);
+export type MepSystem=z.infer<typeof mepSystemSchema>;
+export const mepSettingsSchema=z.object({cooling:z.enum(['split-ac','fans-only']),ceilingHeight:z.number().min(2.3).max(2.9),waterHeight:z.number().min(.3).max(1),drainHeight:z.number().min(.15).max(.4),drainSlope:z.number().min(.005).max(.03),undergroundDepth:z.number().min(.4).max(2)}).strict();
+export const defaultMepSettings={cooling:'split-ac' as const,ceilingHeight:2.75,waterHeight:.65,drainHeight:.25,drainSlope:.01,undergroundDepth:.6};
+export type MepSettings=z.infer<typeof mepSettingsSchema>;
+const id=z.string().uuid(),point=z.object({x:z.number().finite(),y:z.number().finite(),z:z.number().finite()}).strict();
+export type ServicePoint=z.infer<typeof point>;
+const node=z.object({id,floorId:id,roomId:id.nullable(),system:mepSystemSchema,kind:z.enum(['board','light','switch','socket','equipment-power','water-source','tap','wc','basin','sink','stack','sewer-outlet','ac-indoor','ac-outdoor','fan','extract','terminal','condensate-outlet']),name:z.string().max(120),position:point,unitId:z.string().optional(),equipmentId:z.string().optional(),source:z.boolean()}).strict();
+const route=z.object({id,floorId:id,system:mepSystemSchema,from:id,to:id,kind:z.enum(['lighting','power','equipment','feeder','riser','cold-water','soil-waste','refrigerant','condensate','extract','vent']),points:z.array(point).min(2).max(256),sizeMm:z.null(),unitId:z.string().optional(),equipmentId:z.string().optional()}).strict();
+const penetration=z.object({id,routeId:id,floorId:id,hostId:id,kind:z.enum(['wall','slab']),position:point,status:z.literal('Review required')}).strict();
+export const mepLayoutSchema=z.object({id,designId:id,engineVersion:z.literal('coordination-v1'),basis:z.string().max(1000000),settings:mepSettingsSchema,nodes:z.array(node).max(2500),routes:z.array(route).max(4000),penetrations:z.array(penetration).max(4000),issues:z.array(z.string().max(500)).max(1000),assumptions:z.array(z.string()).max(30)}).strict();
+export type MepLayout=z.infer<typeof mepLayoutSchema>;
+export type MepNode=MepLayout['nodes'][number];
+export type MepRoute=MepLayout['routes'][number];
+export const mepStyle:Record<MepSystem,{label:string;color:string}>={electrical:{label:'Electrical',color:'#c47a12'},water:{label:'Cold water',color:'#1877c9'},drainage:{label:'Soil / waste',color:'#9a4b38'},cooling:{label:'Cooling / fans',color:'#8a51c9'},condensate:{label:'AC condensate',color:'#168f91'},exhaust:{label:'Exhaust',color:'#397d49'},vent:{label:'Drain vent',color:'#66727b'}};

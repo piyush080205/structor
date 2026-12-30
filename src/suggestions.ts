@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { briefSchema, proposalSchema, type Brief, type Proposal } from './model.ts';
+import { buildingTypes, briefSchema, proposalSchema, type Brief, type Proposal } from './model.ts';
 import { validatePlan, type IntentContext, type IntentPlan } from './harness.ts';
 
 export const suggestionKinds=['budget','floors','room_width','room_name','building_use'] as const;
@@ -7,7 +7,7 @@ export const suggestionSelectionSchema=z.object({kind:z.enum(suggestionKinds),nu
 export type SuggestionSelection=z.infer<typeof suggestionSelectionSchema>;
 export const suggestionRequestSchema=z.object({brief:briefSchema,proposal:proposalSchema,selection:suggestionSelectionSchema}).strict();
 export const roomLabels=['Study','Guest room','Home office','Storage'] as const;
-export const useOptions=['House','Apartments','Shops','Office'] as const;
+export const useOptions=buildingTypes;
 export function buildSuggestion(brief:Brief,proposal:Proposal,input:SuggestionSelection):{context:IntentContext;expected:IntentPlan}{
  const selection=suggestionSelectionSchema.parse(input);
  let prompt='',operation='set_brief',target='brief',field='',number:number|null=null,text:string|null=null;

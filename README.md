@@ -28,13 +28,15 @@ The default model is a capable reasoning option. Free-tier availability, limits 
 
 ## Homepage
 
+The homepage now includes a real WebGL 3D building that assembles and orbits, with lit wall/window/stair geometry, mouse/touch drag and keyboard camera controls, and a stacked/separated-floor toggle. A labelled illustration fallback is shown when WebGL is unavailable. Headline motion and scroll reveals accompany the scene. The preview has a pause/resume control; reduced-motion preferences disable movement and keep all content visible. Hero animations pause off-screen. `npm run test:home:browser` checks interactions, live motion-preference changes and narrow layouts in isolated Chrome; set `CHROME_BINARY` if needed. Homepage copy reflects account-based project storage.
+
 The root opens a responsive cream-and-sage homepage with a live template-based concept illustration, 2D/3D preview toggle, building-use filters, design previews, seven discipline descriptions, a three-step workflow and native FAQ disclosures. The previews use separate sample data and do not read or replace the saved workspace project. All workspace CTAs use `/#/workspace`; the editor brand links back home. Hash routing supports direct links, refresh, and browser history without server rewrite configuration. The workspace code and API checks load when entering the workspace.
 
 No account or database connection is required for the homepage. The project is saved in the browser by the workspace; configured AI edit requests send the brief, selected proposal and prompt to Groq. The page describes preliminary prototype capabilities without invented customers, certifications or approval claims.
 
 ## Working features
 
-- House, apartments, shops and office briefs with distinct layout families and up to eight default alternatives per use.
+- House, apartments, shops and office briefs with alternatives screened for shared circulation and modelled stair access.
 - SVG editor for room zones, wall segments, doors and windows, with numerical editing and undo/redo.
 - Native WebGL 3D geometry with orbit, zoom, repeated floors and opening cutouts.
 - Indicative structure, MEP, fire, cost and schedule panels.
@@ -59,7 +61,7 @@ Each tab derives its data from the current proposal and brief. The selected desi
 - Overview shows live zone areas, discipline quantities and unresolved connections.
 - Structure uses the selected layout's room bounds for its reference grid and dimensions. These markers are not a column design.
 - MEP shows per-room allowances and references between the actual wet-zone centres and the circulation zone.
-- Fire builds a ground-floor connection graph from explicitly modelled doors on room boundaries. It highlights disconnected zones and draws only recognized connections. The original central-spine variants need internal doors; the added library templates include modelled door connections. Upper-floor escape remains unverified.
+- Fire builds a ground-floor connection graph from explicitly modelled doors on room boundaries. It highlights disconnected zones and draws only recognized connections. Generated internal doors open onto shared circulation. Fire paths do not use bedrooms, kitchens or bathrooms as through-passages. Upper-floor escape remains unverified.
 - Cost shows the selected model's estimate, budget balance and current quantities.
 - Schedule uses that proposal's modelled area and repeated floors. Nearby sizes can yield the same rounded duration.
 - Planning shows that proposal's coverage, FAR, geometry results and unresolved legal requirements.
@@ -70,7 +72,7 @@ PostgreSQL is installed locally but was not configured or changed. Proposal coor
 
 ## Expanded design library
 
-The generator retains the three central-spine variants and adds eligible side-corridor, front-living, courtyard, L-wing, twin-unit, open-office, cellular-office or retail-frontage layouts. A default-size brief produces eight proposals across six layout families. Type and minimum envelope size determine eligibility. Actual plan thumbnails let users compare organization rather than only area. Existing saved projects can use **Add layouts** to append missing families without replacing customized proposals. The project schema accepts up to twelve alternatives and restores their selected index.
+The generator retains the three central-spine variants and adds eligible side-corridor, front-living, courtyard, L-wing, twin-unit, open-office, cellular-office or retail-frontage layouts. New alternatives must provide shared-circulation access without private rooms acting as passages. The current default offers four residential alternatives and three commercial alternatives; other catalog candidates are withheld until their corridor geometry is resolved. Type, envelope size and circulation checks determine eligibility. Actual plan thumbnails let users compare organization rather than only area. Existing saved projects can use **Add layouts** to append missing families without replacing customized proposals. The project schema accepts up to twelve alternatives and restores their selected index.
 
 [references/designs/README.md](references/designs/README.md) documents five web-researched public-domain/CC0 source records, the original parameterized catalogue, and 32 generated JSON examples with SVG previews and an offline gallery. Source plans were not traced or converted. Direct image downloads failed with EACCES here; `npm.cmd run designs:download` downloads their originals from a network-enabled local terminal and records availability and integrity hashes. `npm.cmd run designs:export` refreshes the example gallery.
 
@@ -148,6 +150,8 @@ The application is a local demo. Public deployment needs authentication, deploym
 
 
 
-#   s t r u c t o r  
- #   s t r u c t o r  
+#   s t r u c t o r 
+ 
+ #   s t r u c t o r 
+ 
  

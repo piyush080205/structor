@@ -1,0 +1,11 @@
+import type {mepSizing} from '../engineering/services';
+import {mepStyle,type MepLayout,type MepSystem} from '../mepSchema';
+import {mepSymbols,routeFloorSegments} from '../mepDisplay';
+export default function MepOverlay({layout,floorId,elevation,systems,sizing}:{sizing?:ReturnType<typeof mepSizing>|null;layout:MepLayout;floorId:string;elevation:number;systems:readonly MepSystem[]}){
+ return <g className="mep-overlay" pointerEvents="none" aria-label="Saved MEP coordination routes">
+  {routeFloorSegments(layout,elevation).filter(s=>systems.includes(s.route.system)).map(({route,a,b},i)=><line key={`${route.id}:${i}`} x1={a.x} y1={a.y} x2={b.x} y2={b.y} stroke={mepStyle[route.system].color} strokeWidth={route.kind==='riser'?.10:.065} strokeDasharray={a.z<elevation?'.2 .1':undefined} opacity=".9"><title>{`${mepStyle[route.system].label} · ${route.id.slice(0,8)} · ${route.kind} · ${sizing?.routes.find(s=>s.routeId===route.id)?.label??'unsized'}`}</title></line>)}
+  {sizing?.routes.filter(r=>systems.includes(r.system)&&(r.diameterMM!==null||r.cableMM2!==null)).map(s=>{const route=layout.routes.find(r=>r.id===s.routeId);if(route?.floorId!==floorId)return null;const p=route.points[Math.floor(route.points.length/2)];return <text key={'size-'+s.routeId} x={p.x+.08} y={p.y+.22} fontSize=".16" fill={mepStyle[route.system].color}>{s.label}</text>;})}
+  {layout.nodes.filter(n=>n.floorId===floorId&&n.position.z<elevation+3.2&&systems.includes(n.system)).map(n=><g key={n.id}><title>{`${n.name} · elevation ${n.position.z.toFixed(2)} m`}</title>{n.kind==='board'?<rect x={n.position.x-.18} y={n.position.y-.14} width=".36" height=".28" fill="white" stroke={mepStyle[n.system].color} strokeWidth=".045"/>:<circle cx={n.position.x} cy={n.position.y} r={n.system==='water'?.13:.095} fill="white" stroke={mepStyle[n.system].color} strokeWidth=".035"/>}<text x={n.position.x+.15} y={n.position.y-.11} fontSize=".18" fontWeight="600" fill={mepStyle[n.system].color}>{mepSymbols[n.kind]}</text></g>)}
+  {layout.penetrations.filter(p=>p.floorId===floorId&&layout.routes.some(r=>r.id===p.routeId&&systems.includes(r.system))).map(p=><path key={p.id} d={`M ${p.position.x-.07} ${p.position.y-.07} l .14 .14 m -.14 0 l .14 -.14`} stroke="#c85d31" strokeWidth=".035"><title>{`${p.kind} penetration · professional review required`}</title></path>)}
+ </g>;
+}

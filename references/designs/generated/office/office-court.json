@@ -1,0 +1,1722 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Office",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "office-court",
+    "title": "Courtyard collaboration office",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "office-court",
+    "referenceIds": [
+      "research-office-zones",
+      "research-house-court"
+    ],
+    "rooms": [
+      {
+        "id": "office-court-room-0",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 1.7400000000000002,
+        "y": 2,
+        "w": 2.2,
+        "h": 4.08,
+        "circulation": true,
+        "stairCore": true,
+        "publicAccess": false,
+        "stairReverse": true
+      },
+      {
+        "id": "office-court-room-1",
+        "name": "Conference room",
+        "kind": "work",
+        "x": 3.9400000000000004,
+        "y": 2,
+        "w": 4.66,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-court-room-2",
+        "name": "Pantry",
+        "kind": "wet",
+        "x": 8.600000000000001,
+        "y": 2,
+        "w": 2.33,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-court-room-3",
+        "name": "Toilet",
+        "kind": "wet",
+        "x": 10.930000000000001,
+        "y": 2,
+        "w": 2.33,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-court-room-4",
+        "name": "Rear circulation",
+        "kind": "service",
+        "x": 1.7400000000000002,
+        "y": 6.08,
+        "w": 11.52,
+        "h": 1.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-court-room-5",
+        "name": "Left courtyard gallery",
+        "kind": "service",
+        "x": 4.572,
+        "y": 7.28,
+        "w": 1.2,
+        "h": 8.759999999999998,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-court-room-6",
+        "name": "Right courtyard gallery",
+        "kind": "service",
+        "x": 9.227999999999998,
+        "y": 7.28,
+        "w": 1.2,
+        "h": 8.759999999999998,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-court-room-7",
+        "name": "Front courtyard gallery",
+        "kind": "service",
+        "x": 1.7400000000000002,
+        "y": 16.04,
+        "w": 11.52,
+        "h": 1.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-court-room-8",
+        "name": "Team studio A",
+        "kind": "work",
+        "x": 1.7400000000000002,
+        "y": 7.28,
+        "w": 2.832,
+        "h": 4.379999999999999,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true
+      },
+      {
+        "id": "office-court-room-9",
+        "name": "Quiet studio",
+        "kind": "work",
+        "x": 1.7400000000000002,
+        "y": 11.66,
+        "w": 2.832,
+        "h": 4.379999999999999,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true
+      },
+      {
+        "id": "office-court-room-10",
+        "name": "Team studio B",
+        "kind": "work",
+        "x": 10.427999999999999,
+        "y": 7.28,
+        "w": 2.832,
+        "h": 4.379999999999999,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true
+      },
+      {
+        "id": "office-court-room-11",
+        "name": "Project room",
+        "kind": "work",
+        "x": 10.427999999999999,
+        "y": 11.66,
+        "w": 2.832,
+        "h": 4.379999999999999,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true
+      },
+      {
+        "id": "office-court-room-12",
+        "name": "Entrance lobby",
+        "kind": "service",
+        "x": 6.4,
+        "y": 17.24,
+        "w": 2.2,
+        "h": 3,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "office-court-room-13",
+        "name": "Reception",
+        "kind": "work",
+        "x": 1.7400000000000002,
+        "y": 17.24,
+        "w": 4.66,
+        "h": 3,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true
+      },
+      {
+        "id": "office-court-room-14",
+        "name": "Breakout room",
+        "kind": "work",
+        "x": 8.6,
+        "y": 17.24,
+        "w": 4.66,
+        "h": 3,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true
+      }
+    ],
+    "walls": [
+      {
+        "id": "office-court-wall-0",
+        "vertical": true,
+        "x": 1.7400000000000002,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "office-court-wall-1",
+        "vertical": true,
+        "x": 1.7400000000000002,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "office-court-wall-2",
+        "vertical": true,
+        "x": 1.7400000000000002,
+        "y": 7.28,
+        "length": 4.38
+      },
+      {
+        "id": "office-court-wall-3",
+        "vertical": true,
+        "x": 1.7400000000000002,
+        "y": 11.66,
+        "length": 4.379999999999999
+      },
+      {
+        "id": "office-court-wall-4",
+        "vertical": true,
+        "x": 1.7400000000000002,
+        "y": 16.04,
+        "length": 1.1999999999999993
+      },
+      {
+        "id": "office-court-wall-5",
+        "vertical": true,
+        "x": 1.7400000000000002,
+        "y": 17.24,
+        "length": 3
+      },
+      {
+        "id": "office-court-wall-6",
+        "vertical": true,
+        "x": 3.9400000000000004,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "office-court-wall-7",
+        "vertical": false,
+        "x": 1.74,
+        "y": 2,
+        "length": 2.2
+      },
+      {
+        "id": "office-court-wall-8",
+        "vertical": false,
+        "x": 3.94,
+        "y": 2,
+        "length": 4.66
+      },
+      {
+        "id": "office-court-wall-9",
+        "vertical": false,
+        "x": 8.6,
+        "y": 2,
+        "length": 2.33
+      },
+      {
+        "id": "office-court-wall-10",
+        "vertical": false,
+        "x": 10.93,
+        "y": 2,
+        "length": 2.33
+      },
+      {
+        "id": "office-court-wall-11",
+        "vertical": false,
+        "x": 1.74,
+        "y": 6.08,
+        "length": 2.2
+      },
+      {
+        "id": "office-court-wall-12",
+        "vertical": false,
+        "x": 3.94,
+        "y": 6.08,
+        "length": 4.66
+      },
+      {
+        "id": "office-court-wall-13",
+        "vertical": false,
+        "x": 8.6,
+        "y": 6.08,
+        "length": 2.33
+      },
+      {
+        "id": "office-court-wall-14",
+        "vertical": false,
+        "x": 10.93,
+        "y": 6.08,
+        "length": 2.33
+      },
+      {
+        "id": "office-court-wall-15",
+        "vertical": true,
+        "x": 8.600000000000001,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "office-court-wall-16",
+        "vertical": true,
+        "x": 8.600000000000001,
+        "y": 17.24,
+        "length": 3
+      },
+      {
+        "id": "office-court-wall-17",
+        "vertical": true,
+        "x": 10.930000000000001,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "office-court-wall-18",
+        "vertical": true,
+        "x": 13.260000000000002,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "office-court-wall-19",
+        "vertical": true,
+        "x": 13.260000000000002,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "office-court-wall-20",
+        "vertical": true,
+        "x": 13.260000000000002,
+        "y": 7.28,
+        "length": 4.38
+      },
+      {
+        "id": "office-court-wall-21",
+        "vertical": true,
+        "x": 13.260000000000002,
+        "y": 11.66,
+        "length": 4.379999999999999
+      },
+      {
+        "id": "office-court-wall-22",
+        "vertical": true,
+        "x": 13.260000000000002,
+        "y": 16.04,
+        "length": 1.1999999999999993
+      },
+      {
+        "id": "office-court-wall-23",
+        "vertical": true,
+        "x": 13.260000000000002,
+        "y": 17.24,
+        "length": 3
+      },
+      {
+        "id": "office-court-wall-24",
+        "vertical": false,
+        "x": 1.74,
+        "y": 7.28,
+        "length": 2.832
+      },
+      {
+        "id": "office-court-wall-25",
+        "vertical": false,
+        "x": 4.572,
+        "y": 7.28,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "office-court-wall-26",
+        "vertical": false,
+        "x": 5.772,
+        "y": 7.28,
+        "length": 3.4559999999999995
+      },
+      {
+        "id": "office-court-wall-27",
+        "vertical": false,
+        "x": 9.228,
+        "y": 7.28,
+        "length": 1.200000000000001
+      },
+      {
+        "id": "office-court-wall-28",
+        "vertical": false,
+        "x": 10.428,
+        "y": 7.28,
+        "length": 2.831999999999999
+      },
+      {
+        "id": "office-court-wall-29",
+        "vertical": true,
+        "x": 4.572,
+        "y": 7.28,
+        "length": 4.38
+      },
+      {
+        "id": "office-court-wall-30",
+        "vertical": true,
+        "x": 4.572,
+        "y": 11.66,
+        "length": 4.379999999999999
+      },
+      {
+        "id": "office-court-wall-31",
+        "vertical": true,
+        "x": 5.772,
+        "y": 7.28,
+        "length": 8.759999999999998
+      },
+      {
+        "id": "office-court-wall-32",
+        "vertical": false,
+        "x": 1.74,
+        "y": 16.04,
+        "length": 2.832
+      },
+      {
+        "id": "office-court-wall-33",
+        "vertical": false,
+        "x": 4.572,
+        "y": 16.04,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "office-court-wall-34",
+        "vertical": false,
+        "x": 5.772,
+        "y": 16.04,
+        "length": 3.4559999999999995
+      },
+      {
+        "id": "office-court-wall-35",
+        "vertical": false,
+        "x": 9.228,
+        "y": 16.04,
+        "length": 1.200000000000001
+      },
+      {
+        "id": "office-court-wall-36",
+        "vertical": false,
+        "x": 10.428,
+        "y": 16.04,
+        "length": 2.831999999999999
+      },
+      {
+        "id": "office-court-wall-37",
+        "vertical": true,
+        "x": 9.227999999999998,
+        "y": 7.28,
+        "length": 8.759999999999998
+      },
+      {
+        "id": "office-court-wall-38",
+        "vertical": true,
+        "x": 10.427999999999997,
+        "y": 7.28,
+        "length": 4.38
+      },
+      {
+        "id": "office-court-wall-39",
+        "vertical": true,
+        "x": 10.427999999999997,
+        "y": 11.66,
+        "length": 4.379999999999999
+      },
+      {
+        "id": "office-court-wall-40",
+        "vertical": false,
+        "x": 1.74,
+        "y": 17.24,
+        "length": 4.66
+      },
+      {
+        "id": "office-court-wall-41",
+        "vertical": false,
+        "x": 6.4,
+        "y": 17.24,
+        "length": 2.1999999999999993
+      },
+      {
+        "id": "office-court-wall-42",
+        "vertical": false,
+        "x": 8.6,
+        "y": 17.24,
+        "length": 4.66
+      },
+      {
+        "id": "office-court-wall-43",
+        "vertical": false,
+        "x": 1.74,
+        "y": 11.66,
+        "length": 2.832
+      },
+      {
+        "id": "office-court-wall-44",
+        "vertical": false,
+        "x": 10.428,
+        "y": 11.66,
+        "length": 2.831999999999999
+      },
+      {
+        "id": "office-court-wall-45",
+        "vertical": true,
+        "x": 6.4,
+        "y": 17.24,
+        "length": 3
+      },
+      {
+        "id": "office-court-wall-46",
+        "vertical": false,
+        "x": 1.74,
+        "y": 20.24,
+        "length": 4.66
+      },
+      {
+        "id": "office-court-wall-47",
+        "vertical": false,
+        "x": 6.4,
+        "y": 20.24,
+        "length": 2.1999999999999993
+      },
+      {
+        "id": "office-court-wall-48",
+        "vertical": false,
+        "x": 8.6,
+        "y": 20.24,
+        "length": 4.66
+      }
+    ],
+    "openings": [
+      {
+        "id": "office-court-entry-0",
+        "wallId": "office-court-wall-47",
+        "offset": 0.5999999999999996,
+        "width": 1,
+        "kind": "door",
+        "entryGenerated": true,
+        "entryRole": "main"
+      },
+      {
+        "id": "office-court-access-1",
+        "wallId": "office-court-wall-6",
+        "offset": 3.13,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-2",
+        "wallId": "office-court-wall-11",
+        "offset": 0.6500000000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-3",
+        "wallId": "office-court-wall-12",
+        "offset": 1.8800000000000003,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-4",
+        "wallId": "office-court-wall-13",
+        "offset": 0.7150000000000016,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-5",
+        "wallId": "office-court-wall-14",
+        "offset": 0.7149999999999999,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-6",
+        "wallId": "office-court-wall-16",
+        "offset": 1.0500000000000007,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-7",
+        "wallId": "office-court-wall-24",
+        "offset": 0.966,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-8",
+        "wallId": "office-court-wall-25",
+        "offset": 0.15000000000000036,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-9",
+        "wallId": "office-court-wall-27",
+        "offset": 0.15000000000000036,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-10",
+        "wallId": "office-court-wall-28",
+        "offset": 0.9660000000000011,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-11",
+        "wallId": "office-court-wall-29",
+        "offset": 1.740000000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-12",
+        "wallId": "office-court-wall-30",
+        "offset": 1.7400000000000002,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-13",
+        "wallId": "office-court-wall-32",
+        "offset": 0.966,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-14",
+        "wallId": "office-court-wall-33",
+        "offset": 0.15000000000000036,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-15",
+        "wallId": "office-court-wall-35",
+        "offset": 0.15000000000000036,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-16",
+        "wallId": "office-court-wall-36",
+        "offset": 0.9660000000000011,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-17",
+        "wallId": "office-court-wall-38",
+        "offset": 1.740000000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-18",
+        "wallId": "office-court-wall-39",
+        "offset": 1.7400000000000002,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-19",
+        "wallId": "office-court-wall-40",
+        "offset": 1.8800000000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-20",
+        "wallId": "office-court-wall-41",
+        "offset": 0.6499999999999995,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-21",
+        "wallId": "office-court-wall-42",
+        "offset": 1.8800000000000008,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-access-22",
+        "wallId": "office-court-wall-45",
+        "offset": 1.0500000000000007,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "office-court-window-23",
+        "wallId": "office-court-wall-8",
+        "offset": 1.73,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-court-window-24",
+        "wallId": "office-court-wall-9",
+        "offset": 0.8650000000000002,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-court-window-25",
+        "wallId": "office-court-wall-18",
+        "offset": 1.7400000000000002,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-court-window-26",
+        "wallId": "office-court-wall-2",
+        "offset": 1.5900000000000007,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-court-window-27",
+        "wallId": "office-court-wall-3",
+        "offset": 1.5899999999999999,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-court-window-28",
+        "wallId": "office-court-wall-20",
+        "offset": 1.5900000000000007,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-court-window-29",
+        "wallId": "office-court-wall-21",
+        "offset": 1.5899999999999999,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-court-window-30",
+        "wallId": "office-court-wall-46",
+        "offset": 1.7300000000000002,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "office-court-window-31",
+        "wallId": "office-court-wall-48",
+        "offset": 1.7300000000000004,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      }
+    ],
+    "floorLayouts": [
+      {
+        "floorIndex": 1,
+        "rooms": [
+          {
+            "id": "office-court-room-0",
+            "name": "Stair / circulation reserve",
+            "kind": "service",
+            "x": 1.7400000000000002,
+            "y": 2,
+            "w": 2.2,
+            "h": 4.08,
+            "circulation": true,
+            "stairCore": true,
+            "publicAccess": false,
+            "stairReverse": true
+          },
+          {
+            "id": "office-court-room-1",
+            "name": "Conference room",
+            "kind": "work",
+            "x": 3.9400000000000004,
+            "y": 2,
+            "w": 4.66,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-court-room-2",
+            "name": "Pantry",
+            "kind": "wet",
+            "x": 8.600000000000001,
+            "y": 2,
+            "w": 2.33,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-court-room-3",
+            "name": "Toilet",
+            "kind": "wet",
+            "x": 10.930000000000001,
+            "y": 2,
+            "w": 2.33,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-court-room-4",
+            "name": "Rear circulation",
+            "kind": "service",
+            "x": 1.7400000000000002,
+            "y": 6.08,
+            "w": 11.52,
+            "h": 1.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-court-room-5",
+            "name": "Left courtyard gallery",
+            "kind": "service",
+            "x": 4.572,
+            "y": 7.28,
+            "w": 1.2,
+            "h": 8.759999999999998,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-court-room-6",
+            "name": "Right courtyard gallery",
+            "kind": "service",
+            "x": 9.227999999999998,
+            "y": 7.28,
+            "w": 1.2,
+            "h": 8.759999999999998,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-court-room-7",
+            "name": "Front courtyard gallery",
+            "kind": "service",
+            "x": 1.7400000000000002,
+            "y": 16.04,
+            "w": 11.52,
+            "h": 1.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-court-room-8",
+            "name": "Team studio A",
+            "kind": "work",
+            "x": 1.7400000000000002,
+            "y": 7.28,
+            "w": 2.832,
+            "h": 4.379999999999999,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true
+          },
+          {
+            "id": "office-court-room-9",
+            "name": "Quiet studio",
+            "kind": "work",
+            "x": 1.7400000000000002,
+            "y": 11.66,
+            "w": 2.832,
+            "h": 4.379999999999999,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true
+          },
+          {
+            "id": "office-court-room-10",
+            "name": "Team studio B",
+            "kind": "work",
+            "x": 10.427999999999999,
+            "y": 7.28,
+            "w": 2.832,
+            "h": 4.379999999999999,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true
+          },
+          {
+            "id": "office-court-room-11",
+            "name": "Project room",
+            "kind": "work",
+            "x": 10.427999999999999,
+            "y": 11.66,
+            "w": 2.832,
+            "h": 4.379999999999999,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true
+          },
+          {
+            "id": "office-court-room-12",
+            "name": "Entrance lobby",
+            "kind": "service",
+            "x": 6.4,
+            "y": 17.24,
+            "w": 2.2,
+            "h": 3,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "office-court-room-13",
+            "name": "Reception",
+            "kind": "work",
+            "x": 1.7400000000000002,
+            "y": 17.24,
+            "w": 4.66,
+            "h": 3,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true
+          },
+          {
+            "id": "office-court-room-14",
+            "name": "Breakout room",
+            "kind": "work",
+            "x": 8.6,
+            "y": 17.24,
+            "w": 4.66,
+            "h": 3,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true
+          }
+        ],
+        "walls": [
+          {
+            "id": "office-court-wall-0",
+            "vertical": true,
+            "x": 1.7400000000000002,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "office-court-wall-1",
+            "vertical": true,
+            "x": 1.7400000000000002,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "office-court-wall-2",
+            "vertical": true,
+            "x": 1.7400000000000002,
+            "y": 7.28,
+            "length": 4.38
+          },
+          {
+            "id": "office-court-wall-3",
+            "vertical": true,
+            "x": 1.7400000000000002,
+            "y": 11.66,
+            "length": 4.379999999999999
+          },
+          {
+            "id": "office-court-wall-4",
+            "vertical": true,
+            "x": 1.7400000000000002,
+            "y": 16.04,
+            "length": 1.1999999999999993
+          },
+          {
+            "id": "office-court-wall-5",
+            "vertical": true,
+            "x": 1.7400000000000002,
+            "y": 17.24,
+            "length": 3
+          },
+          {
+            "id": "office-court-wall-6",
+            "vertical": true,
+            "x": 3.9400000000000004,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "office-court-wall-7",
+            "vertical": false,
+            "x": 1.74,
+            "y": 2,
+            "length": 2.2
+          },
+          {
+            "id": "office-court-wall-8",
+            "vertical": false,
+            "x": 3.94,
+            "y": 2,
+            "length": 4.66
+          },
+          {
+            "id": "office-court-wall-9",
+            "vertical": false,
+            "x": 8.6,
+            "y": 2,
+            "length": 2.33
+          },
+          {
+            "id": "office-court-wall-10",
+            "vertical": false,
+            "x": 10.93,
+            "y": 2,
+            "length": 2.33
+          },
+          {
+            "id": "office-court-wall-11",
+            "vertical": false,
+            "x": 1.74,
+            "y": 6.08,
+            "length": 2.2
+          },
+          {
+            "id": "office-court-wall-12",
+            "vertical": false,
+            "x": 3.94,
+            "y": 6.08,
+            "length": 4.66
+          },
+          {
+            "id": "office-court-wall-13",
+            "vertical": false,
+            "x": 8.6,
+            "y": 6.08,
+            "length": 2.33
+          },
+          {
+            "id": "office-court-wall-14",
+            "vertical": false,
+            "x": 10.93,
+            "y": 6.08,
+            "length": 2.33
+          },
+          {
+            "id": "office-court-wall-15",
+            "vertical": true,
+            "x": 8.600000000000001,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "office-court-wall-16",
+            "vertical": true,
+            "x": 8.600000000000001,
+            "y": 17.24,
+            "length": 3
+          },
+          {
+            "id": "office-court-wall-17",
+            "vertical": true,
+            "x": 10.930000000000001,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "office-court-wall-18",
+            "vertical": true,
+            "x": 13.260000000000002,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "office-court-wall-19",
+            "vertical": true,
+            "x": 13.260000000000002,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "office-court-wall-20",
+            "vertical": true,
+            "x": 13.260000000000002,
+            "y": 7.28,
+            "length": 4.38
+          },
+          {
+            "id": "office-court-wall-21",
+            "vertical": true,
+            "x": 13.260000000000002,
+            "y": 11.66,
+            "length": 4.379999999999999
+          },
+          {
+            "id": "office-court-wall-22",
+            "vertical": true,
+            "x": 13.260000000000002,
+            "y": 16.04,
+            "length": 1.1999999999999993
+          },
+          {
+            "id": "office-court-wall-23",
+            "vertical": true,
+            "x": 13.260000000000002,
+            "y": 17.24,
+            "length": 3
+          },
+          {
+            "id": "office-court-wall-24",
+            "vertical": false,
+            "x": 1.74,
+            "y": 7.28,
+            "length": 2.832
+          },
+          {
+            "id": "office-court-wall-25",
+            "vertical": false,
+            "x": 4.572,
+            "y": 7.28,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "office-court-wall-26",
+            "vertical": false,
+            "x": 5.772,
+            "y": 7.28,
+            "length": 3.4559999999999995
+          },
+          {
+            "id": "office-court-wall-27",
+            "vertical": false,
+            "x": 9.228,
+            "y": 7.28,
+            "length": 1.200000000000001
+          },
+          {
+            "id": "office-court-wall-28",
+            "vertical": false,
+            "x": 10.428,
+            "y": 7.28,
+            "length": 2.831999999999999
+          },
+          {
+            "id": "office-court-wall-29",
+            "vertical": true,
+            "x": 4.572,
+            "y": 7.28,
+            "length": 4.38
+          },
+          {
+            "id": "office-court-wall-30",
+            "vertical": true,
+            "x": 4.572,
+            "y": 11.66,
+            "length": 4.379999999999999
+          },
+          {
+            "id": "office-court-wall-31",
+            "vertical": true,
+            "x": 5.772,
+            "y": 7.28,
+            "length": 8.759999999999998
+          },
+          {
+            "id": "office-court-wall-32",
+            "vertical": false,
+            "x": 1.74,
+            "y": 16.04,
+            "length": 2.832
+          },
+          {
+            "id": "office-court-wall-33",
+            "vertical": false,
+            "x": 4.572,
+            "y": 16.04,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "office-court-wall-34",
+            "vertical": false,
+            "x": 5.772,
+            "y": 16.04,
+            "length": 3.4559999999999995
+          },
+          {
+            "id": "office-court-wall-35",
+            "vertical": false,
+            "x": 9.228,
+            "y": 16.04,
+            "length": 1.200000000000001
+          },
+          {
+            "id": "office-court-wall-36",
+            "vertical": false,
+            "x": 10.428,
+            "y": 16.04,
+            "length": 2.831999999999999
+          },
+          {
+            "id": "office-court-wall-37",
+            "vertical": true,
+            "x": 9.227999999999998,
+            "y": 7.28,
+            "length": 8.759999999999998
+          },
+          {
+            "id": "office-court-wall-38",
+            "vertical": true,
+            "x": 10.427999999999997,
+            "y": 7.28,
+            "length": 4.38
+          },
+          {
+            "id": "office-court-wall-39",
+            "vertical": true,
+            "x": 10.427999999999997,
+            "y": 11.66,
+            "length": 4.379999999999999
+          },
+          {
+            "id": "office-court-wall-40",
+            "vertical": false,
+            "x": 1.74,
+            "y": 17.24,
+            "length": 4.66
+          },
+          {
+            "id": "office-court-wall-41",
+            "vertical": false,
+            "x": 6.4,
+            "y": 17.24,
+            "length": 2.1999999999999993
+          },
+          {
+            "id": "office-court-wall-42",
+            "vertical": false,
+            "x": 8.6,
+            "y": 17.24,
+            "length": 4.66
+          },
+          {
+            "id": "office-court-wall-43",
+            "vertical": false,
+            "x": 1.74,
+            "y": 11.66,
+            "length": 2.832
+          },
+          {
+            "id": "office-court-wall-44",
+            "vertical": false,
+            "x": 10.428,
+            "y": 11.66,
+            "length": 2.831999999999999
+          },
+          {
+            "id": "office-court-wall-45",
+            "vertical": true,
+            "x": 6.4,
+            "y": 17.24,
+            "length": 3
+          },
+          {
+            "id": "office-court-wall-46",
+            "vertical": false,
+            "x": 1.74,
+            "y": 20.24,
+            "length": 4.66
+          },
+          {
+            "id": "office-court-wall-47",
+            "vertical": false,
+            "x": 6.4,
+            "y": 20.24,
+            "length": 2.1999999999999993
+          },
+          {
+            "id": "office-court-wall-48",
+            "vertical": false,
+            "x": 8.6,
+            "y": 20.24,
+            "length": 4.66
+          }
+        ],
+        "openings": [
+          {
+            "id": "office-court-entry-0",
+            "wallId": "office-court-wall-47",
+            "offset": 0.5999999999999996,
+            "width": 1,
+            "kind": "door",
+            "entryGenerated": true,
+            "entryRole": "main"
+          },
+          {
+            "id": "office-court-access-1",
+            "wallId": "office-court-wall-6",
+            "offset": 3.13,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-2",
+            "wallId": "office-court-wall-11",
+            "offset": 0.6500000000000001,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-3",
+            "wallId": "office-court-wall-12",
+            "offset": 1.8800000000000003,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-4",
+            "wallId": "office-court-wall-13",
+            "offset": 0.7150000000000016,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-5",
+            "wallId": "office-court-wall-14",
+            "offset": 0.7149999999999999,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-6",
+            "wallId": "office-court-wall-16",
+            "offset": 1.0500000000000007,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-7",
+            "wallId": "office-court-wall-24",
+            "offset": 0.966,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-8",
+            "wallId": "office-court-wall-25",
+            "offset": 0.15000000000000036,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-9",
+            "wallId": "office-court-wall-27",
+            "offset": 0.15000000000000036,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-10",
+            "wallId": "office-court-wall-28",
+            "offset": 0.9660000000000011,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-11",
+            "wallId": "office-court-wall-29",
+            "offset": 1.740000000000001,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-12",
+            "wallId": "office-court-wall-30",
+            "offset": 1.7400000000000002,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-13",
+            "wallId": "office-court-wall-32",
+            "offset": 0.966,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-14",
+            "wallId": "office-court-wall-33",
+            "offset": 0.15000000000000036,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-15",
+            "wallId": "office-court-wall-35",
+            "offset": 0.15000000000000036,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-16",
+            "wallId": "office-court-wall-36",
+            "offset": 0.9660000000000011,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-17",
+            "wallId": "office-court-wall-38",
+            "offset": 1.740000000000001,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-18",
+            "wallId": "office-court-wall-39",
+            "offset": 1.7400000000000002,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-19",
+            "wallId": "office-court-wall-40",
+            "offset": 1.8800000000000001,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-20",
+            "wallId": "office-court-wall-41",
+            "offset": 0.6499999999999995,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-21",
+            "wallId": "office-court-wall-42",
+            "offset": 1.8800000000000008,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-access-22",
+            "wallId": "office-court-wall-45",
+            "offset": 1.0500000000000007,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "office-court-window-23",
+            "wallId": "office-court-wall-8",
+            "offset": 1.73,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-court-window-24",
+            "wallId": "office-court-wall-9",
+            "offset": 0.8650000000000002,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-court-window-25",
+            "wallId": "office-court-wall-18",
+            "offset": 1.7400000000000002,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-court-window-26",
+            "wallId": "office-court-wall-2",
+            "offset": 1.5900000000000007,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-court-window-27",
+            "wallId": "office-court-wall-3",
+            "offset": 1.5899999999999999,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-court-window-28",
+            "wallId": "office-court-wall-20",
+            "offset": 1.5900000000000007,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-court-window-29",
+            "wallId": "office-court-wall-21",
+            "offset": 1.5899999999999999,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-court-window-30",
+            "wallId": "office-court-wall-46",
+            "offset": 1.7300000000000002,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "office-court-window-31",
+            "wallId": "office-court-wall-48",
+            "offset": 1.7300000000000004,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          }
+        ]
+      }
+    ]
+  },
+  "derived": {
+    "area": 179.85,
+    "total": 359.7,
+    "coverage": 49.96,
+    "far": 1,
+    "people": 36,
+    "wet": 4,
+    "water": 1620,
+    "load": 28.78,
+    "cooling": 11.99,
+    "base": 8632811.519999996,
+    "cost": 9496092.67,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 4489061.99
+      },
+      {
+        "label": "Finishes",
+        "value": 1899218.53
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 776953.04
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 604296.81
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 517968.69
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 345312.46
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 4
+      },
+      {
+        "label": "Structure",
+        "start": 6,
+        "duration": 7
+      },
+      {
+        "label": "Envelope & services",
+        "start": 13,
+        "duration": 5
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 18,
+        "duration": 5
+      }
+    ],
+    "weeks": 23,
+    "wallLength": 329.09,
+    "openingArea": 108.3
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Concept stair fits: two 1 m flights, 18 risers over an assumed 3.2 m storey, 260 mm treads and 1 m landings. Floor alignment, room access, headroom, guarding and escape require review."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

@@ -1,11 +1,13 @@
-import type { Brief, Project, Proposal, Room } from './model.ts';
+import { generatedFloorDrawings } from './floorOpenings.ts';
+import { canWalkThrough, canCrossAccessBoundary } from './circulation.ts';
+import { doorConnections } from './doorGraph.ts';
+import { isCommercialUse, type Brief, type Project, type Proposal, type Room } from './model.ts';
 import { calculate, checks, round } from './engine.ts';
 
 export const disciplines=['Overview','Structure','MEP','Fire','Cost','Schedule','Planning'] as const;
 export type Discipline=typeof disciplines[number];
 export type Point={x:number;y:number};
 const center=(r:Room):Point=>({x:r.x+r.w/2,y:r.y+r.h/2});
-const near=(a:number,b:number)=>Math.abs(a-b)<1e-6;
 
 export function deriveIntelligence(proposal:Proposal,brief:Brief){
  const metrics=calculate(proposal,brief),validation=checks(proposal,brief);
@@ -17,8 +19,8 @@ export function deriveIntelligence(proposal:Proposal,brief:Brief){
  const footprint=bounds?{x:bounds.x,y:bounds.y,w:bounds.right-bounds.x,h:bounds.bottom-bounds.y}:null;
  // Reference geometry only: these points are not designed columns or supports.
  const grid=footprint?[0,1,2].flatMap(ix=>[0,1,2].map(iy=>({x:footprint.x+ix*footprint.w/2,y:footprint.y+iy*footprint.h/2}))):[];
- const commercial=brief.use==='Office'||brief.use==='Shops';
- const roomLoads=rooms.map(r=>({id:r.id,name:r.name,kind:r.kind,area:round(r.w*r.h),totalArea:round(r.w*r.h*brief.floors),load:round(r.w*r.h*brief.floors*(commercial?80:45)/1000)}));
+ const commercial=isCommercialUse(brief.use);
+ const roomLoads=proposal.floorLayouts?generatedFloorDrawings(proposal,brief.floors).flatMap((f,i)=>f.rooms.map(r=>({id:`${r.id}:floor${i}`,sourceId:r.id,name:`${i===0?'Ground floor':`Floor ${i}`} · ${r.name}`,kind:r.kind,area:round(r.w*r.h),totalArea:round(r.w*r.h),load:round(r.w*r.h*(commercial?80:45)/1000)}))):rooms.map(r=>({id:r.id,sourceId:r.id,name:r.name,kind:r.kind,area:round(r.w*r.h),totalArea:round(r.w*r.h*brief.floors),load:round(r.w*r.h*brief.floors*(commercial?80:45)/1000)}));
  const wetZones=rooms.filter(r=>r.kind==='wet').map(r=>({id:r.id,name:r.name,...center(r),area:round(r.w*r.h)}));
  const circulation=rooms.filter(r=>r.kind==='service');
  const spine=circulation[0]?{x:center(circulation[0]).x,y:circulation[0].y,h:circulation[0].h}:null;
@@ -26,29 +28,16 @@ export function deriveIntelligence(proposal:Proposal,brief:Brief){
  const graph=new Map(rooms.map(r=>[r.id,[] as {id:string;point:Point}[]]));
  const exits:{id:string;roomId:string;point:Point;width:number}[]=[],unattachedDoors:string[]=[];
  let internalDoors=0;
- for(const door of proposal.openings.filter(o=>o.kind==='door')){
-  const wall=proposal.walls.find(w=>w.id===door.wallId);
-  if(!wall){unattachedDoors.push(door.id);continue;}
-  const a=wall.vertical?wall.y+door.offset:wall.x+door.offset,z=a+door.width;
-  const point={x:wall.x+(wall.vertical?0:door.offset+door.width/2),y:wall.y+(wall.vertical?door.offset+door.width/2:0)};
-  const adjacent=rooms.flatMap(room=>{
-   const start=wall.vertical?room.y:room.x,end=start+(wall.vertical?room.h:room.w);
-   const edge=wall.vertical?wall.x:wall.y,lo=wall.vertical?room.x:room.y,hi=lo+(wall.vertical?room.w:room.h);
-   if(a<start-1e-6||z>end+1e-6)return [];
-   return near(edge,lo)?[{room,side:1}]:near(edge,hi)?[{room,side:-1}]:[];
-  });
-  if(adjacent.length===2&&adjacent[0].side!==adjacent[1].side){
-   internalDoors++;const [a,b]=adjacent;
-   graph.get(a.room.id)!.push({id:b.room.id,point});graph.get(b.room.id)!.push({id:a.room.id,point});
-  }else if(adjacent.length===1&&bounds&&(wall.vertical?(near(wall.x,bounds.x)||near(wall.x,bounds.right)):(near(wall.y,bounds.y)||near(wall.y,bounds.bottom)))){
-   exits.push({id:door.id,roomId:adjacent[0].room.id,point,width:door.width});
-  }else unattachedDoors.push(door.id);
+ for(const d of doorConnections(proposal)){
+  if(d.internal){internalDoors++;const [a,b]=d.adjacent;if(!canCrossAccessBoundary(a.room,b.room))continue;graph.get(a.room.id)!.push({id:b.room.id,point:d.point});graph.get(b.room.id)!.push({id:a.room.id,point:d.point});}
+  else if(d.exterior)exits.push({id:d.door.id,roomId:d.adjacent[0].room.id,point:d.point,width:d.door.width});
+  else unattachedDoors.push(d.door.id);
  }
  // Traverse actual modelled door connections; never draw an invented escape arrow.
  const paths=new Map<string,Point[]>(),queue:string[]=[];
  for(const exit of exits){if(paths.has(exit.roomId))continue;paths.set(exit.roomId,[center(rooms.find(r=>r.id===exit.roomId)!),exit.point]);queue.push(exit.roomId);}
  for(let index=0;index<queue.length;index++){
-  const id=queue[index];for(const next of graph.get(id)??[]){
+  const id=queue[index];if(!canWalkThrough(rooms.find(r=>r.id===id)!))continue;for(const next of graph.get(id)??[]){
    if(paths.has(next.id))continue;
    paths.set(next.id,[center(rooms.find(r=>r.id===next.id)!),next.point,...paths.get(id)!]);queue.push(next.id);
   }

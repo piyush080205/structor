@@ -1,0 +1,23 @@
+import {useId} from 'react';
+import type {CSSProperties} from 'react';
+import type {ProductDemoData} from './productDemoModel';
+import type {MepSystem} from './mepSchema';
+import {mepStyle} from './mepSchema';
+import {routeFloorSegments} from './mepDisplay';
+import {stairFor,stairSymbol} from './stairs';
+export default function ProductDemoPlan({data,floorIndex,selectedId,onSelect,services,plotOnly=false}:{data:ProductDemoData;floorIndex:number;selectedId:string;onSelect:(name:string)=>void;services?:MepSystem;plotOnly?:boolean}){
+ const pattern=useId().replace(/:/g,''),b=data.model.brief,p=data.drawings[floorIndex],f=data.design.floors[floorIndex],point=(x:number,y:number)=>({x:y,y:b.width-x}),stair=stairFor(p),symbol=stair?stairSymbol(stair,floorIndex,b.floors):null;
+ const palette={living:'#e0e8d4',bed:'#e9ddca',wet:'#d7e4e4',service:'#e6e5da',work:'#dfe7d7'};
+ return <svg className="product-demo-plan" viewBox={`-1.6 -1.3 ${b.depth+3.2} ${b.width+2.6}`} role="group" aria-label={plotOnly?'Example plot dimensions':'Interactive example floor plan'}>
+  <defs><pattern id={pattern} width=".8" height=".8" patternUnits="userSpaceOnUse"><path d="M .8 0 H 0 V .8" fill="none" stroke="#b9c6b5" strokeWidth=".012"/></pattern></defs>
+  <rect x="-.5" y="-.5" width={b.depth+1} height={b.width+1} rx=".18" fill={`url(#${pattern})`} opacity=".7"/><rect width={b.depth} height={b.width} rx=".06" fill={plotOnly?'#e9eee1':'#f6f7ed'} stroke="#a4b59a" strokeWidth=".055"/>
+  <path d={`M ${b.depth+.55} 0 V ${b.width}`} stroke="#b5c1ac" strokeWidth=".035"/><text x={b.depth+1.1} y={b.width/2} fontSize=".33" fill="#6c805f" textAnchor="middle" transform={`rotate(90 ${b.depth+1.1} ${b.width/2})`}>{b.width} m</text><path d={`M 0 ${b.width+.55} H ${b.depth}`} stroke="#b5c1ac" strokeWidth=".035"/><text x={b.depth/2} y={b.width+1.1} textAnchor="middle" fontSize=".33" fill="#6c805f">{b.depth} m</text>
+  {plotOnly?<g><rect x={b.rear} y={b.side} width={b.depth-b.front-b.rear} height={b.width-2*b.side} fill="none" stroke="#7f9b6c" strokeWidth=".055" strokeDasharray=".18 .15"/><text x={b.depth/2} y={b.width/2-.2} textAnchor="middle" fill="#4f704b" fontSize=".65">Your next home</text><text x={b.depth/2} y={b.width/2+.6} textAnchor="middle" fill="#7f9075" fontSize=".35">G+1 · example plot</text></g>:<>
+   {p.rooms.map((r,i)=>{const at=point(r.x+r.w,r.y);return <g className={`product-demo-room${r.id===selectedId?' is-selected':''}`} key={r.id} style={{'--room-order':i} as CSSProperties} role="button" tabIndex={0} aria-label={`Inspect ${r.name}, ${(r.w*r.h).toFixed(1)} square metres`} aria-pressed={selectedId===r.id} onClick={()=>onSelect(r.name)} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();onSelect(r.name);}}}><rect x={at.x} y={at.y} width={r.h} height={r.w} fill={palette[r.kind]} stroke={selectedId===r.id?'#477343':'#b7c0ad'} strokeWidth={selectedId===r.id?.11:.03}/><title>{r.name} · {r.w.toFixed(2)} × {r.h.toFixed(2)} m</title>{r.id!==stair?.roomId&&r.w>1.3&&<text x={at.x+r.h/2} y={at.y+r.w/2} fontSize={Math.min(.38,r.w*.13,r.h*.13)} textAnchor="middle" fill="#50634b" pointerEvents="none">{r.name}</text>}</g>;})}
+   <g className="product-demo-walls" fill="none" stroke="#596d55" strokeWidth=".10" strokeLinecap="square">{p.walls.map(w=>{const a=point(w.x,w.y),b=point(w.x+(w.vertical?0:w.length),w.y+(w.vertical?w.length:0));return <path key={w.id} d={`M ${a.x} ${a.y} L ${b.x} ${b.y}`}/>;})}</g>
+   {p.openings.map(o=>{const w=p.walls.find(w=>w.id===o.wallId)!,a=point(w.x+(w.vertical?0:o.offset),w.y+(w.vertical?o.offset:0)),b=point(w.x+(w.vertical?0:o.offset+o.width),w.y+(w.vertical?o.offset+o.width:0));return <g key={o.id}><path d={`M ${a.x} ${a.y} L ${b.x} ${b.y}`} stroke="#f7f8ef" strokeWidth=".20"/>{o.kind==='window'?<path d={`M ${a.x} ${a.y} L ${b.x} ${b.y}`} stroke="#6b9696" strokeWidth=".10"/>:<path d={`M ${a.x} ${a.y} L ${b.x} ${b.y}`} stroke="#bb9764" strokeWidth=".065" strokeDasharray=".12 .035"/>}</g>;})}
+   {stair&&<g>{stair.steps.map((s,i)=>{const a=point(s.x+s.w,s.y);return <rect key={i} x={a.x} y={a.y} width={s.h} height={s.w} fill="#e3dfce" stroke="#89917c" strokeWidth=".025"/>;})}{symbol&&<polyline points={symbol.points.map(p=>{const a=point(p.x,p.y);return `${a.x},${a.y}`;}).join(' ')} fill="none" stroke="#65765b" strokeWidth=".05"/>}</g>}
+   {services&&<g className="product-demo-services" fill="none" stroke={mepStyle[services].color} strokeWidth=".075" strokeLinecap="round">{routeFloorSegments(data.layout,f.elevation).filter(s=>s.route.system===services).map((s,i)=>{const a=point(s.a.x,s.a.y),b=point(s.b.x,s.b.y);return <path key={s.route.id+':'+i} d={`M ${a.x} ${a.y} L ${b.x} ${b.y}`} pathLength="1" style={{'--route-order':i} as CSSProperties}/>;})}</g>}
+  </>}
+ </svg>;
+}

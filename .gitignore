@@ -1,11 +1,51 @@
+# Dependencies and build output
 node_modules/
 dist/
+*.tsbuildinfo
+
+# Secrets and machine-specific configuration
 .env
 .env.*
 !.env.example
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+/.aws/
+/.ssh/
+/.mcp.json
+
+# Local agent state and instructions
+/.codex/
+/.agents/
+/.claude/
+/AGENTS.md
+/CLAUDE.md
+
+# Tests, caches and local project data (including screenshots and exports)
 coverage/
 *.log
 .npm-cache/
+.cache/
+.vite/
+playwright-report/
+test-results/
 data/
 supabase/.temp/
 supabase/.branches/
+
+# Operating-system and editor artifacts
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Private development plans and audit notes; keep public feature docs versioned
+/plan.md
+/AUDIT.md
+/COMPUTATIONAL-AUDIT.md
+/IMPLEMENTATION-STATUS.md

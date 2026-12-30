@@ -1,0 +1,1969 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Apartments",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "apartments-family",
+    "title": "Two family apartments",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "apartments-family",
+    "referenceIds": [
+      "research-apartment-core"
+    ],
+    "rooms": [
+      {
+        "id": "apartments-family-room-0",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 11.18,
+        "y": 2,
+        "w": 2.2,
+        "h": 4.08,
+        "circulation": true,
+        "stairCore": true,
+        "publicAccess": false,
+        "stairReverse": true
+      },
+      {
+        "id": "apartments-family-room-1",
+        "name": "Shared access gallery",
+        "kind": "service",
+        "x": 11.18,
+        "y": 6.08,
+        "w": 2.2,
+        "h": 14.540000000000001,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "apartments-family-room-2",
+        "name": "Unit A entrance foyer",
+        "kind": "service",
+        "x": 10.079999999999998,
+        "y": 2,
+        "w": 1.1,
+        "h": 8.41,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit A"
+      },
+      {
+        "id": "apartments-family-room-3",
+        "name": "Unit A private distribution",
+        "kind": "service",
+        "x": 1.62,
+        "y": 5.655,
+        "w": 8.459999999999999,
+        "h": 1.1,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit A"
+      },
+      {
+        "id": "apartments-family-room-4",
+        "name": "Unit A living",
+        "kind": "living",
+        "x": 1.62,
+        "y": 2,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true,
+        "unitId": "Unit A"
+      },
+      {
+        "id": "apartments-family-room-5",
+        "name": "Unit A bedroom 1",
+        "kind": "bed",
+        "x": 4.4399999999999995,
+        "y": 2,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit A"
+      },
+      {
+        "id": "apartments-family-room-6",
+        "name": "Unit A bedroom 2",
+        "kind": "bed",
+        "x": 7.26,
+        "y": 2,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit A"
+      },
+      {
+        "id": "apartments-family-room-7",
+        "name": "Unit A kitchen",
+        "kind": "wet",
+        "x": 1.62,
+        "y": 6.755000000000001,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit A"
+      },
+      {
+        "id": "apartments-family-room-8",
+        "name": "Unit A bath",
+        "kind": "wet",
+        "x": 4.4399999999999995,
+        "y": 6.755000000000001,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit A"
+      },
+      {
+        "id": "apartments-family-room-9",
+        "name": "Unit A utility",
+        "kind": "service",
+        "x": 7.26,
+        "y": 6.755000000000001,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit A"
+      },
+      {
+        "id": "apartments-family-room-10",
+        "name": "Unit B entrance foyer",
+        "kind": "service",
+        "x": 10.079999999999998,
+        "y": 12.21,
+        "w": 1.1,
+        "h": 8.41,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit B"
+      },
+      {
+        "id": "apartments-family-room-11",
+        "name": "Unit B private distribution",
+        "kind": "service",
+        "x": 1.62,
+        "y": 15.865000000000002,
+        "w": 8.459999999999999,
+        "h": 1.1,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit B"
+      },
+      {
+        "id": "apartments-family-room-12",
+        "name": "Unit B living",
+        "kind": "living",
+        "x": 1.62,
+        "y": 12.21,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true,
+        "unitId": "Unit B"
+      },
+      {
+        "id": "apartments-family-room-13",
+        "name": "Unit B bedroom 1",
+        "kind": "bed",
+        "x": 4.4399999999999995,
+        "y": 12.21,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit B"
+      },
+      {
+        "id": "apartments-family-room-14",
+        "name": "Unit B bedroom 2",
+        "kind": "bed",
+        "x": 7.26,
+        "y": 12.21,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit B"
+      },
+      {
+        "id": "apartments-family-room-15",
+        "name": "Unit B kitchen",
+        "kind": "wet",
+        "x": 1.62,
+        "y": 16.965000000000003,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit B"
+      },
+      {
+        "id": "apartments-family-room-16",
+        "name": "Unit B bath",
+        "kind": "wet",
+        "x": 4.4399999999999995,
+        "y": 16.965000000000003,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit B"
+      },
+      {
+        "id": "apartments-family-room-17",
+        "name": "Unit B utility",
+        "kind": "service",
+        "x": 7.26,
+        "y": 16.965000000000003,
+        "w": 2.82,
+        "h": 3.6550000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "unitId": "Unit B"
+      }
+    ],
+    "walls": [
+      {
+        "id": "apartments-family-wall-0",
+        "vertical": true,
+        "x": 11.18,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "apartments-family-wall-1",
+        "vertical": true,
+        "x": 11.18,
+        "y": 6.08,
+        "length": 4.33
+      },
+      {
+        "id": "apartments-family-wall-2",
+        "vertical": true,
+        "x": 11.18,
+        "y": 10.41,
+        "length": 1.8000000000000007
+      },
+      {
+        "id": "apartments-family-wall-3",
+        "vertical": true,
+        "x": 11.18,
+        "y": 12.21,
+        "length": 8.41
+      },
+      {
+        "id": "apartments-family-wall-4",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "apartments-family-wall-5",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 6.08,
+        "length": 14.540000000000001
+      },
+      {
+        "id": "apartments-family-wall-6",
+        "vertical": false,
+        "x": 1.62,
+        "y": 2,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-7",
+        "vertical": false,
+        "x": 4.44,
+        "y": 2,
+        "length": 2.8199999999999994
+      },
+      {
+        "id": "apartments-family-wall-8",
+        "vertical": false,
+        "x": 7.26,
+        "y": 2,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-9",
+        "vertical": false,
+        "x": 10.08,
+        "y": 2,
+        "length": 1.0999999999999996
+      },
+      {
+        "id": "apartments-family-wall-10",
+        "vertical": false,
+        "x": 11.18,
+        "y": 2,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "apartments-family-wall-11",
+        "vertical": false,
+        "x": 11.18,
+        "y": 6.08,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "apartments-family-wall-12",
+        "vertical": false,
+        "x": 1.62,
+        "y": 20.62,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-13",
+        "vertical": false,
+        "x": 4.44,
+        "y": 20.62,
+        "length": 2.8199999999999994
+      },
+      {
+        "id": "apartments-family-wall-14",
+        "vertical": false,
+        "x": 7.26,
+        "y": 20.62,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-15",
+        "vertical": false,
+        "x": 10.08,
+        "y": 20.62,
+        "length": 1.0999999999999996
+      },
+      {
+        "id": "apartments-family-wall-16",
+        "vertical": false,
+        "x": 11.18,
+        "y": 20.62,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "apartments-family-wall-17",
+        "vertical": true,
+        "x": 10.079999999999998,
+        "y": 2,
+        "length": 3.6550000000000002
+      },
+      {
+        "id": "apartments-family-wall-18",
+        "vertical": true,
+        "x": 10.079999999999998,
+        "y": 5.655,
+        "length": 1.0999999999999996
+      },
+      {
+        "id": "apartments-family-wall-19",
+        "vertical": true,
+        "x": 10.079999999999998,
+        "y": 6.755,
+        "length": 3.6550000000000002
+      },
+      {
+        "id": "apartments-family-wall-20",
+        "vertical": true,
+        "x": 10.079999999999998,
+        "y": 12.21,
+        "length": 3.6549999999999994
+      },
+      {
+        "id": "apartments-family-wall-21",
+        "vertical": true,
+        "x": 10.079999999999998,
+        "y": 15.865,
+        "length": 1.0999999999999996
+      },
+      {
+        "id": "apartments-family-wall-22",
+        "vertical": true,
+        "x": 10.079999999999998,
+        "y": 16.965,
+        "length": 3.655000000000001
+      },
+      {
+        "id": "apartments-family-wall-23",
+        "vertical": false,
+        "x": 1.62,
+        "y": 10.41,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-24",
+        "vertical": false,
+        "x": 4.44,
+        "y": 10.41,
+        "length": 2.8199999999999994
+      },
+      {
+        "id": "apartments-family-wall-25",
+        "vertical": false,
+        "x": 7.26,
+        "y": 10.41,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-26",
+        "vertical": false,
+        "x": 10.08,
+        "y": 10.41,
+        "length": 1.0999999999999996
+      },
+      {
+        "id": "apartments-family-wall-27",
+        "vertical": true,
+        "x": 1.62,
+        "y": 2,
+        "length": 3.6550000000000002
+      },
+      {
+        "id": "apartments-family-wall-28",
+        "vertical": true,
+        "x": 1.62,
+        "y": 5.655,
+        "length": 1.0999999999999996
+      },
+      {
+        "id": "apartments-family-wall-29",
+        "vertical": true,
+        "x": 1.62,
+        "y": 6.755,
+        "length": 3.6550000000000002
+      },
+      {
+        "id": "apartments-family-wall-30",
+        "vertical": true,
+        "x": 1.62,
+        "y": 12.21,
+        "length": 3.6549999999999994
+      },
+      {
+        "id": "apartments-family-wall-31",
+        "vertical": true,
+        "x": 1.62,
+        "y": 15.865,
+        "length": 1.0999999999999996
+      },
+      {
+        "id": "apartments-family-wall-32",
+        "vertical": true,
+        "x": 1.62,
+        "y": 16.965,
+        "length": 3.655000000000001
+      },
+      {
+        "id": "apartments-family-wall-33",
+        "vertical": false,
+        "x": 1.62,
+        "y": 5.655,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-34",
+        "vertical": false,
+        "x": 4.44,
+        "y": 5.655,
+        "length": 2.8199999999999994
+      },
+      {
+        "id": "apartments-family-wall-35",
+        "vertical": false,
+        "x": 7.26,
+        "y": 5.655,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-36",
+        "vertical": false,
+        "x": 1.62,
+        "y": 6.755000000000001,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-37",
+        "vertical": false,
+        "x": 4.44,
+        "y": 6.755000000000001,
+        "length": 2.8199999999999994
+      },
+      {
+        "id": "apartments-family-wall-38",
+        "vertical": false,
+        "x": 7.26,
+        "y": 6.755000000000001,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-39",
+        "vertical": true,
+        "x": 4.4399999999999995,
+        "y": 2,
+        "length": 3.6550000000000002
+      },
+      {
+        "id": "apartments-family-wall-40",
+        "vertical": true,
+        "x": 4.4399999999999995,
+        "y": 6.755,
+        "length": 3.6550000000000002
+      },
+      {
+        "id": "apartments-family-wall-41",
+        "vertical": true,
+        "x": 4.4399999999999995,
+        "y": 12.21,
+        "length": 3.6549999999999994
+      },
+      {
+        "id": "apartments-family-wall-42",
+        "vertical": true,
+        "x": 4.4399999999999995,
+        "y": 16.965,
+        "length": 3.655000000000001
+      },
+      {
+        "id": "apartments-family-wall-43",
+        "vertical": true,
+        "x": 7.26,
+        "y": 2,
+        "length": 3.6550000000000002
+      },
+      {
+        "id": "apartments-family-wall-44",
+        "vertical": true,
+        "x": 7.26,
+        "y": 6.755,
+        "length": 3.6550000000000002
+      },
+      {
+        "id": "apartments-family-wall-45",
+        "vertical": true,
+        "x": 7.26,
+        "y": 12.21,
+        "length": 3.6549999999999994
+      },
+      {
+        "id": "apartments-family-wall-46",
+        "vertical": true,
+        "x": 7.26,
+        "y": 16.965,
+        "length": 3.655000000000001
+      },
+      {
+        "id": "apartments-family-wall-47",
+        "vertical": false,
+        "x": 1.62,
+        "y": 12.21,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-48",
+        "vertical": false,
+        "x": 4.44,
+        "y": 12.21,
+        "length": 2.8199999999999994
+      },
+      {
+        "id": "apartments-family-wall-49",
+        "vertical": false,
+        "x": 7.26,
+        "y": 12.21,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-50",
+        "vertical": false,
+        "x": 10.08,
+        "y": 12.21,
+        "length": 1.0999999999999996
+      },
+      {
+        "id": "apartments-family-wall-51",
+        "vertical": false,
+        "x": 1.62,
+        "y": 15.865000000000002,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-52",
+        "vertical": false,
+        "x": 4.44,
+        "y": 15.865000000000002,
+        "length": 2.8199999999999994
+      },
+      {
+        "id": "apartments-family-wall-53",
+        "vertical": false,
+        "x": 7.26,
+        "y": 15.865000000000002,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-54",
+        "vertical": false,
+        "x": 1.62,
+        "y": 16.965000000000003,
+        "length": 2.8200000000000003
+      },
+      {
+        "id": "apartments-family-wall-55",
+        "vertical": false,
+        "x": 4.44,
+        "y": 16.965000000000003,
+        "length": 2.8199999999999994
+      },
+      {
+        "id": "apartments-family-wall-56",
+        "vertical": false,
+        "x": 7.26,
+        "y": 16.965000000000003,
+        "length": 2.8200000000000003
+      }
+    ],
+    "openings": [
+      {
+        "id": "apartments-family-entry-0",
+        "wallId": "apartments-family-wall-16",
+        "offset": 0.6000000000000005,
+        "width": 1,
+        "kind": "door",
+        "entryGenerated": true,
+        "entryRole": "main"
+      },
+      {
+        "id": "apartments-family-access-1",
+        "wallId": "apartments-family-wall-1",
+        "offset": 1.7150000000000007,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-2",
+        "wallId": "apartments-family-wall-3",
+        "offset": 3.754999999999999,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-3",
+        "wallId": "apartments-family-wall-11",
+        "offset": 0.6500000000000021,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-4",
+        "wallId": "apartments-family-wall-17",
+        "offset": 1.3775,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-5",
+        "wallId": "apartments-family-wall-18",
+        "offset": 0.09999999999999964,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-6",
+        "wallId": "apartments-family-wall-19",
+        "offset": 1.3775000000000004,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-7",
+        "wallId": "apartments-family-wall-20",
+        "offset": 1.3775000000000013,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-8",
+        "wallId": "apartments-family-wall-21",
+        "offset": 0.09999999999999964,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-9",
+        "wallId": "apartments-family-wall-22",
+        "offset": 1.3775000000000013,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-10",
+        "wallId": "apartments-family-wall-33",
+        "offset": 0.96,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-11",
+        "wallId": "apartments-family-wall-34",
+        "offset": 0.9599999999999991,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-12",
+        "wallId": "apartments-family-wall-35",
+        "offset": 0.9600000000000009,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-13",
+        "wallId": "apartments-family-wall-36",
+        "offset": 0.96,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-14",
+        "wallId": "apartments-family-wall-37",
+        "offset": 0.9599999999999991,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-15",
+        "wallId": "apartments-family-wall-38",
+        "offset": 0.9600000000000009,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-16",
+        "wallId": "apartments-family-wall-51",
+        "offset": 0.96,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-17",
+        "wallId": "apartments-family-wall-52",
+        "offset": 0.9599999999999991,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-18",
+        "wallId": "apartments-family-wall-53",
+        "offset": 0.9600000000000009,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-19",
+        "wallId": "apartments-family-wall-54",
+        "offset": 0.96,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-20",
+        "wallId": "apartments-family-wall-55",
+        "offset": 0.9599999999999991,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-access-21",
+        "wallId": "apartments-family-wall-56",
+        "offset": 0.9600000000000009,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "apartments-family-window-22",
+        "wallId": "apartments-family-wall-27",
+        "offset": 1.2275000000000005,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "apartments-family-window-23",
+        "wallId": "apartments-family-wall-7",
+        "offset": 0.8099999999999996,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "apartments-family-window-24",
+        "wallId": "apartments-family-wall-8",
+        "offset": 0.8100000000000005,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "apartments-family-window-25",
+        "wallId": "apartments-family-wall-29",
+        "offset": 1.527499999999999,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "apartments-family-window-26",
+        "wallId": "apartments-family-wall-24",
+        "offset": 1.1099999999999994,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "apartments-family-window-27",
+        "wallId": "apartments-family-wall-25",
+        "offset": 1.1099999999999994,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "apartments-family-window-28",
+        "wallId": "apartments-family-wall-30",
+        "offset": 1.227500000000001,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "apartments-family-window-29",
+        "wallId": "apartments-family-wall-48",
+        "offset": 0.8099999999999996,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "apartments-family-window-30",
+        "wallId": "apartments-family-wall-49",
+        "offset": 0.8100000000000005,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "apartments-family-window-31",
+        "wallId": "apartments-family-wall-32",
+        "offset": 1.5274999999999999,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "apartments-family-window-32",
+        "wallId": "apartments-family-wall-13",
+        "offset": 1.1099999999999994,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "apartments-family-window-33",
+        "wallId": "apartments-family-wall-14",
+        "offset": 1.1099999999999994,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      }
+    ],
+    "floorLayouts": [
+      {
+        "floorIndex": 1,
+        "rooms": [
+          {
+            "id": "apartments-family-room-0",
+            "name": "Stair / circulation reserve",
+            "kind": "service",
+            "x": 11.18,
+            "y": 2,
+            "w": 2.2,
+            "h": 4.08,
+            "circulation": true,
+            "stairCore": true,
+            "publicAccess": false,
+            "stairReverse": true
+          },
+          {
+            "id": "apartments-family-room-1",
+            "name": "Shared access gallery",
+            "kind": "service",
+            "x": 11.18,
+            "y": 6.08,
+            "w": 2.2,
+            "h": 14.540000000000001,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "apartments-family-room-2",
+            "name": "Unit A entrance foyer",
+            "kind": "service",
+            "x": 10.079999999999998,
+            "y": 2,
+            "w": 1.1,
+            "h": 8.41,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit A"
+          },
+          {
+            "id": "apartments-family-room-3",
+            "name": "Unit A private distribution",
+            "kind": "service",
+            "x": 1.62,
+            "y": 5.655,
+            "w": 8.459999999999999,
+            "h": 1.1,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit A"
+          },
+          {
+            "id": "apartments-family-room-4",
+            "name": "Unit A living",
+            "kind": "living",
+            "x": 1.62,
+            "y": 2,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true,
+            "unitId": "Unit A"
+          },
+          {
+            "id": "apartments-family-room-5",
+            "name": "Unit A bedroom 1",
+            "kind": "bed",
+            "x": 4.4399999999999995,
+            "y": 2,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit A"
+          },
+          {
+            "id": "apartments-family-room-6",
+            "name": "Unit A bedroom 2",
+            "kind": "bed",
+            "x": 7.26,
+            "y": 2,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit A"
+          },
+          {
+            "id": "apartments-family-room-7",
+            "name": "Unit A kitchen",
+            "kind": "wet",
+            "x": 1.62,
+            "y": 6.755000000000001,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit A"
+          },
+          {
+            "id": "apartments-family-room-8",
+            "name": "Unit A bath",
+            "kind": "wet",
+            "x": 4.4399999999999995,
+            "y": 6.755000000000001,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit A"
+          },
+          {
+            "id": "apartments-family-room-9",
+            "name": "Unit A utility",
+            "kind": "service",
+            "x": 7.26,
+            "y": 6.755000000000001,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit A"
+          },
+          {
+            "id": "apartments-family-room-10",
+            "name": "Unit B entrance foyer",
+            "kind": "service",
+            "x": 10.079999999999998,
+            "y": 12.21,
+            "w": 1.1,
+            "h": 8.41,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit B"
+          },
+          {
+            "id": "apartments-family-room-11",
+            "name": "Unit B private distribution",
+            "kind": "service",
+            "x": 1.62,
+            "y": 15.865000000000002,
+            "w": 8.459999999999999,
+            "h": 1.1,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit B"
+          },
+          {
+            "id": "apartments-family-room-12",
+            "name": "Unit B living",
+            "kind": "living",
+            "x": 1.62,
+            "y": 12.21,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true,
+            "unitId": "Unit B"
+          },
+          {
+            "id": "apartments-family-room-13",
+            "name": "Unit B bedroom 1",
+            "kind": "bed",
+            "x": 4.4399999999999995,
+            "y": 12.21,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit B"
+          },
+          {
+            "id": "apartments-family-room-14",
+            "name": "Unit B bedroom 2",
+            "kind": "bed",
+            "x": 7.26,
+            "y": 12.21,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit B"
+          },
+          {
+            "id": "apartments-family-room-15",
+            "name": "Unit B kitchen",
+            "kind": "wet",
+            "x": 1.62,
+            "y": 16.965000000000003,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit B"
+          },
+          {
+            "id": "apartments-family-room-16",
+            "name": "Unit B bath",
+            "kind": "wet",
+            "x": 4.4399999999999995,
+            "y": 16.965000000000003,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit B"
+          },
+          {
+            "id": "apartments-family-room-17",
+            "name": "Unit B utility",
+            "kind": "service",
+            "x": 7.26,
+            "y": 16.965000000000003,
+            "w": 2.82,
+            "h": 3.6550000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "unitId": "Unit B"
+          }
+        ],
+        "walls": [
+          {
+            "id": "apartments-family-wall-0",
+            "vertical": true,
+            "x": 11.18,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "apartments-family-wall-1",
+            "vertical": true,
+            "x": 11.18,
+            "y": 6.08,
+            "length": 4.33
+          },
+          {
+            "id": "apartments-family-wall-2",
+            "vertical": true,
+            "x": 11.18,
+            "y": 10.41,
+            "length": 1.8000000000000007
+          },
+          {
+            "id": "apartments-family-wall-3",
+            "vertical": true,
+            "x": 11.18,
+            "y": 12.21,
+            "length": 8.41
+          },
+          {
+            "id": "apartments-family-wall-4",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "apartments-family-wall-5",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 6.08,
+            "length": 14.540000000000001
+          },
+          {
+            "id": "apartments-family-wall-6",
+            "vertical": false,
+            "x": 1.62,
+            "y": 2,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-7",
+            "vertical": false,
+            "x": 4.44,
+            "y": 2,
+            "length": 2.8199999999999994
+          },
+          {
+            "id": "apartments-family-wall-8",
+            "vertical": false,
+            "x": 7.26,
+            "y": 2,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-9",
+            "vertical": false,
+            "x": 10.08,
+            "y": 2,
+            "length": 1.0999999999999996
+          },
+          {
+            "id": "apartments-family-wall-10",
+            "vertical": false,
+            "x": 11.18,
+            "y": 2,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "apartments-family-wall-11",
+            "vertical": false,
+            "x": 11.18,
+            "y": 6.08,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "apartments-family-wall-12",
+            "vertical": false,
+            "x": 1.62,
+            "y": 20.62,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-13",
+            "vertical": false,
+            "x": 4.44,
+            "y": 20.62,
+            "length": 2.8199999999999994
+          },
+          {
+            "id": "apartments-family-wall-14",
+            "vertical": false,
+            "x": 7.26,
+            "y": 20.62,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-15",
+            "vertical": false,
+            "x": 10.08,
+            "y": 20.62,
+            "length": 1.0999999999999996
+          },
+          {
+            "id": "apartments-family-wall-16",
+            "vertical": false,
+            "x": 11.18,
+            "y": 20.62,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "apartments-family-wall-17",
+            "vertical": true,
+            "x": 10.079999999999998,
+            "y": 2,
+            "length": 3.6550000000000002
+          },
+          {
+            "id": "apartments-family-wall-18",
+            "vertical": true,
+            "x": 10.079999999999998,
+            "y": 5.655,
+            "length": 1.0999999999999996
+          },
+          {
+            "id": "apartments-family-wall-19",
+            "vertical": true,
+            "x": 10.079999999999998,
+            "y": 6.755,
+            "length": 3.6550000000000002
+          },
+          {
+            "id": "apartments-family-wall-20",
+            "vertical": true,
+            "x": 10.079999999999998,
+            "y": 12.21,
+            "length": 3.6549999999999994
+          },
+          {
+            "id": "apartments-family-wall-21",
+            "vertical": true,
+            "x": 10.079999999999998,
+            "y": 15.865,
+            "length": 1.0999999999999996
+          },
+          {
+            "id": "apartments-family-wall-22",
+            "vertical": true,
+            "x": 10.079999999999998,
+            "y": 16.965,
+            "length": 3.655000000000001
+          },
+          {
+            "id": "apartments-family-wall-23",
+            "vertical": false,
+            "x": 1.62,
+            "y": 10.41,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-24",
+            "vertical": false,
+            "x": 4.44,
+            "y": 10.41,
+            "length": 2.8199999999999994
+          },
+          {
+            "id": "apartments-family-wall-25",
+            "vertical": false,
+            "x": 7.26,
+            "y": 10.41,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-26",
+            "vertical": false,
+            "x": 10.08,
+            "y": 10.41,
+            "length": 1.0999999999999996
+          },
+          {
+            "id": "apartments-family-wall-27",
+            "vertical": true,
+            "x": 1.62,
+            "y": 2,
+            "length": 3.6550000000000002
+          },
+          {
+            "id": "apartments-family-wall-28",
+            "vertical": true,
+            "x": 1.62,
+            "y": 5.655,
+            "length": 1.0999999999999996
+          },
+          {
+            "id": "apartments-family-wall-29",
+            "vertical": true,
+            "x": 1.62,
+            "y": 6.755,
+            "length": 3.6550000000000002
+          },
+          {
+            "id": "apartments-family-wall-30",
+            "vertical": true,
+            "x": 1.62,
+            "y": 12.21,
+            "length": 3.6549999999999994
+          },
+          {
+            "id": "apartments-family-wall-31",
+            "vertical": true,
+            "x": 1.62,
+            "y": 15.865,
+            "length": 1.0999999999999996
+          },
+          {
+            "id": "apartments-family-wall-32",
+            "vertical": true,
+            "x": 1.62,
+            "y": 16.965,
+            "length": 3.655000000000001
+          },
+          {
+            "id": "apartments-family-wall-33",
+            "vertical": false,
+            "x": 1.62,
+            "y": 5.655,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-34",
+            "vertical": false,
+            "x": 4.44,
+            "y": 5.655,
+            "length": 2.8199999999999994
+          },
+          {
+            "id": "apartments-family-wall-35",
+            "vertical": false,
+            "x": 7.26,
+            "y": 5.655,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-36",
+            "vertical": false,
+            "x": 1.62,
+            "y": 6.755000000000001,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-37",
+            "vertical": false,
+            "x": 4.44,
+            "y": 6.755000000000001,
+            "length": 2.8199999999999994
+          },
+          {
+            "id": "apartments-family-wall-38",
+            "vertical": false,
+            "x": 7.26,
+            "y": 6.755000000000001,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-39",
+            "vertical": true,
+            "x": 4.4399999999999995,
+            "y": 2,
+            "length": 3.6550000000000002
+          },
+          {
+            "id": "apartments-family-wall-40",
+            "vertical": true,
+            "x": 4.4399999999999995,
+            "y": 6.755,
+            "length": 3.6550000000000002
+          },
+          {
+            "id": "apartments-family-wall-41",
+            "vertical": true,
+            "x": 4.4399999999999995,
+            "y": 12.21,
+            "length": 3.6549999999999994
+          },
+          {
+            "id": "apartments-family-wall-42",
+            "vertical": true,
+            "x": 4.4399999999999995,
+            "y": 16.965,
+            "length": 3.655000000000001
+          },
+          {
+            "id": "apartments-family-wall-43",
+            "vertical": true,
+            "x": 7.26,
+            "y": 2,
+            "length": 3.6550000000000002
+          },
+          {
+            "id": "apartments-family-wall-44",
+            "vertical": true,
+            "x": 7.26,
+            "y": 6.755,
+            "length": 3.6550000000000002
+          },
+          {
+            "id": "apartments-family-wall-45",
+            "vertical": true,
+            "x": 7.26,
+            "y": 12.21,
+            "length": 3.6549999999999994
+          },
+          {
+            "id": "apartments-family-wall-46",
+            "vertical": true,
+            "x": 7.26,
+            "y": 16.965,
+            "length": 3.655000000000001
+          },
+          {
+            "id": "apartments-family-wall-47",
+            "vertical": false,
+            "x": 1.62,
+            "y": 12.21,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-48",
+            "vertical": false,
+            "x": 4.44,
+            "y": 12.21,
+            "length": 2.8199999999999994
+          },
+          {
+            "id": "apartments-family-wall-49",
+            "vertical": false,
+            "x": 7.26,
+            "y": 12.21,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-50",
+            "vertical": false,
+            "x": 10.08,
+            "y": 12.21,
+            "length": 1.0999999999999996
+          },
+          {
+            "id": "apartments-family-wall-51",
+            "vertical": false,
+            "x": 1.62,
+            "y": 15.865000000000002,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-52",
+            "vertical": false,
+            "x": 4.44,
+            "y": 15.865000000000002,
+            "length": 2.8199999999999994
+          },
+          {
+            "id": "apartments-family-wall-53",
+            "vertical": false,
+            "x": 7.26,
+            "y": 15.865000000000002,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-54",
+            "vertical": false,
+            "x": 1.62,
+            "y": 16.965000000000003,
+            "length": 2.8200000000000003
+          },
+          {
+            "id": "apartments-family-wall-55",
+            "vertical": false,
+            "x": 4.44,
+            "y": 16.965000000000003,
+            "length": 2.8199999999999994
+          },
+          {
+            "id": "apartments-family-wall-56",
+            "vertical": false,
+            "x": 7.26,
+            "y": 16.965000000000003,
+            "length": 2.8200000000000003
+          }
+        ],
+        "openings": [
+          {
+            "id": "apartments-family-entry-0",
+            "wallId": "apartments-family-wall-16",
+            "offset": 0.6000000000000005,
+            "width": 1,
+            "kind": "door",
+            "entryGenerated": true,
+            "entryRole": "main"
+          },
+          {
+            "id": "apartments-family-access-1",
+            "wallId": "apartments-family-wall-1",
+            "offset": 1.7150000000000007,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-2",
+            "wallId": "apartments-family-wall-3",
+            "offset": 3.754999999999999,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-3",
+            "wallId": "apartments-family-wall-11",
+            "offset": 0.6500000000000021,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-4",
+            "wallId": "apartments-family-wall-17",
+            "offset": 1.3775,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-5",
+            "wallId": "apartments-family-wall-18",
+            "offset": 0.09999999999999964,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-6",
+            "wallId": "apartments-family-wall-19",
+            "offset": 1.3775000000000004,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-7",
+            "wallId": "apartments-family-wall-20",
+            "offset": 1.3775000000000013,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-8",
+            "wallId": "apartments-family-wall-21",
+            "offset": 0.09999999999999964,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-9",
+            "wallId": "apartments-family-wall-22",
+            "offset": 1.3775000000000013,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-10",
+            "wallId": "apartments-family-wall-33",
+            "offset": 0.96,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-11",
+            "wallId": "apartments-family-wall-34",
+            "offset": 0.9599999999999991,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-12",
+            "wallId": "apartments-family-wall-35",
+            "offset": 0.9600000000000009,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-13",
+            "wallId": "apartments-family-wall-36",
+            "offset": 0.96,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-14",
+            "wallId": "apartments-family-wall-37",
+            "offset": 0.9599999999999991,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-15",
+            "wallId": "apartments-family-wall-38",
+            "offset": 0.9600000000000009,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-16",
+            "wallId": "apartments-family-wall-51",
+            "offset": 0.96,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-17",
+            "wallId": "apartments-family-wall-52",
+            "offset": 0.9599999999999991,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-18",
+            "wallId": "apartments-family-wall-53",
+            "offset": 0.9600000000000009,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-19",
+            "wallId": "apartments-family-wall-54",
+            "offset": 0.96,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-20",
+            "wallId": "apartments-family-wall-55",
+            "offset": 0.9599999999999991,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-access-21",
+            "wallId": "apartments-family-wall-56",
+            "offset": 0.9600000000000009,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "apartments-family-window-22",
+            "wallId": "apartments-family-wall-27",
+            "offset": 1.2275000000000005,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "apartments-family-window-23",
+            "wallId": "apartments-family-wall-7",
+            "offset": 0.8099999999999996,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "apartments-family-window-24",
+            "wallId": "apartments-family-wall-8",
+            "offset": 0.8100000000000005,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "apartments-family-window-25",
+            "wallId": "apartments-family-wall-29",
+            "offset": 1.527499999999999,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "apartments-family-window-26",
+            "wallId": "apartments-family-wall-24",
+            "offset": 1.1099999999999994,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "apartments-family-window-27",
+            "wallId": "apartments-family-wall-25",
+            "offset": 1.1099999999999994,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "apartments-family-window-28",
+            "wallId": "apartments-family-wall-30",
+            "offset": 1.227500000000001,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "apartments-family-window-29",
+            "wallId": "apartments-family-wall-48",
+            "offset": 0.8099999999999996,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "apartments-family-window-30",
+            "wallId": "apartments-family-wall-49",
+            "offset": 0.8100000000000005,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "apartments-family-window-31",
+            "wallId": "apartments-family-wall-32",
+            "offset": 1.5274999999999999,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "apartments-family-window-32",
+            "wallId": "apartments-family-wall-13",
+            "offset": 1.1099999999999994,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "apartments-family-window-33",
+            "wallId": "apartments-family-wall-14",
+            "offset": 1.1099999999999994,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          }
+        ]
+      }
+    ]
+  },
+  "derived": {
+    "area": 201.76,
+    "total": 403.53,
+    "coverage": 56.05,
+    "far": 1.12,
+    "people": 17,
+    "wet": 8,
+    "water": 2295,
+    "load": 18.16,
+    "cooling": 13.45,
+    "base": 9684633.6,
+    "cost": 10653096.96,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 5036009.47
+      },
+      {
+        "label": "Finishes",
+        "value": 2130619.39
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 871617.02
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 677924.35
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 581078.02
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 387385.34
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 4
+      },
+      {
+        "label": "Structure",
+        "start": 6,
+        "duration": 7
+      },
+      {
+        "label": "Envelope & services",
+        "start": 13,
+        "duration": 5
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 18,
+        "duration": 5
+      }
+    ],
+    "weeks": 23,
+    "wallLength": 357.6,
+    "openingArea": 107.4
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Concept stair fits: two 1 m flights, 18 risers over an assumed 3.2 m storey, 260 mm treads and 1 m landings. Floor alignment, room access, headroom, guarding and escape require review."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

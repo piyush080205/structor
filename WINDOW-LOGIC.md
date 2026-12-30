@@ -1,0 +1,21 @@
+# Room window placement and repair
+
+The missing-window report reproduced three defects:
+
+1. The classic house generator placed a single window for the whole floor. Five of its six ordinary rooms had none, repeated on upper floors.
+2. The older family-apartment arrangement enclosed two bedrooms behind other rooms. The cafe seating was also enclosed by circulation and takeaway rooms. A new window symbol could not fix these relationships.
+3. Generation and validation had no room-by-room window coverage assessment. The newer generator also skipped an entire wall if any opening existed on it, even if another part was clear.
+
+`src/windows.ts` now assesses actual room boundaries and adds windows to clear exposed segments. It splits long walls at real room junctions, recognizes modelled courtyard/garden faces, and rejects shared-room faces, wall lines crossing room interiors, incomplete room edges and overlapping openings, including conflicts on coplanar duplicate hosts. Existing customized openings are retained. Placement defaults are concept assumptions: 1.2 m target width for ordinary rooms, 0.6 m for wet/support rooms, 0.6 m minimum width and 0.1 m edge margins.
+
+New house, apartment, office, retail and restaurant layouts use this common generator after doors are placed. Only layouts with complete assessed room window coverage and access are offered. Family apartments now have an original 1.8 m open-air court between units. Cafe guest rooms reach the exterior, with the stair gallery moved inside. The court's statutory dimensions and suitability are unverified assumptions. These template corrections apply to new generation; existing user geometry is preserved.
+
+The workspace's **Room windows** section reports all floors, excluding corridors and stair cores. **Preview missing windows** prepares a revision-safe `repair_windows` operation for the selected design. It adds only windows, keeps existing elements unchanged, skips protected walls, and reports enclosed rooms or wall-space conflicts that cannot be repaired automatically. Existing internal glazing is retained and flagged; it does not count as an outside window. New window edits must use an appropriate open-air boundary. The bounded AI context includes actual coverage and the same placement constraints.
+
+Coverage issues appear in model review notes, drawing/report warnings and an Excel **Room windows** worksheet. Saved per-floor windows are used directly in 2D, 3D, DXF, PDF, PNG and quantity calculations. `windowGenerated` is optional metadata and is preserved in snapshots and the existing JSONB element records. Existing files need no destructive migration.
+
+Verification: 313 tests passed; the ordinary suite skipped its opt-in live database test, which passed separately against Supabase. Window regression tests cover all five uses at one, two and three floors, fractional sites, room-junction placement, court faces, entrance conflicts, enclosed rooms, protected walls, manual edits, deterministic/idempotent repair, actual floor persistence, AI context and exports. Production build, 245 static workspace states, 34 homepage diagrams, 119 intelligence combinations, and isolated Chrome checks for all six export formats passed. Live AI generation was not used.
+
+The existing `Siliguri G+1 — Browser Demo` Essential design was repaired through the real browser preview/accept workflow. Revision `39768e59-acbc-408d-af96-c94121736289` adds ten windows, raising coverage from 2/12 to 12/12 rooms. An independent Supabase read verified all original element records were unchanged, including customized room dimensions, doors and existing windows; all twelve selected-design window records match the accepted snapshot. Area remains 299.14 m² and the indicative area-based estimate remains INR 7,897,190.40. The first-floor drawing displays six actual saved windows. Verification artifacts are in the ignored `data/browser-demo/windows/` directory.
+
+Window coverage is a geometric concept check. It does not establish adequate glazed/openable area, daylight, ventilation, privacy, boundary-opening rights, minimum court dimensions, neighbouring obstructions, equipment requirements or municipal approval. These require project-specific professional review.

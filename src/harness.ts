@@ -69,7 +69,7 @@ function validateEvidence(c:z.infer<typeof commandSchema>,ctx:IntentContext){
    if(destinations.length&&Math.abs(Number(destinations.at(-1)![1].replaceAll(',',''))*multiplier-c.number!)>.001)throw new Error('Use the destination area after to, not the previous area.');
   }
  }else if(c.text){
-  const aliases:Record<string,string[]>={House:['house','home','residential'],Apartments:['apartment','apartments'],Shops:['shop','shops'],Office:['office','offices']};
+  const aliases:Record<string,string[]>={House:['house','home','residential'],Apartments:['apartment','apartments'],Shops:['shop','shops'],Office:['office','offices'],Restaurant:['restaurant','restaurants','cafe','café']};
   const terms=c.field==='use'?aliases[c.text]??[]:[c.text];if(!terms.some(t=>c.evidence.toLowerCase().includes(t.toLowerCase())))throw new Error('The proposed text is not supported by the request.');
  }
  if(c.operation!=='set_brief'&&(!mentionsRoom(c.target,ctx)||!mentionsRoom(c.target,{...ctx,prompt:c.evidence})))throw new Error('The room target is missing or ambiguous in the request evidence.');

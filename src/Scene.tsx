@@ -1,4 +1,9 @@
-﻿import { useEffect, useRef, useState } from 'react';
+import type {mepSizing} from './engineering/services';
+import {mepStyle,type MepLayout,type MepSystem,type ServicePoint} from './mepSchema';
+import {clipServiceRoute} from './mepDisplay';
+import { generatedFloorDrawing } from './floorOpenings';
+import { stairFor } from './stairs';
+import { useEffect, useRef, useState } from 'react';
 import { colors, type Brief, type Proposal } from './model';
 import type { Discipline, Intelligence, Point } from './intelligence';
 import { deriveIntelligence } from './intelligence';
@@ -6,7 +11,7 @@ const multiply=(a:number[],b:number[])=>Array.from({length:16},(_,i)=>{const row
 const normalize=(a:number[])=>{const n=Math.hypot(...a);return a.map(v=>v/n);};
 const cross=(a:number[],b:number[])=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
 const dot=(a:number[],b:number[])=>a.reduce((s,v,i)=>s+v*b[i],0);
-export default function Scene({proposal,brief,intelligence,discipline,floorDrawings,activeFloor=0,selectedIds=[],onPick}:{proposal:Proposal;brief:Brief;intelligence:Intelligence;discipline:Discipline;floorDrawings?:Proposal[];activeFloor?:number;selectedIds?:string[];onPick?:(id:string,multiple:boolean)=>void}){
+export default function Scene({proposal,brief,intelligence,discipline,floorDrawings,activeFloor=0,selectedIds=[],onPick,mep,mepSystems=[],mepFloors=[],sizing}:{sizing?:ReturnType<typeof mepSizing>|null;proposal:Proposal;brief:Brief;intelligence:Intelligence;discipline:Discipline;floorDrawings?:Proposal[];activeFloor?:number;selectedIds?:string[];onPick?:(id:string,multiple:boolean)=>void;mep?:MepLayout|null;mepSystems?:MepSystem[];mepFloors?:{id:string;elevation:number}[]}){
  const ref=useRef<HTMLCanvasElement>(null),[error,setError]=useState(''),[all,setAll]=useState(true);
  const camera=useRef<{yaw:number;pitch:number;distance?:number}>({yaw:.65,pitch:.8});
  useEffect(()=>{
@@ -34,11 +39,23 @@ export default function Scene({proposal,brief,intelligence,discipline,floorDrawi
    const rgb=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255);
    for(const index of [0,1,2,0,2,3]){vertices.push(...points[index]);tints.push(...rgb);picking.push(0,0,0);}
   }
-  box(-cx,-.22,-cz,brief.width,.2,brief.depth,'#c9d3bc');
+  box(-cx,mep?Math.min(-.22,...mep.routes.flatMap(r=>r.points.map(p=>p.z)))-.3:-.22,-cz,brief.width,.2,brief.depth,'#c9d3bc');
   for(let f=0;f<(all?brief.floors:1);f++){
-   const drawing=floorDrawings?.[all?f:activeFloor]??proposal;
+   const drawing=floorDrawings?.[all?f:activeFloor]??generatedFloorDrawing(proposal,all?f:activeFloor);
    const floorIntelligence=floorDrawings?deriveIntelligence(drawing,{...brief,floors:1}):intelligence;
-   for(const r of drawing.rooms)box(r.x-cx,f*3.2,r.y-cz,r.w,.12,r.h,colors[r.kind],r.id);
+   const level=all?f:activeFloor,stair=brief.floors>1?stairFor(drawing):null;
+   for(const r of drawing.rooms){
+    if(stair&&level>0&&r.id===stair.roomId){
+     // Leave a slab opening over both flights; retain the floor landing.
+     const hole=stair.blocked;
+     const pieces=[{x:r.x,y:r.y,w:r.w,h:hole.y-r.y},{x:r.x,y:hole.y+hole.h,w:r.w,h:r.y+r.h-hole.y-hole.h},{x:r.x,y:hole.y,w:hole.x-r.x,h:hole.h},{x:hole.x+hole.w,y:hole.y,w:r.x+r.w-hole.x-hole.w,h:hole.h}];
+     for(const p of pieces)if(p.w>1e-6&&p.h>1e-6)box(p.x-cx,f*3.2,p.y-cz,p.w,.12,p.h,colors[r.kind],r.id);
+    }else box(r.x-cx,f*3.2,r.y-cz,r.w,.12,r.h,colors[r.kind],r.id);
+   }
+   if(stair&&level<brief.floors-1){
+    for(const step of stair.steps){const underside=Math.max(0,step.elevation-stair.riser-.15);box(step.x-cx,f*3.2+.12+underside,step.y-cz,step.w,step.elevation-underside,step.h,'#c4b18a',stair.roomId);}
+    const landing=stair.landing;box(landing.x-cx,f*3.2+.12+stair.rise/2-.15,landing.y-cz,landing.w,.15,landing.h,'#c4b18a',stair.roomId);
+   }
    for(const w of drawing.walls){
     const openings=drawing.openings.filter(o=>o.wallId===w.id).sort((a,b)=>a.offset-b.offset);
     const segment=(start:number,length:number,bottom=0,height=2.7)=>{if(length<=0)return;box(w.x-cx+(w.vertical?-.075:start),f*3.2+.12+bottom,w.y-cz+(w.vertical?start:-.075),w.vertical?.15:length,height,w.vertical?length:.15,'#f0eee3',w.id);};
@@ -47,16 +64,18 @@ export default function Scene({proposal,brief,intelligence,discipline,floorDrawi
     segment(cursor,w.length-cursor);
    }
    if(discipline==='Structure')for(const point of floorIntelligence.structure.grid)box(point.x-cx-.1,f*3.2+.13,point.y-cz-.1,.2,.25,.2,'#b56b50');
-   if(discipline==='MEP'){
-    const spine=floorIntelligence.mep.spine;
-    if(spine)referenceLine({x:spine.x,y:spine.y},{x:spine.x,y:spine.y+spine.h},f*3.2+.15,'#50889b');
-    for(const branch of floorIntelligence.mep.branches)referenceLine(branch.points[0],branch.points[1],f*3.2+.15,'#50889b');
-    for(const zone of floorIntelligence.mep.wetZones)box(zone.x-cx-.12,f*3.2+.13,zone.y-cz-.12,.24,.18,.24,'#50889b');
-   }
    if(discipline==='Fire'&&f===0&&(!floorDrawings||all||activeFloor===0)){
     for(const path of floorIntelligence.fire.paths)for(let i=1;i<path.points.length;i++)referenceLine(path.points[i-1],path.points[i],.16,'#c47b45');
     for(const exit of floorIntelligence.fire.exits)box(exit.point.x-cx-.15,.14,exit.point.y-cz-.15,.3,.18,.3,'#70885b');
    }
+  }
+  if(mep){
+   const selectedFloor=mepFloors[activeFloor],low=selectedFloor?.elevation??activeFloor*3.2,shift=all?0:low;
+   const point=(p:ServicePoint)=>[p.x-cx,p.z-shift,p.y-cz];
+   function tube(a:ServicePoint,b:ServicePoint,hex:string,radius=.035){const start=point(a),end=point(b),v=end.map((n,i)=>n-start[i]),len=Math.hypot(...v);if(len<1e-6)return;const direction=v.map(n=>n/len),side=normalize(cross(direction,Math.abs(direction[1])>.95?[1,0,0]:[0,1,0])),up=cross(direction,side),verts=[start,end].flatMap(p=>[[1,1],[-1,1],[-1,-1],[1,-1]].map(([x,y])=>p.map((n,i)=>n+radius*(side[i]*x+up[i]*y)))),rgb=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255);for(const f of [[0,1,2,3],[4,7,6,5],[0,4,5,1],[1,5,6,2],[2,6,7,3],[3,7,4,0]])for(const i of [f[0],f[1],f[2],f[0],f[2],f[3]]){vertices.push(...verts[i]);tints.push(...rgb);picking.push(0,0,0);}}
+   for(const route of mep.routes.filter(r=>mepSystems.includes(r.system))){const pieces=all?route.points.slice(1).map((b,i)=>[route.points[i],b] as [ServicePoint,ServicePoint]):clipServiceRoute(route,activeFloor===0?-10:low,low+3.2);for(const [a,b] of pieces)tube(a,b,mepStyle[route.system].color,Math.max(.008,(sizing?.routes.find(s=>s.routeId===route.id)?.diameterMM??70)/2000));}
+   for(const n of mep.nodes.filter(n=>mepSystems.includes(n.system)&&(all||n.floorId===selectedFloor?.id))){const p=point(n.position),size=n.kind==='board'?.24:n.kind==='ac-indoor'||n.kind==='ac-outdoor'?.22:.12;box(p[0]-size/2,p[1]-size/2,p[2]-size/2,size,size,size,mepStyle[n.system].color);}
+   for(const p of mep.penetrations.filter(p=>(all||p.floorId===selectedFloor?.id)&&mep.routes.some(r=>r.id===p.routeId&&mepSystems.includes(r.system)))){const q=point(p.position);box(q[0]-.055,q[1]-.055,q[2]-.055,.11,.11,.11,'#c85d31');}
   }
   const positionBuffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,positionBuffer);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(vertices),gl.STATIC_DRAW);const pos=gl.getAttribLocation(program,'position');gl.enableVertexAttribArray(pos);gl.vertexAttribPointer(pos,3,gl.FLOAT,false,0,0);
   const colorBuffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,colorBuffer);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(tints),gl.STATIC_DRAW);const color=gl.getAttribLocation(program,'color');gl.enableVertexAttribArray(color);gl.vertexAttribPointer(color,3,gl.FLOAT,false,0,0);
@@ -92,7 +111,7 @@ export default function Scene({proposal,brief,intelligence,discipline,floorDrawi
   };const wheel=(ev:WheelEvent)=>{ev.preventDefault();distance=Math.max(8,Math.min(150,distance+ev.deltaY*.03));draw();};
   canvas.addEventListener('pointerdown',down);canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerup',up);canvas.addEventListener('pointercancel',up);canvas.addEventListener('wheel',wheel,{passive:false});const observer=new ResizeObserver(()=>draw());observer.observe(canvas);draw();
   return()=>{camera.current={yaw,pitch,distance};observer.disconnect();canvas.removeEventListener('pointerdown',down);canvas.removeEventListener('pointermove',move);canvas.removeEventListener('pointerup',up);canvas.removeEventListener('pointercancel',up);canvas.removeEventListener('wheel',wheel);gl.deleteBuffer(positionBuffer);gl.deleteBuffer(colorBuffer);gl.deleteBuffer(pickingBuffer);gl.deleteFramebuffer(pickFramebuffer);gl.deleteTexture(pickTexture);gl.deleteRenderbuffer(pickDepth);gl.deleteProgram(program);gl.deleteShader(vertex);gl.deleteShader(fragment);};
- },[proposal,brief,all,intelligence,discipline,floorDrawings,activeFloor,selectedIds,onPick]);
- return <div className="scene"><canvas ref={ref} style={{width:'100%',height:'100%',display:'block',touchAction:'none'}}/><div className="scene-controls"><button onClick={()=>setAll(!all)}>{all?(floorDrawings?'Show selected floor':'Show ground floor'):'Show all floors'}</button><span>{discipline==='Fire'?'Ground-floor door connections only':`${discipline} · ${intelligence.title}`} · drag to orbit / scroll to zoom</span></div>{error&&<div className="scene-error">{error}</div>}</div>;
+ },[proposal,brief,all,intelligence,discipline,floorDrawings,activeFloor,selectedIds,onPick,mep,mepSystems,mepFloors,sizing]);
+ return <div className="scene"><canvas ref={ref} style={{width:'100%',height:'100%',display:'block',touchAction:'none'}}/><div className="scene-controls"><button onClick={()=>setAll(!all)}>{all?(floorDrawings?'Show selected floor':'Show ground floor'):'Show all floors'}</button><span>{mep?(sizing?'MEP cutaway · calculated bores, unreviewed':'MEP cutaway · unsized coordination routes'):discipline==='Fire'?'Ground-floor door connections only':`${discipline} · ${intelligence.title}`} · drag to orbit / scroll to zoom</span></div>{error&&<div className="scene-error">{error}</div>}</div>;
 }
 

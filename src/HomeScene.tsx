@@ -1,0 +1,44 @@
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import type { Brief, Proposal } from './model';
+import { homeSceneGeometry } from './homeSceneGeometry';
+const multiply=(a:number[],b:number[])=>Array.from({length:16},(_,i)=>{const r=i%4,c=Math.floor(i/4);return a[r]*b[c*4]+a[r+4]*b[c*4+1]+a[r+8]*b[c*4+2]+a[r+12]*b[c*4+3];});
+const norm=(a:number[])=>{const length=Math.hypot(...a);return a.map(n=>n/length);};
+const cross=(a:number[],b:number[])=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const dot=(a:number[],b:number[])=>a.reduce((s,n,i)=>s+n*b[i],0);
+export default function HomeScene({proposal,brief,paused,fallback}:{proposal:Proposal;brief:Brief;paused:boolean;fallback:ReactNode}){
+ const canvas=useRef<HTMLCanvasElement>(null),host=useRef<HTMLDivElement>(null),control=useRef<{update:()=>void}|null>(null),motion=useRef(!paused),explode=useRef(true),[separated,setSeparated]=useState(true),[ready,setReady]=useState(false),[failed,setFailed]=useState(false),[generation,setGeneration]=useState(0);
+ motion.current=!paused&&!(typeof window!=='undefined'&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+ useEffect(()=>{control.current?.update();},[paused,separated]);
+ useEffect(()=>{
+  const element=canvas.current!;setReady(false);setFailed(false);const gl=element.getContext('webgl',{alpha:false,antialias:true});if(!gl){setFailed(true);return;}
+  const shaders:WebGLShader[]=[],buffers:WebGLBuffer[]=[];let program:WebGLProgram|null=null,raf:number|null=null,observer:ResizeObserver|undefined,visibility:IntersectionObserver|undefined;
+  let onScreen=true,disposed=false,drag=false,lastX=0,lastY=0,yaw=.68,pitch=.66,zoom=1,time=motion.current?0:6,last=0,exploded=explode.current?1:0,interaction=-100,frames=0;
+  const cleanup=()=>{disposed=true;if(raf!==null)cancelAnimationFrame(raf);observer?.disconnect();visibility?.disconnect();for(const b of buffers)gl.deleteBuffer(b);for(const s of shaders)gl.deleteShader(s);if(program)gl.deleteProgram(program);control.current=null;};
+  try{
+   const shader=(type:number,source:string)=>{const s=gl.createShader(type);if(!s)throw new Error('Shader unavailable');shaders.push(s);gl.shaderSource(s,source);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw new Error('Shader failed');return s;};
+   const vertex=shader(gl.VERTEX_SHADER,'attribute vec3 position;attribute vec3 normal;attribute vec3 color;attribute vec3 part;uniform mat4 matrix;uniform float time;uniform float explode;varying vec3 tint;varying vec3 surface;void main(){float p=part.y==0.0?1.0:smoothstep(part.x,part.x+1.05,time);vec3 v=position;v.y+=(1.0-p)*part.y+part.z*explode*1.9;gl_Position=matrix*vec4(v,1.0);tint=mix(vec3(.92,.95,.87),color,p);surface=normal;}');
+   const fragment=shader(gl.FRAGMENT_SHADER,'precision mediump float;varying vec3 tint;varying vec3 surface;void main(){float light=.58+.42*max(dot(normalize(surface),normalize(vec3(-.5,1.,.65))),0.);gl_FragColor=vec4(tint*light,1.);}');
+   program=gl.createProgram();if(!program)throw new Error('Program unavailable');gl.attachShader(program,vertex);gl.attachShader(program,fragment);gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw new Error('Program failed');gl.useProgram(program);
+   const mesh=homeSceneGeometry(proposal,brief);
+   for(const [name,data] of Object.entries({position:mesh.positions,normal:mesh.normals,color:mesh.colors,part:mesh.parts})){const b=gl.createBuffer();if(!b)throw new Error('Buffer unavailable');buffers.push(b);gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);const location=gl.getAttribLocation(program,name);gl.enableVertexAttribArray(location);gl.vertexAttribPointer(location,3,gl.FLOAT,false,0,0);}
+   const matrix=gl.getUniformLocation(program,'matrix'),clock=gl.getUniformLocation(program,'time'),gap=gl.getUniformLocation(program,'explode');gl.enable(gl.DEPTH_TEST);
+   function draw(){if(disposed||gl!.isContextLost())return;const width=element.clientWidth,height=element.clientHeight;if(!width||!height)return;const dpr=Math.min(window.devicePixelRatio||1,1.75),w=Math.round(width*dpr),h=Math.round(height*dpr);if(element.width!==w)element.width=w;if(element.height!==h)element.height=h;gl!.viewport(0,0,w,h);gl!.clearColor(.934,.949,.894,1);gl!.clear(gl!.COLOR_BUFFER_BIT|gl!.DEPTH_BUFFER_BIT);
+    const aspect=width/height,f=1/Math.tan(Math.PI/8),near=.1,far=300,projection=[f/aspect,0,0,0,0,f,0,0,0,0,(far+near)/(near-far),-1,0,0,2*far*near/(near-far),0],distance=Math.max(brief.width,brief.depth)*1.6*zoom*Math.max(1,1/aspect),target=[0,brief.floors*1.5+exploded*.6,0],eye=[distance*Math.cos(pitch)*Math.sin(yaw),target[1]+distance*Math.sin(pitch),distance*Math.cos(pitch)*Math.cos(yaw)],z=norm(eye.map((n,i)=>n-target[i])),x=norm(cross([0,1,0],z)),y=cross(z,x),view=[x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-dot(x,eye),-dot(y,eye),-dot(z,eye),1];
+    gl!.uniformMatrix4fv(matrix,false,new Float32Array(multiply(projection,view)));gl!.uniform1f(clock,time);gl!.uniform1f(gap,exploded);gl!.drawArrays(gl!.TRIANGLES,0,mesh.positions.length/3);element.dataset.frame=String(++frames);element.dataset.yaw=yaw.toFixed(4);element.dataset.ready='true';
+   }
+   const playing=()=>motion.current&&onScreen&&!document.hidden&&!gl.isContextLost();
+   function tick(now:number){raf=null;if(disposed||!playing())return;const dt=last?Math.min((now-last)/1000,.05):0;last=now;time+=dt;if(!drag&&time-interaction>3)yaw+=dt*.095;exploded+=(Number(explode.current)-exploded)*Math.min(1,dt*6);draw();raf=requestAnimationFrame(tick);}
+   function update(){if(disposed)return;if(playing()){element.dataset.motion='playing';last=0;if(raf===null)raf=requestAnimationFrame(tick);}else{element.dataset.motion='paused';if(raf!==null)cancelAnimationFrame(raf);raf=null;time=Math.max(time,4);exploded=Number(explode.current);draw();}}
+   control.current={update};
+   const down=(e:PointerEvent)=>{drag=true;lastX=e.clientX;lastY=e.clientY;interaction=time;element.setPointerCapture(e.pointerId);};
+   const move=(e:PointerEvent)=>{if(!drag)return;yaw-=(e.clientX-lastX)*.008;pitch=Math.max(.28,Math.min(1.3,pitch+(e.clientY-lastY)*.006));lastX=e.clientX;lastY=e.clientY;interaction=time;draw();};
+   const up=()=>{drag=false;interaction=time;};
+   const key=(e:KeyboardEvent)=>{if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','-','='].includes(e.key))return;e.preventDefault();if(e.key==='ArrowLeft')yaw-=.12;if(e.key==='ArrowRight')yaw+=.12;if(e.key==='ArrowUp')pitch=Math.min(1.3,pitch+.08);if(e.key==='ArrowDown')pitch=Math.max(.28,pitch-.08);if(e.key==='+'||e.key==='=')zoom=Math.max(.75,zoom-.08);if(e.key==='-')zoom=Math.min(1.8,zoom+.08);interaction=time;draw();};
+   const lost=(e:Event)=>{e.preventDefault();setFailed(true);setReady(false);update();};const restored=()=>setGeneration(g=>g+1);
+   element.addEventListener('pointerdown',down);element.addEventListener('pointermove',move);element.addEventListener('pointerup',up);element.addEventListener('pointercancel',up);element.addEventListener('keydown',key);element.addEventListener('webglcontextlost',lost);element.addEventListener('webglcontextrestored',restored);document.addEventListener('visibilitychange',update);
+   observer=new ResizeObserver(draw);observer.observe(element);visibility=new IntersectionObserver(entries=>{onScreen=entries[0]?.isIntersecting??false;update();},{threshold:0});visibility.observe(host.current!);draw();setReady(true);update();
+   return()=>{element.removeEventListener('pointerdown',down);element.removeEventListener('pointermove',move);element.removeEventListener('pointerup',up);element.removeEventListener('pointercancel',up);element.removeEventListener('keydown',key);element.removeEventListener('webglcontextlost',lost);element.removeEventListener('webglcontextrestored',restored);document.removeEventListener('visibilitychange',update);cleanup();if(!element.isConnected)gl.getExtension('WEBGL_lose_context')?.loseContext();};
+  }catch{cleanup();setFailed(true);setReady(false);}
+ },[proposal,brief,generation]);
+ return <div ref={host} className="home-3d-scene"><div className="home-3d-fallback" hidden={ready&&!failed}>{fallback}</div><canvas ref={canvas} className="home-3d-canvas" hidden={failed} tabIndex={ready?0:-1} role="img" aria-label={`Interactive animated 3D concept of ${proposal.title}, ${brief.floors} floors. Drag to orbit; arrow keys rotate, plus and minus zoom.`}/>{ready&&!failed&&<div className="home-3d-tools"><span>Drag to orbit · {brief.floors} floors</span><button aria-pressed={separated} onClick={()=>{explode.current=!separated;setSeparated(s=>!s);}}>{separated?'Stack floors':'Separate floors'}</button></div>}{failed&&<span className="home-3d-unavailable" role="status">3D unavailable on this device · showing a plan illustration</span>}</div>;
+}

@@ -1,4 +1,5 @@
 import { projectSchema, type Project } from './model.ts';
+import { generatedFloorDrawings } from './floorOpenings.ts';
 import { generate, geometryIssues } from './engine.ts';
 import { applyPlan, type IntentPlan } from './harness.ts';
 import { generateLibraryDesigns } from './designLibrary.ts';
@@ -7,7 +8,7 @@ import { generateLibraryDesigns } from './designLibrary.ts';
 export function parseProject(raw:unknown):Project {
  const project=projectSchema.parse(raw);
  for(const proposal of project.proposals){
-  const issues=geometryIssues(proposal,project.brief);
+  const issues=generatedFloorDrawings(proposal,project.brief.floors).flatMap(p=>geometryIssues(p,project.brief));
   if(issues.length)throw new Error(issues[0]);
  }
  return project;

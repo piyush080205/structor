@@ -1,0 +1,1147 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "Restaurant",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "restaurant-bistro",
+    "title": "Dining room with rear kitchen",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "restaurant-bistro",
+    "referenceIds": [
+      "research-restaurant-service"
+    ],
+    "rooms": [
+      {
+        "id": "restaurant-bistro-room-0",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 11.18,
+        "y": 2,
+        "w": 2.2,
+        "h": 4.08,
+        "circulation": true,
+        "stairCore": true,
+        "publicAccess": false,
+        "stairReverse": true
+      },
+      {
+        "id": "restaurant-bistro-room-1",
+        "name": "Entry and stair gallery",
+        "kind": "service",
+        "x": 11.18,
+        "y": 6.08,
+        "w": 2.2,
+        "h": 14.540000000000001,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "shared"
+      },
+      {
+        "id": "restaurant-bistro-room-2",
+        "name": "Staff service passage",
+        "kind": "service",
+        "x": 1.62,
+        "y": 6.08,
+        "w": 9.559999999999999,
+        "h": 1.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "restaurant-bistro-room-3",
+        "name": "Main kitchen",
+        "kind": "wet",
+        "x": 1.62,
+        "y": 2,
+        "w": 4.779999999999999,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "restaurant-bistro-room-4",
+        "name": "Food preparation",
+        "kind": "wet",
+        "x": 6.3999999999999995,
+        "y": 2,
+        "w": 2.6768,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "restaurant-bistro-room-5",
+        "name": "Dry store",
+        "kind": "service",
+        "x": 9.076799999999999,
+        "y": 2,
+        "w": 2.1031999999999997,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "staff"
+      },
+      {
+        "id": "restaurant-bistro-room-6",
+        "name": "Main dining room",
+        "kind": "living",
+        "x": 1.62,
+        "y": 7.28,
+        "w": 9.559999999999999,
+        "h": 8.640000000000002,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true,
+        "accessZone": "guest"
+      },
+      {
+        "id": "restaurant-bistro-room-7",
+        "name": "Guest foyer",
+        "kind": "service",
+        "x": 1.62,
+        "y": 15.920000000000002,
+        "w": 9.559999999999999,
+        "h": 1.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "guest"
+      },
+      {
+        "id": "restaurant-bistro-room-8",
+        "name": "Reception and waiting",
+        "kind": "work",
+        "x": 1.62,
+        "y": 17.12,
+        "w": 5.927199999999999,
+        "h": 3.5,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true,
+        "accessZone": "guest"
+      },
+      {
+        "id": "restaurant-bistro-room-9",
+        "name": "Guest toilets",
+        "kind": "wet",
+        "x": 7.547199999999999,
+        "y": 17.12,
+        "w": 3.6327999999999996,
+        "h": 3.5,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false,
+        "accessZone": "guest"
+      }
+    ],
+    "walls": [
+      {
+        "id": "restaurant-bistro-wall-0",
+        "vertical": true,
+        "x": 11.18,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "restaurant-bistro-wall-1",
+        "vertical": true,
+        "x": 11.18,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "restaurant-bistro-wall-2",
+        "vertical": true,
+        "x": 11.18,
+        "y": 7.28,
+        "length": 8.64
+      },
+      {
+        "id": "restaurant-bistro-wall-3",
+        "vertical": true,
+        "x": 11.18,
+        "y": 15.92,
+        "length": 1.200000000000001
+      },
+      {
+        "id": "restaurant-bistro-wall-4",
+        "vertical": true,
+        "x": 11.18,
+        "y": 17.12,
+        "length": 3.5
+      },
+      {
+        "id": "restaurant-bistro-wall-5",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "restaurant-bistro-wall-6",
+        "vertical": true,
+        "x": 13.379999999999999,
+        "y": 6.08,
+        "length": 14.540000000000001
+      },
+      {
+        "id": "restaurant-bistro-wall-7",
+        "vertical": false,
+        "x": 1.62,
+        "y": 2,
+        "length": 4.78
+      },
+      {
+        "id": "restaurant-bistro-wall-8",
+        "vertical": false,
+        "x": 6.4,
+        "y": 2,
+        "length": 2.6768
+      },
+      {
+        "id": "restaurant-bistro-wall-9",
+        "vertical": false,
+        "x": 9.0768,
+        "y": 2,
+        "length": 2.1031999999999993
+      },
+      {
+        "id": "restaurant-bistro-wall-10",
+        "vertical": false,
+        "x": 11.18,
+        "y": 2,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "restaurant-bistro-wall-11",
+        "vertical": false,
+        "x": 1.62,
+        "y": 6.08,
+        "length": 4.78
+      },
+      {
+        "id": "restaurant-bistro-wall-12",
+        "vertical": false,
+        "x": 6.4,
+        "y": 6.08,
+        "length": 2.6768
+      },
+      {
+        "id": "restaurant-bistro-wall-13",
+        "vertical": false,
+        "x": 9.0768,
+        "y": 6.08,
+        "length": 2.1031999999999993
+      },
+      {
+        "id": "restaurant-bistro-wall-14",
+        "vertical": false,
+        "x": 11.18,
+        "y": 6.08,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "restaurant-bistro-wall-15",
+        "vertical": false,
+        "x": 1.62,
+        "y": 20.62,
+        "length": 5.9272
+      },
+      {
+        "id": "restaurant-bistro-wall-16",
+        "vertical": false,
+        "x": 7.5472,
+        "y": 20.62,
+        "length": 3.6327999999999996
+      },
+      {
+        "id": "restaurant-bistro-wall-17",
+        "vertical": false,
+        "x": 11.18,
+        "y": 20.62,
+        "length": 2.200000000000001
+      },
+      {
+        "id": "restaurant-bistro-wall-18",
+        "vertical": true,
+        "x": 1.62,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "restaurant-bistro-wall-19",
+        "vertical": true,
+        "x": 1.62,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "restaurant-bistro-wall-20",
+        "vertical": true,
+        "x": 1.62,
+        "y": 7.28,
+        "length": 8.64
+      },
+      {
+        "id": "restaurant-bistro-wall-21",
+        "vertical": true,
+        "x": 1.62,
+        "y": 15.92,
+        "length": 1.200000000000001
+      },
+      {
+        "id": "restaurant-bistro-wall-22",
+        "vertical": true,
+        "x": 1.62,
+        "y": 17.12,
+        "length": 3.5
+      },
+      {
+        "id": "restaurant-bistro-wall-23",
+        "vertical": false,
+        "x": 1.62,
+        "y": 7.28,
+        "length": 9.559999999999999
+      },
+      {
+        "id": "restaurant-bistro-wall-24",
+        "vertical": true,
+        "x": 6.3999999999999995,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "restaurant-bistro-wall-25",
+        "vertical": true,
+        "x": 9.076799999999999,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "restaurant-bistro-wall-26",
+        "vertical": false,
+        "x": 1.62,
+        "y": 15.920000000000002,
+        "length": 9.559999999999999
+      },
+      {
+        "id": "restaurant-bistro-wall-27",
+        "vertical": false,
+        "x": 1.62,
+        "y": 17.12,
+        "length": 5.9272
+      },
+      {
+        "id": "restaurant-bistro-wall-28",
+        "vertical": false,
+        "x": 7.5472,
+        "y": 17.12,
+        "length": 3.6327999999999996
+      },
+      {
+        "id": "restaurant-bistro-wall-29",
+        "vertical": true,
+        "x": 7.547199999999999,
+        "y": 17.12,
+        "length": 3.5
+      }
+    ],
+    "openings": [
+      {
+        "id": "restaurant-bistro-entry-0",
+        "wallId": "restaurant-bistro-wall-17",
+        "offset": 0.6000000000000005,
+        "width": 1,
+        "kind": "door",
+        "entryGenerated": true,
+        "entryRole": "main"
+      },
+      {
+        "id": "restaurant-bistro-entry-1",
+        "wallId": "restaurant-bistro-wall-19",
+        "offset": 0.10000000000000009,
+        "width": 1,
+        "kind": "door",
+        "entryGenerated": true,
+        "entryRole": "service"
+      },
+      {
+        "id": "restaurant-bistro-access-2",
+        "wallId": "restaurant-bistro-wall-1",
+        "offset": 0.14999999999999947,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-access-3",
+        "wallId": "restaurant-bistro-wall-2",
+        "offset": 3.870000000000002,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-access-4",
+        "wallId": "restaurant-bistro-wall-3",
+        "offset": 0.15000000000000036,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-access-5",
+        "wallId": "restaurant-bistro-wall-4",
+        "offset": 1.3000000000000007,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-access-6",
+        "wallId": "restaurant-bistro-wall-11",
+        "offset": 1.9399999999999995,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-access-7",
+        "wallId": "restaurant-bistro-wall-12",
+        "offset": 0.8883999999999999,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-access-8",
+        "wallId": "restaurant-bistro-wall-13",
+        "offset": 0.6015999999999995,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-access-9",
+        "wallId": "restaurant-bistro-wall-14",
+        "offset": 0.6500000000000021,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-access-10",
+        "wallId": "restaurant-bistro-wall-26",
+        "offset": 4.33,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-access-11",
+        "wallId": "restaurant-bistro-wall-27",
+        "offset": 2.5136000000000003,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-access-12",
+        "wallId": "restaurant-bistro-wall-28",
+        "offset": 1.3664000000000005,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-window-13",
+        "wallId": "restaurant-bistro-wall-7",
+        "offset": 2.0900000000000007,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-window-14",
+        "wallId": "restaurant-bistro-wall-8",
+        "offset": 1.0384000000000002,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-window-15",
+        "wallId": "restaurant-bistro-wall-9",
+        "offset": 0.751599999999998,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-window-16",
+        "wallId": "restaurant-bistro-wall-20",
+        "offset": 3.7200000000000015,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-window-17",
+        "wallId": "restaurant-bistro-wall-15",
+        "offset": 2.3636000000000004,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "restaurant-bistro-window-18",
+        "wallId": "restaurant-bistro-wall-16",
+        "offset": 1.516399999999999,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      }
+    ],
+    "floorLayouts": [
+      {
+        "floorIndex": 1,
+        "rooms": [
+          {
+            "id": "restaurant-bistro-room-0",
+            "name": "Stair / circulation reserve",
+            "kind": "service",
+            "x": 11.18,
+            "y": 2,
+            "w": 2.2,
+            "h": 4.08,
+            "circulation": true,
+            "stairCore": true,
+            "publicAccess": false,
+            "stairReverse": true
+          },
+          {
+            "id": "restaurant-bistro-room-1",
+            "name": "Entry and stair gallery",
+            "kind": "service",
+            "x": 11.18,
+            "y": 6.08,
+            "w": 2.2,
+            "h": 14.540000000000001,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "shared"
+          },
+          {
+            "id": "restaurant-bistro-room-2",
+            "name": "Staff service passage",
+            "kind": "service",
+            "x": 1.62,
+            "y": 6.08,
+            "w": 9.559999999999999,
+            "h": 1.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "restaurant-bistro-room-3",
+            "name": "Service pantry",
+            "kind": "wet",
+            "x": 1.62,
+            "y": 2,
+            "w": 4.779999999999999,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "restaurant-bistro-room-4",
+            "name": "Wash-up",
+            "kind": "wet",
+            "x": 6.3999999999999995,
+            "y": 2,
+            "w": 2.6768,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "restaurant-bistro-room-5",
+            "name": "Staff store",
+            "kind": "service",
+            "x": 9.076799999999999,
+            "y": 2,
+            "w": 2.1031999999999997,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "staff"
+          },
+          {
+            "id": "restaurant-bistro-room-6",
+            "name": "Upper dining and events",
+            "kind": "living",
+            "x": 1.62,
+            "y": 7.28,
+            "w": 9.559999999999999,
+            "h": 8.640000000000002,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true,
+            "accessZone": "guest"
+          },
+          {
+            "id": "restaurant-bistro-room-7",
+            "name": "Guest foyer",
+            "kind": "service",
+            "x": 1.62,
+            "y": 15.920000000000002,
+            "w": 9.559999999999999,
+            "h": 1.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "guest"
+          },
+          {
+            "id": "restaurant-bistro-room-8",
+            "name": "Reception and waiting",
+            "kind": "work",
+            "x": 1.62,
+            "y": 17.12,
+            "w": 5.927199999999999,
+            "h": 3.5,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true,
+            "accessZone": "guest"
+          },
+          {
+            "id": "restaurant-bistro-room-9",
+            "name": "Guest toilets",
+            "kind": "wet",
+            "x": 7.547199999999999,
+            "y": 17.12,
+            "w": 3.6327999999999996,
+            "h": 3.5,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false,
+            "accessZone": "guest"
+          }
+        ],
+        "walls": [
+          {
+            "id": "restaurant-bistro-wall-0",
+            "vertical": true,
+            "x": 11.18,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "restaurant-bistro-wall-1",
+            "vertical": true,
+            "x": 11.18,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "restaurant-bistro-wall-2",
+            "vertical": true,
+            "x": 11.18,
+            "y": 7.28,
+            "length": 8.64
+          },
+          {
+            "id": "restaurant-bistro-wall-3",
+            "vertical": true,
+            "x": 11.18,
+            "y": 15.92,
+            "length": 1.200000000000001
+          },
+          {
+            "id": "restaurant-bistro-wall-4",
+            "vertical": true,
+            "x": 11.18,
+            "y": 17.12,
+            "length": 3.5
+          },
+          {
+            "id": "restaurant-bistro-wall-5",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "restaurant-bistro-wall-6",
+            "vertical": true,
+            "x": 13.379999999999999,
+            "y": 6.08,
+            "length": 14.540000000000001
+          },
+          {
+            "id": "restaurant-bistro-wall-7",
+            "vertical": false,
+            "x": 1.62,
+            "y": 2,
+            "length": 4.78
+          },
+          {
+            "id": "restaurant-bistro-wall-8",
+            "vertical": false,
+            "x": 6.4,
+            "y": 2,
+            "length": 2.6768
+          },
+          {
+            "id": "restaurant-bistro-wall-9",
+            "vertical": false,
+            "x": 9.0768,
+            "y": 2,
+            "length": 2.1031999999999993
+          },
+          {
+            "id": "restaurant-bistro-wall-10",
+            "vertical": false,
+            "x": 11.18,
+            "y": 2,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "restaurant-bistro-wall-11",
+            "vertical": false,
+            "x": 1.62,
+            "y": 6.08,
+            "length": 4.78
+          },
+          {
+            "id": "restaurant-bistro-wall-12",
+            "vertical": false,
+            "x": 6.4,
+            "y": 6.08,
+            "length": 2.6768
+          },
+          {
+            "id": "restaurant-bistro-wall-13",
+            "vertical": false,
+            "x": 9.0768,
+            "y": 6.08,
+            "length": 2.1031999999999993
+          },
+          {
+            "id": "restaurant-bistro-wall-14",
+            "vertical": false,
+            "x": 11.18,
+            "y": 6.08,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "restaurant-bistro-wall-15",
+            "vertical": false,
+            "x": 1.62,
+            "y": 20.62,
+            "length": 5.9272
+          },
+          {
+            "id": "restaurant-bistro-wall-16",
+            "vertical": false,
+            "x": 7.5472,
+            "y": 20.62,
+            "length": 3.6327999999999996
+          },
+          {
+            "id": "restaurant-bistro-wall-17",
+            "vertical": false,
+            "x": 11.18,
+            "y": 20.62,
+            "length": 2.200000000000001
+          },
+          {
+            "id": "restaurant-bistro-wall-18",
+            "vertical": true,
+            "x": 1.62,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "restaurant-bistro-wall-19",
+            "vertical": true,
+            "x": 1.62,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "restaurant-bistro-wall-20",
+            "vertical": true,
+            "x": 1.62,
+            "y": 7.28,
+            "length": 8.64
+          },
+          {
+            "id": "restaurant-bistro-wall-21",
+            "vertical": true,
+            "x": 1.62,
+            "y": 15.92,
+            "length": 1.200000000000001
+          },
+          {
+            "id": "restaurant-bistro-wall-22",
+            "vertical": true,
+            "x": 1.62,
+            "y": 17.12,
+            "length": 3.5
+          },
+          {
+            "id": "restaurant-bistro-wall-23",
+            "vertical": false,
+            "x": 1.62,
+            "y": 7.28,
+            "length": 9.559999999999999
+          },
+          {
+            "id": "restaurant-bistro-wall-24",
+            "vertical": true,
+            "x": 6.3999999999999995,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "restaurant-bistro-wall-25",
+            "vertical": true,
+            "x": 9.076799999999999,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "restaurant-bistro-wall-26",
+            "vertical": false,
+            "x": 1.62,
+            "y": 15.920000000000002,
+            "length": 9.559999999999999
+          },
+          {
+            "id": "restaurant-bistro-wall-27",
+            "vertical": false,
+            "x": 1.62,
+            "y": 17.12,
+            "length": 5.9272
+          },
+          {
+            "id": "restaurant-bistro-wall-28",
+            "vertical": false,
+            "x": 7.5472,
+            "y": 17.12,
+            "length": 3.6327999999999996
+          },
+          {
+            "id": "restaurant-bistro-wall-29",
+            "vertical": true,
+            "x": 7.547199999999999,
+            "y": 17.12,
+            "length": 3.5
+          }
+        ],
+        "openings": [
+          {
+            "id": "restaurant-bistro-entry-0",
+            "wallId": "restaurant-bistro-wall-17",
+            "offset": 0.6000000000000005,
+            "width": 1,
+            "kind": "door",
+            "entryGenerated": true,
+            "entryRole": "main"
+          },
+          {
+            "id": "restaurant-bistro-entry-1",
+            "wallId": "restaurant-bistro-wall-19",
+            "offset": 0.10000000000000009,
+            "width": 1,
+            "kind": "door",
+            "entryGenerated": true,
+            "entryRole": "service"
+          },
+          {
+            "id": "restaurant-bistro-access-2",
+            "wallId": "restaurant-bistro-wall-1",
+            "offset": 0.14999999999999947,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-access-3",
+            "wallId": "restaurant-bistro-wall-2",
+            "offset": 3.870000000000002,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-access-4",
+            "wallId": "restaurant-bistro-wall-3",
+            "offset": 0.15000000000000036,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-access-5",
+            "wallId": "restaurant-bistro-wall-4",
+            "offset": 1.3000000000000007,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-access-6",
+            "wallId": "restaurant-bistro-wall-11",
+            "offset": 1.9399999999999995,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-access-7",
+            "wallId": "restaurant-bistro-wall-12",
+            "offset": 0.8883999999999999,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-access-8",
+            "wallId": "restaurant-bistro-wall-13",
+            "offset": 0.6015999999999995,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-access-9",
+            "wallId": "restaurant-bistro-wall-14",
+            "offset": 0.6500000000000021,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-access-10",
+            "wallId": "restaurant-bistro-wall-26",
+            "offset": 4.33,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-access-11",
+            "wallId": "restaurant-bistro-wall-27",
+            "offset": 2.5136000000000003,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-access-12",
+            "wallId": "restaurant-bistro-wall-28",
+            "offset": 1.3664000000000005,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-window-13",
+            "wallId": "restaurant-bistro-wall-7",
+            "offset": 2.0900000000000007,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-window-14",
+            "wallId": "restaurant-bistro-wall-8",
+            "offset": 1.0384000000000002,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-window-15",
+            "wallId": "restaurant-bistro-wall-9",
+            "offset": 0.751599999999998,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-window-16",
+            "wallId": "restaurant-bistro-wall-20",
+            "offset": 3.7200000000000015,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-window-17",
+            "wallId": "restaurant-bistro-wall-15",
+            "offset": 2.3636000000000004,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "restaurant-bistro-window-18",
+            "wallId": "restaurant-bistro-wall-16",
+            "offset": 1.516399999999999,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          }
+        ]
+      }
+    ]
+  },
+  "derived": {
+    "area": 218.97,
+    "total": 437.94,
+    "coverage": 60.83,
+    "far": 1.22,
+    "people": 44,
+    "wet": 6,
+    "water": 1980,
+    "load": 35.04,
+    "cooling": 14.6,
+    "base": 10510617.600000001,
+    "cost": 11561679.36,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 5465521.15
+      },
+      {
+        "label": "Finishes",
+        "value": 2312335.87
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 945955.58
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 735743.23
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 630637.06
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 420424.7
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 5
+      },
+      {
+        "label": "Structure",
+        "start": 7,
+        "duration": 8
+      },
+      {
+        "label": "Envelope & services",
+        "start": 15,
+        "duration": 6
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 21,
+        "duration": 6
+      }
+    ],
+    "weeks": 27,
+    "wallLength": 262.96,
+    "openingArea": 57.3
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Concept stair fits: two 1 m flights, 18 risers over an assumed 3.2 m storey, 260 mm treads and 1 m landings. Floor alignment, room access, headroom, guarding and escape require review."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+import { detachImportedEvidence } from '../src/professional.ts';
+import { planningAssessment } from '../src/siliguriRules.ts';
 import type { PoolClient } from 'pg';
 import { isDeepStrictEqual } from 'node:util';
 import { database, transaction } from './database.ts';
@@ -19,8 +21,13 @@ export async function ownedProject(owner:string,id:string,client:Pick<PoolClient
  const result=await client.query('SELECT p.*,r.snapshot FROM structor.projects p JOIN structor.revisions r ON r.id=p.current_revision WHERE p.id=$1 AND p.owner_id=$2',[id,owner]);
  if(!result.rowCount)throw new HttpError(404,'Project not found.');return result.rows[0] as {id:string;name:string;current_revision:string;snapshot:BuildingModelV2};
 }
+async function verifyProfessionalAssets(client:Pick<PoolClient,'query'>,projectId:string,model:BuildingModelV2){
+ const ids=[...new Set([...(model.professional?.documents.flatMap(d=>d.assetId?[d.assetId]:[])??[]),...(model.submission?.controls.flatMap(c=>[c.surveyAssetId,c.controlAssetId].filter((s):s is string=>!!s))??[]),...(model.submission?.reviews.flatMap(r=>r.assetId?[r.assetId]:[])??[])])];if(!ids.length)return;
+ const result=await client.query('SELECT id FROM structor.assets WHERE project_id=$1 AND id=ANY($2::uuid[])',[projectId,ids]);
+ if(result.rowCount!==ids.length)throw new HttpError(400,'Document references must point to files attached to this project. Attach the evidence file before linking it.');
+}
 async function insertRevision(client:PoolClient,owner:string,projectId:string,parent:string|null,designId:string|null,model:BuildingModelV2,summary:string){
- const revisionId=crypto.randomUUID();validateModel(model);
+ const revisionId=crypto.randomUUID();validateModel(model);await verifyProfessionalAssets(client,projectId,model);
  for(const d of model.designs)if(!model.results.some(r=>r.designId===d.id))model.results.push(...indicativeResults(model,d.id,revisionId));
  await client.query('INSERT INTO structor.revisions(id,project_id,parent_id,design_id,author,summary,snapshot) VALUES($1,$2,$3,$4,$5,$6,$7)',[revisionId,projectId,parent,designId,owner,summary,model]);
  await client.query(`INSERT INTO structor.elements(revision_id,id,design_id,floor_id,type,record) SELECT $1,(e->>'id')::uuid,(e->>'designId')::uuid,(e->>'floorId')::uuid,e->>'type',e FROM jsonb_array_elements($2::jsonb) e`,[revisionId,JSON.stringify(model.elements)]);
@@ -28,18 +35,24 @@ async function insertRevision(client:PoolClient,owner:string,projectId:string,pa
  await client.query(`INSERT INTO structor.relationships(revision_id,element_id,target_id,kind) SELECT $1,(e->>'elementId')::uuid,(e->>'targetId')::uuid,e->>'kind' FROM jsonb_array_elements($2::jsonb) e`,[revisionId,JSON.stringify(relationships)]);
  const records:( {kind:string;id:string;record:unknown})[]=[];
  for(const kind of ['requirements','constraints','results','issues','sources'] as const)for(const record of model[kind])records.push({kind,id:record.id,record});
+ if(model.professional)for(const d of model.designs)records.push({kind:'professional',id:d.id,record:{planningFacts:model.professional.planningFacts?.find(f=>f.designId===d.id)??null,manualItems:model.professional.manualItems?.filter(r=>r.input.designId===d.id)??[],takeoff:model.professional.takeoffs.find(t=>t.designId===d.id)??null,beams:model.professional.beams.filter(b=>b.designId===d.id),documents:model.professional.documents.filter(p=>p.designId===d.id)}});
+ for(const d of model.designs){if(model.engineering)records.push({kind:'engineering',id:d.id,record:{structure:model.engineering.structures.find(s=>s.input.designId===d.id)??null,services:model.engineering.services.find(s=>s.input.designId===d.id)??null}});if(model.submission)records.push({kind:'submission',id:d.id,record:{controls:model.submission.controls.find(s=>s.designId===d.id)??null,reviews:model.submission.reviews.filter(s=>s.designId===d.id),evidence:model.submission.evidence?.filter(s=>s.designId===d.id)??[]}});}
+ for(const interior of model.interiors??[])records.push({kind:'interior',id:interior.designId,record:interior});
+ for(const appearance of model.appearances??[])records.push({kind:'appearance',id:appearance.designId,record:appearance});
+ for(const layout of model.mepLayouts??[])records.push({kind:'mep',id:layout.designId,record:layout});
  for(const d of model.designs)records.push({kind:'quantities',id:d.id,record:quantities(model,d.id)});
+ for(const d of model.designs)records.push({kind:'planning',id:d.id,record:planningAssessment(model,d.id)});
  await client.query(`INSERT INTO structor.records(revision_id,kind,id,record) SELECT $1,e->>'kind',e->>'id',e->'record' FROM jsonb_array_elements($2::jsonb) e`,[revisionId,JSON.stringify(records)]);
  await client.query('UPDATE structor.projects SET current_revision=$1,name=$2,updated_at=now() WHERE id=$3',[revisionId,model.brief.name,projectId]);
  await client.query('INSERT INTO structor.audit(id,project_id,owner_id,action,detail) VALUES($1,$2,$3,$4,$5)',[crypto.randomUUID(),projectId,owner,'revision',{revisionId,parent,summary}]);return revisionId;
 }
-export async function createProject(owner:string,model:BuildingModelV2){return transaction(async client=>{
+export async function createProject(owner:string,model:BuildingModelV2){model=detachImportedEvidence(model);return transaction(async client=>{
  const id=crypto.randomUUID();await client.query('INSERT INTO structor.projects(id,owner_id,name) VALUES($1,$2,$3)',[id,owner,model.brief.name]);
  const revisionId=await insertRevision(client,owner,id,null,null,model,'Project created or imported');return {id,revisionId,model};
 });}
 export async function createProposal(owner:string,projectId:string,baseRevision:string,designId:string,operations:unknown,client:Pick<PoolClient,'query'>=database()){
  const project=await ownedProject(owner,projectId,client);if(project.current_revision!==baseRevision)throw new HttpError(409,'The project has changed. Reload it before requesting another change.');
- const {model,effects}=applyOperations(project.snapshot,designId,operations,baseRevision),id=crypto.randomUUID();
+ const {model,effects}=applyOperations(project.snapshot,designId,operations,baseRevision),id=crypto.randomUUID();await verifyProfessionalAssets(client,projectId,model);
  await client.query("INSERT INTO structor.proposals(id,project_id,base_revision,design_id,status,intent,snapshot,effects) VALUES($1,$2,$3,$4,'ready',$5,$6,$7)",[id,projectId,baseRevision,designId,JSON.stringify(operations),model,effects]);return {id,baseRevision,designId,status:'ready',model,effects};
 }
 export async function projectRevision(owner:string,projectId:string,revisionId:string){

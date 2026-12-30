@@ -1,6 +1,8 @@
+import { typedDesigns, typologyCatalog } from './typedLayouts.ts';
+import { connectGeneratedPlan } from './generatedAccess.ts';
 import type { Brief, Opening, Proposal, Room, Wall } from './model.ts';
 
-export const designLibrary=[
+const legacyCatalog=[
  {id:'side-spine',title:'Side-corridor home',commercialTitle:'Side-corridor workspace',uses:['House','Apartments','Office','Shops'],description:'Rooms arranged beside a continuous side circulation strip.',minWidth:8,minDepth:8,referenceIds:['simple-house']},
  {id:'front-living',title:'Front living / private rear',commercialTitle:'Front reception / private rear',uses:['House','Apartments'],description:'A full-width public room faces the road, with private rooms behind.',minWidth:8,minDepth:9,referenceIds:['sample-home']},
  {id:'courtyard',title:'Courtyard house',commercialTitle:'Courtyard workplace',uses:['House','Apartments','Office','Shops'],description:'Built wings enclose an open central court; the court is excluded from room area.',minWidth:9,minDepth:10,referenceIds:['courtyard-layout']},
@@ -10,7 +12,8 @@ export const designLibrary=[
  {id:'cellular',title:'Cellular workspace',commercialTitle:'Cellular office',uses:['Office'],description:'Enclosed work rooms open from a cross-circulation band.',minWidth:8,minDepth:9,referenceIds:['office-landscape']},
  {id:'retail-frontage',title:'Retail frontage',commercialTitle:'Retail frontage and stock',uses:['Shops'],description:'Two road-facing retail zones with storage and wet services behind.',minWidth:8,minDepth:8,referenceIds:[]}
 ] as const;
-export function availableDesigns(brief:Brief){return designLibrary.filter(design=>(design.uses as readonly string[]).includes(brief.use));}
+export const designLibrary=[...legacyCatalog,...typologyCatalog] as const;
+export function availableDesigns(brief:Brief){return typologyCatalog.filter(design=>(design.uses as readonly string[]).includes(brief.use));}
 type Zone=[name:string,kind:Room['kind'],x:number,y:number,w:number,h:number];
 
 /** Original normalized typologies, not extracted geometry from reference images. */
@@ -97,7 +100,7 @@ function buildWalls(rooms:Room[],id:string):{walls:Wall[];openings:Opening[]}{
    const near=(a:number,b:number)=>Math.abs(a-b)<1e-6;
    const adjacent=rooms.filter(r=>line.vertical?(near(line.coordinate,r.x)||near(line.coordinate,r.x+r.w))&&start>=r.y-1e-6&&end<=r.y+r.h+1e-6:(near(line.coordinate,r.y)||near(line.coordinate,r.y+r.h))&&start>=r.x-1e-6&&end<=r.x+r.w+1e-6);
    if(length>=1.2&&(adjacent.length===2||(!hasEntry&&!line.vertical&&near(line.coordinate,bottom)))){
-    openings.push({id:`${id}-door-${openings.length}`,wallId:wall.id,offset:(length-.9)/2,width:.9,kind:'door'});
+    openings.push({id:`${id}-door-${openings.length}`,wallId:wall.id,offset:(length-.9)/2,width:.9,kind:'door',...(adjacent.length===1?{entryGenerated:true}:{})});
     if(adjacent.length===1)hasEntry=true;
    }else if(adjacent.length===1&&line.vertical&&length>=1.5){
     openings.push({id:`${id}-window-${openings.length}`,wallId:wall.id,offset:(length-1)/2,width:1,kind:'window'});
@@ -107,12 +110,16 @@ function buildWalls(rooms:Room[],id:string):{walls:Wall[];openings:Opening[]}{
  return {walls,openings};
 }
 
-export function generateLibraryDesigns(brief:Brief):Proposal[]{
+export function libraryCandidates(brief:Brief):Proposal[]{
  const width=brief.width-2*brief.side,depth=brief.depth-brief.front-brief.rear,commercial=brief.use==='Office'||brief.use==='Shops';
- return availableDesigns(brief).filter(d=>width>=d.minWidth&&depth>=d.minDepth).map(design=>{
+ return legacyCatalog.filter(d=>(d.uses as readonly string[]).includes(brief.use)).filter(d=>width>=d.minWidth&&depth>=d.minDepth).map(design=>{
   const scales:Record<string,[number,number]>={'side-spine':[.88,.9],'front-living':[.96,.88],courtyard:[.96,.96],'l-wing':[.96,.9],'twin-unit':[.98,.93],'open-plan':[.98,.92],cellular:[.93,.93],'retail-frontage':[1,.9]};
   const [sx,sy]=scales[design.id],w=width*sx,h=depth*sy,x=brief.side+(width-w)/2,y=brief.rear;
-  const rooms=zones(design.id,commercial,brief.floors).map(([name,kind,rx,ry,rw,rh],index):Room=>({id:`${design.id}-room-${index}`,name,kind:commercial&&(kind==='living'||kind==='bed')?'work':kind,x:x+rx*w,y:y+ry*h,w:rw*w,h:rh*h}));
-  return {id:design.id,title:commercial?design.commercialTitle:design.title,priority:'comfort',revision:1,designFamily:design.id,referenceIds:[...design.referenceIds],rooms,...buildWalls(rooms,design.id)};
+  const rooms=zones(design.id,commercial,brief.floors).map(([name,kind,rx,ry,rw,rh],index):Room=>({id:`${design.id}-room-${index}`,name,publicAccess:kind==='living'||name==='Reception'||name==='Open work area',...(kind==='service'?{circulation:true}:{}),...(brief.floors>1&&kind==='service'?{stairCore:true,stairReverse:true}:{}),kind:commercial&&(kind==='living'||kind==='bed')?'work':kind,x:x+rx*w,y:y+ry*h,w:rw*w,h:rh*h}));
+  if(brief.floors>1&&design.id==='side-spine'){const core=rooms.find(r=>r.kind==='service')!,needed=2.2;if(core.w<needed){const factor=(w-needed)/(w-core.w);if(rooms.filter(r=>r!==core).every(r=>r.w*factor>=1)){for(const r of rooms.filter(r=>r!==core)){r.x=x+(r.x-x)*factor;r.w*=factor;}core.x=x+w-needed;core.w=needed;}}}
+  return connectGeneratedPlan({id:design.id,title:commercial?design.commercialTitle:design.title,priority:'comfort',revision:1,designFamily:design.id,referenceIds:[...design.referenceIds],rooms,...buildWalls(rooms,design.id)},brief.floors>1);
  });
 }
+
+/** Do not offer layouts that need a private room to act as a corridor. */
+export function generateLibraryDesigns(brief:Brief):Proposal[]{return typedDesigns(brief);}

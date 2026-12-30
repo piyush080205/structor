@@ -1,0 +1,1171 @@
+{
+  "sourceType": "original-parameterized-template",
+  "brief": {
+    "name": "Siliguri residence",
+    "use": "House",
+    "width": 15,
+    "depth": 24,
+    "floors": 2,
+    "budget": 6500000,
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "roadWidth": 6,
+    "front": 3,
+    "rear": 2,
+    "side": 1.5,
+    "prompt": "A bright family home with three bedrooms, a generous living area and stacked wet spaces.",
+    "rate": 24000
+  },
+  "proposal": {
+    "id": "house-garden",
+    "title": "L-shaped garden home",
+    "priority": "comfort",
+    "revision": 1,
+    "designFamily": "house-garden",
+    "referenceIds": [
+      "research-house-court"
+    ],
+    "rooms": [
+      {
+        "id": "house-garden-room-0",
+        "name": "Stair / circulation reserve",
+        "kind": "service",
+        "x": 1.8600000000000003,
+        "y": 2,
+        "w": 2.2,
+        "h": 4.08,
+        "circulation": true,
+        "stairCore": true,
+        "publicAccess": false,
+        "stairReverse": true
+      },
+      {
+        "id": "house-garden-room-1",
+        "name": "Bath",
+        "kind": "wet",
+        "x": 4.0600000000000005,
+        "y": 2,
+        "w": 3.1015999999999995,
+        "h": 4.08,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "house-garden-room-2",
+        "name": "Rear landing corridor",
+        "kind": "service",
+        "x": 1.8600000000000003,
+        "y": 6.08,
+        "w": 5.3016,
+        "h": 1.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "house-garden-room-3",
+        "name": "Bedroom gallery",
+        "kind": "service",
+        "x": 5.9616,
+        "y": 7.28,
+        "w": 1.2,
+        "h": 7.180000000000001,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "house-garden-room-4",
+        "name": "Front distribution hall",
+        "kind": "service",
+        "x": 1.8600000000000003,
+        "y": 14.46,
+        "w": 11.28,
+        "h": 1.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "house-garden-room-5",
+        "name": "Bedroom 1",
+        "kind": "bed",
+        "x": 1.8600000000000003,
+        "y": 7.28,
+        "w": 4.1015999999999995,
+        "h": 3.5900000000000003,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "house-garden-room-6",
+        "name": "Study",
+        "kind": "work",
+        "x": 1.8600000000000003,
+        "y": 10.870000000000001,
+        "w": 4.1015999999999995,
+        "h": 3.5900000000000003,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "house-garden-room-7",
+        "name": "Entrance lobby",
+        "kind": "service",
+        "x": 5.9616,
+        "y": 15.66,
+        "w": 1.2,
+        "h": 4.2,
+        "circulation": true,
+        "stairCore": false,
+        "publicAccess": false
+      },
+      {
+        "id": "house-garden-room-8",
+        "name": "Living room",
+        "kind": "living",
+        "x": 1.8600000000000003,
+        "y": 15.66,
+        "w": 4.1015999999999995,
+        "h": 4.2,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": true
+      },
+      {
+        "id": "house-garden-room-9",
+        "name": "Kitchen and dining",
+        "kind": "wet",
+        "x": 7.1616,
+        "y": 15.66,
+        "w": 5.9784,
+        "h": 4.2,
+        "circulation": false,
+        "stairCore": false,
+        "publicAccess": false
+      }
+    ],
+    "walls": [
+      {
+        "id": "house-garden-wall-0",
+        "vertical": true,
+        "x": 1.8600000000000003,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "house-garden-wall-1",
+        "vertical": true,
+        "x": 1.8600000000000003,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "house-garden-wall-2",
+        "vertical": true,
+        "x": 1.8600000000000003,
+        "y": 7.28,
+        "length": 3.589999999999999
+      },
+      {
+        "id": "house-garden-wall-3",
+        "vertical": true,
+        "x": 1.8600000000000003,
+        "y": 10.87,
+        "length": 3.5900000000000016
+      },
+      {
+        "id": "house-garden-wall-4",
+        "vertical": true,
+        "x": 1.8600000000000003,
+        "y": 14.46,
+        "length": 1.1999999999999993
+      },
+      {
+        "id": "house-garden-wall-5",
+        "vertical": true,
+        "x": 1.8600000000000003,
+        "y": 15.66,
+        "length": 4.199999999999999
+      },
+      {
+        "id": "house-garden-wall-6",
+        "vertical": true,
+        "x": 4.0600000000000005,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "house-garden-wall-7",
+        "vertical": false,
+        "x": 1.86,
+        "y": 2,
+        "length": 2.1999999999999993
+      },
+      {
+        "id": "house-garden-wall-8",
+        "vertical": false,
+        "x": 4.06,
+        "y": 2,
+        "length": 3.1016000000000004
+      },
+      {
+        "id": "house-garden-wall-9",
+        "vertical": false,
+        "x": 1.86,
+        "y": 6.08,
+        "length": 2.1999999999999993
+      },
+      {
+        "id": "house-garden-wall-10",
+        "vertical": false,
+        "x": 4.06,
+        "y": 6.08,
+        "length": 3.1016000000000004
+      },
+      {
+        "id": "house-garden-wall-11",
+        "vertical": true,
+        "x": 7.1616,
+        "y": 2,
+        "length": 4.08
+      },
+      {
+        "id": "house-garden-wall-12",
+        "vertical": true,
+        "x": 7.1616,
+        "y": 6.08,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "house-garden-wall-13",
+        "vertical": true,
+        "x": 7.1616,
+        "y": 7.28,
+        "length": 7.180000000000001
+      },
+      {
+        "id": "house-garden-wall-14",
+        "vertical": true,
+        "x": 7.1616,
+        "y": 15.66,
+        "length": 4.199999999999999
+      },
+      {
+        "id": "house-garden-wall-15",
+        "vertical": false,
+        "x": 1.86,
+        "y": 7.28,
+        "length": 4.1015999999999995
+      },
+      {
+        "id": "house-garden-wall-16",
+        "vertical": false,
+        "x": 5.9616,
+        "y": 7.28,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "house-garden-wall-17",
+        "vertical": true,
+        "x": 5.9616,
+        "y": 7.28,
+        "length": 3.589999999999999
+      },
+      {
+        "id": "house-garden-wall-18",
+        "vertical": true,
+        "x": 5.9616,
+        "y": 10.87,
+        "length": 3.5900000000000016
+      },
+      {
+        "id": "house-garden-wall-19",
+        "vertical": true,
+        "x": 5.9616,
+        "y": 15.66,
+        "length": 4.199999999999999
+      },
+      {
+        "id": "house-garden-wall-20",
+        "vertical": false,
+        "x": 1.86,
+        "y": 14.46,
+        "length": 4.1015999999999995
+      },
+      {
+        "id": "house-garden-wall-21",
+        "vertical": false,
+        "x": 5.9616,
+        "y": 14.46,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "house-garden-wall-22",
+        "vertical": false,
+        "x": 7.1616,
+        "y": 14.46,
+        "length": 5.978400000000001
+      },
+      {
+        "id": "house-garden-wall-23",
+        "vertical": true,
+        "x": 13.14,
+        "y": 14.46,
+        "length": 1.1999999999999993
+      },
+      {
+        "id": "house-garden-wall-24",
+        "vertical": true,
+        "x": 13.14,
+        "y": 15.66,
+        "length": 4.199999999999999
+      },
+      {
+        "id": "house-garden-wall-25",
+        "vertical": false,
+        "x": 1.86,
+        "y": 15.66,
+        "length": 4.1015999999999995
+      },
+      {
+        "id": "house-garden-wall-26",
+        "vertical": false,
+        "x": 5.9616,
+        "y": 15.66,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "house-garden-wall-27",
+        "vertical": false,
+        "x": 7.1616,
+        "y": 15.66,
+        "length": 5.978400000000001
+      },
+      {
+        "id": "house-garden-wall-28",
+        "vertical": false,
+        "x": 1.86,
+        "y": 10.870000000000001,
+        "length": 4.1015999999999995
+      },
+      {
+        "id": "house-garden-wall-29",
+        "vertical": false,
+        "x": 1.86,
+        "y": 19.86,
+        "length": 4.1015999999999995
+      },
+      {
+        "id": "house-garden-wall-30",
+        "vertical": false,
+        "x": 5.9616,
+        "y": 19.86,
+        "length": 1.2000000000000002
+      },
+      {
+        "id": "house-garden-wall-31",
+        "vertical": false,
+        "x": 7.1616,
+        "y": 19.86,
+        "length": 5.978400000000001
+      }
+    ],
+    "openings": [
+      {
+        "id": "house-garden-entry-0",
+        "wallId": "house-garden-wall-30",
+        "offset": 0.10000000000000009,
+        "width": 1,
+        "kind": "door",
+        "entryGenerated": true,
+        "entryRole": "main"
+      },
+      {
+        "id": "house-garden-access-1",
+        "wallId": "house-garden-wall-6",
+        "offset": 3.13,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-2",
+        "wallId": "house-garden-wall-9",
+        "offset": 0.6499999999999997,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-3",
+        "wallId": "house-garden-wall-10",
+        "offset": 1.1007999999999996,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-4",
+        "wallId": "house-garden-wall-14",
+        "offset": 1.6499999999999986,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-5",
+        "wallId": "house-garden-wall-15",
+        "offset": 1.6007999999999998,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-6",
+        "wallId": "house-garden-wall-16",
+        "offset": 0.15000000000000036,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-7",
+        "wallId": "house-garden-wall-17",
+        "offset": 1.3449999999999998,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-8",
+        "wallId": "house-garden-wall-18",
+        "offset": 1.3450000000000006,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-9",
+        "wallId": "house-garden-wall-19",
+        "offset": 1.6499999999999986,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-10",
+        "wallId": "house-garden-wall-20",
+        "offset": 1.6007999999999998,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-11",
+        "wallId": "house-garden-wall-21",
+        "offset": 0.15000000000000036,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-12",
+        "wallId": "house-garden-wall-25",
+        "offset": 1.6007999999999998,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-13",
+        "wallId": "house-garden-wall-26",
+        "offset": 0.15000000000000036,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-access-14",
+        "wallId": "house-garden-wall-27",
+        "offset": 2.539200000000001,
+        "width": 0.9,
+        "kind": "door",
+        "accessGenerated": true
+      },
+      {
+        "id": "house-garden-window-15",
+        "wallId": "house-garden-wall-11",
+        "offset": 1.7400000000000002,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "house-garden-window-16",
+        "wallId": "house-garden-wall-2",
+        "offset": 1.1949999999999994,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "house-garden-window-17",
+        "wallId": "house-garden-wall-3",
+        "offset": 1.1950000000000003,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "house-garden-window-18",
+        "wallId": "house-garden-wall-5",
+        "offset": 1.4999999999999964,
+        "width": 1.2,
+        "kind": "window",
+        "windowGenerated": true
+      },
+      {
+        "id": "house-garden-window-19",
+        "wallId": "house-garden-wall-31",
+        "offset": 2.6891999999999996,
+        "width": 0.6,
+        "kind": "window",
+        "windowGenerated": true
+      }
+    ],
+    "floorLayouts": [
+      {
+        "floorIndex": 1,
+        "rooms": [
+          {
+            "id": "house-garden-room-0",
+            "name": "Stair / circulation reserve",
+            "kind": "service",
+            "x": 1.8600000000000003,
+            "y": 2,
+            "w": 2.2,
+            "h": 4.08,
+            "circulation": true,
+            "stairCore": true,
+            "publicAccess": false,
+            "stairReverse": true
+          },
+          {
+            "id": "house-garden-room-1",
+            "name": "Bath",
+            "kind": "wet",
+            "x": 4.0600000000000005,
+            "y": 2,
+            "w": 3.1015999999999995,
+            "h": 4.08,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "house-garden-room-2",
+            "name": "Rear landing corridor",
+            "kind": "service",
+            "x": 1.8600000000000003,
+            "y": 6.08,
+            "w": 5.3016,
+            "h": 1.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "house-garden-room-3",
+            "name": "Bedroom gallery",
+            "kind": "service",
+            "x": 5.9616,
+            "y": 7.28,
+            "w": 1.2,
+            "h": 7.180000000000001,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "house-garden-room-4",
+            "name": "Front distribution hall",
+            "kind": "service",
+            "x": 1.8600000000000003,
+            "y": 14.46,
+            "w": 11.28,
+            "h": 1.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "house-garden-room-5",
+            "name": "Bedroom 2",
+            "kind": "bed",
+            "x": 1.8600000000000003,
+            "y": 7.28,
+            "w": 4.1015999999999995,
+            "h": 3.5900000000000003,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "house-garden-room-6",
+            "name": "Bedroom 3",
+            "kind": "bed",
+            "x": 1.8600000000000003,
+            "y": 10.870000000000001,
+            "w": 4.1015999999999995,
+            "h": 3.5900000000000003,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "house-garden-room-7",
+            "name": "Entrance lobby",
+            "kind": "service",
+            "x": 5.9616,
+            "y": 15.66,
+            "w": 1.2,
+            "h": 4.2,
+            "circulation": true,
+            "stairCore": false,
+            "publicAccess": false
+          },
+          {
+            "id": "house-garden-room-8",
+            "name": "Family lounge",
+            "kind": "living",
+            "x": 1.8600000000000003,
+            "y": 15.66,
+            "w": 4.1015999999999995,
+            "h": 4.2,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": true
+          },
+          {
+            "id": "house-garden-room-9",
+            "name": "Study and hobby room",
+            "kind": "work",
+            "x": 7.1616,
+            "y": 15.66,
+            "w": 5.9784,
+            "h": 4.2,
+            "circulation": false,
+            "stairCore": false,
+            "publicAccess": false
+          }
+        ],
+        "walls": [
+          {
+            "id": "house-garden-wall-0",
+            "vertical": true,
+            "x": 1.8600000000000003,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "house-garden-wall-1",
+            "vertical": true,
+            "x": 1.8600000000000003,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "house-garden-wall-2",
+            "vertical": true,
+            "x": 1.8600000000000003,
+            "y": 7.28,
+            "length": 3.589999999999999
+          },
+          {
+            "id": "house-garden-wall-3",
+            "vertical": true,
+            "x": 1.8600000000000003,
+            "y": 10.87,
+            "length": 3.5900000000000016
+          },
+          {
+            "id": "house-garden-wall-4",
+            "vertical": true,
+            "x": 1.8600000000000003,
+            "y": 14.46,
+            "length": 1.1999999999999993
+          },
+          {
+            "id": "house-garden-wall-5",
+            "vertical": true,
+            "x": 1.8600000000000003,
+            "y": 15.66,
+            "length": 4.199999999999999
+          },
+          {
+            "id": "house-garden-wall-6",
+            "vertical": true,
+            "x": 4.0600000000000005,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "house-garden-wall-7",
+            "vertical": false,
+            "x": 1.86,
+            "y": 2,
+            "length": 2.1999999999999993
+          },
+          {
+            "id": "house-garden-wall-8",
+            "vertical": false,
+            "x": 4.06,
+            "y": 2,
+            "length": 3.1016000000000004
+          },
+          {
+            "id": "house-garden-wall-9",
+            "vertical": false,
+            "x": 1.86,
+            "y": 6.08,
+            "length": 2.1999999999999993
+          },
+          {
+            "id": "house-garden-wall-10",
+            "vertical": false,
+            "x": 4.06,
+            "y": 6.08,
+            "length": 3.1016000000000004
+          },
+          {
+            "id": "house-garden-wall-11",
+            "vertical": true,
+            "x": 7.1616,
+            "y": 2,
+            "length": 4.08
+          },
+          {
+            "id": "house-garden-wall-12",
+            "vertical": true,
+            "x": 7.1616,
+            "y": 6.08,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "house-garden-wall-13",
+            "vertical": true,
+            "x": 7.1616,
+            "y": 7.28,
+            "length": 7.180000000000001
+          },
+          {
+            "id": "house-garden-wall-14",
+            "vertical": true,
+            "x": 7.1616,
+            "y": 15.66,
+            "length": 4.199999999999999
+          },
+          {
+            "id": "house-garden-wall-15",
+            "vertical": false,
+            "x": 1.86,
+            "y": 7.28,
+            "length": 4.1015999999999995
+          },
+          {
+            "id": "house-garden-wall-16",
+            "vertical": false,
+            "x": 5.9616,
+            "y": 7.28,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "house-garden-wall-17",
+            "vertical": true,
+            "x": 5.9616,
+            "y": 7.28,
+            "length": 3.589999999999999
+          },
+          {
+            "id": "house-garden-wall-18",
+            "vertical": true,
+            "x": 5.9616,
+            "y": 10.87,
+            "length": 3.5900000000000016
+          },
+          {
+            "id": "house-garden-wall-19",
+            "vertical": true,
+            "x": 5.9616,
+            "y": 15.66,
+            "length": 4.199999999999999
+          },
+          {
+            "id": "house-garden-wall-20",
+            "vertical": false,
+            "x": 1.86,
+            "y": 14.46,
+            "length": 4.1015999999999995
+          },
+          {
+            "id": "house-garden-wall-21",
+            "vertical": false,
+            "x": 5.9616,
+            "y": 14.46,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "house-garden-wall-22",
+            "vertical": false,
+            "x": 7.1616,
+            "y": 14.46,
+            "length": 5.978400000000001
+          },
+          {
+            "id": "house-garden-wall-23",
+            "vertical": true,
+            "x": 13.14,
+            "y": 14.46,
+            "length": 1.1999999999999993
+          },
+          {
+            "id": "house-garden-wall-24",
+            "vertical": true,
+            "x": 13.14,
+            "y": 15.66,
+            "length": 4.199999999999999
+          },
+          {
+            "id": "house-garden-wall-25",
+            "vertical": false,
+            "x": 1.86,
+            "y": 15.66,
+            "length": 4.1015999999999995
+          },
+          {
+            "id": "house-garden-wall-26",
+            "vertical": false,
+            "x": 5.9616,
+            "y": 15.66,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "house-garden-wall-27",
+            "vertical": false,
+            "x": 7.1616,
+            "y": 15.66,
+            "length": 5.978400000000001
+          },
+          {
+            "id": "house-garden-wall-28",
+            "vertical": false,
+            "x": 1.86,
+            "y": 10.870000000000001,
+            "length": 4.1015999999999995
+          },
+          {
+            "id": "house-garden-wall-29",
+            "vertical": false,
+            "x": 1.86,
+            "y": 19.86,
+            "length": 4.1015999999999995
+          },
+          {
+            "id": "house-garden-wall-30",
+            "vertical": false,
+            "x": 5.9616,
+            "y": 19.86,
+            "length": 1.2000000000000002
+          },
+          {
+            "id": "house-garden-wall-31",
+            "vertical": false,
+            "x": 7.1616,
+            "y": 19.86,
+            "length": 5.978400000000001
+          }
+        ],
+        "openings": [
+          {
+            "id": "house-garden-entry-0",
+            "wallId": "house-garden-wall-30",
+            "offset": 0.10000000000000009,
+            "width": 1,
+            "kind": "door",
+            "entryGenerated": true,
+            "entryRole": "main"
+          },
+          {
+            "id": "house-garden-access-1",
+            "wallId": "house-garden-wall-6",
+            "offset": 3.13,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-2",
+            "wallId": "house-garden-wall-9",
+            "offset": 0.6499999999999997,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-3",
+            "wallId": "house-garden-wall-10",
+            "offset": 1.1007999999999996,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-4",
+            "wallId": "house-garden-wall-14",
+            "offset": 1.6499999999999986,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-5",
+            "wallId": "house-garden-wall-15",
+            "offset": 1.6007999999999998,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-6",
+            "wallId": "house-garden-wall-16",
+            "offset": 0.15000000000000036,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-7",
+            "wallId": "house-garden-wall-17",
+            "offset": 1.3449999999999998,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-8",
+            "wallId": "house-garden-wall-18",
+            "offset": 1.3450000000000006,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-9",
+            "wallId": "house-garden-wall-19",
+            "offset": 1.6499999999999986,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-10",
+            "wallId": "house-garden-wall-20",
+            "offset": 1.6007999999999998,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-11",
+            "wallId": "house-garden-wall-21",
+            "offset": 0.15000000000000036,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-12",
+            "wallId": "house-garden-wall-25",
+            "offset": 1.6007999999999998,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-13",
+            "wallId": "house-garden-wall-26",
+            "offset": 0.15000000000000036,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-access-14",
+            "wallId": "house-garden-wall-27",
+            "offset": 2.539200000000001,
+            "width": 0.9,
+            "kind": "door",
+            "accessGenerated": true
+          },
+          {
+            "id": "house-garden-window-15",
+            "wallId": "house-garden-wall-11",
+            "offset": 1.7400000000000002,
+            "width": 0.6,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "house-garden-window-16",
+            "wallId": "house-garden-wall-2",
+            "offset": 1.1949999999999994,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "house-garden-window-17",
+            "wallId": "house-garden-wall-3",
+            "offset": 1.1950000000000003,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "house-garden-window-18",
+            "wallId": "house-garden-wall-5",
+            "offset": 1.4999999999999964,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          },
+          {
+            "id": "house-garden-window-19",
+            "wallId": "house-garden-wall-31",
+            "offset": 2.3892000000000007,
+            "width": 1.2,
+            "kind": "window",
+            "windowGenerated": true
+          }
+        ]
+      }
+    ]
+  },
+  "derived": {
+    "area": 126.97,
+    "total": 253.94,
+    "coverage": 35.27,
+    "far": 0.71,
+    "people": 11,
+    "wet": 3,
+    "water": 1485,
+    "load": 11.43,
+    "cooling": 8.46,
+    "base": 6094556.928,
+    "cost": 6704012.62,
+    "costs": [
+      {
+        "label": "Civil & structure",
+        "value": 3169169.6
+      },
+      {
+        "label": "Finishes",
+        "value": 1340802.52
+      },
+      {
+        "label": "Electrical allowance",
+        "value": 548510.12
+      },
+      {
+        "label": "Plumbing allowance",
+        "value": 426618.98
+      },
+      {
+        "label": "Mechanical allowance",
+        "value": 365673.42
+      },
+      {
+        "label": "Fire provision allowance",
+        "value": 243782.28
+      }
+    ],
+    "schedule": [
+      {
+        "label": "Site preparation",
+        "start": 0,
+        "duration": 2
+      },
+      {
+        "label": "Foundation",
+        "start": 2,
+        "duration": 4
+      },
+      {
+        "label": "Structure",
+        "start": 6,
+        "duration": 6
+      },
+      {
+        "label": "Envelope & services",
+        "start": 12,
+        "duration": 4
+      },
+      {
+        "label": "Finishes & commissioning",
+        "start": 16,
+        "duration": 4
+      }
+    ],
+    "weeks": 20,
+    "wallLength": 218.45,
+    "openingArea": 67.26
+  },
+  "checks": [
+    {
+      "label": "Geometry integrity",
+      "status": "pass",
+      "detail": "No room overlap or envelope/opening violations in the supported geometry checks."
+    },
+    {
+      "label": "Assumed setbacks",
+      "status": "unverified",
+      "detail": "Front 3 m, rear 2 m, sides 1.5 m are user assumptions, not verified legal minima."
+    },
+    {
+      "label": "Land use & SJDA compatibility",
+      "status": "unverified",
+      "detail": "Parcel identity and applicable land-use status have not been verified.",
+      "source": "https://www.sjda.org/Lucc"
+    },
+    {
+      "label": "SMC jurisdiction & building rules",
+      "status": "unverified",
+      "detail": "Coordinates are user supplied. Current applicable FAR, coverage, height, parking and access rules require verification.",
+      "source": "https://www.siligurismc.in/building-department.php"
+    },
+    {
+      "label": "Structural safety",
+      "status": "unverified",
+      "detail": "Concept grid only. No soil data, seismic analysis, member design or stability certification."
+    },
+    {
+      "label": "Fire & accessibility",
+      "status": "unverified",
+      "detail": "Schematic paths only. Exit widths, travel distance, accessibility and occupancy classification require professional review."
+    },
+    {
+      "label": "Room connectivity & stair design",
+      "status": "unverified",
+      "detail": "Concept stair fits: two 1 m flights, 18 risers over an assumed 3.2 m storey, 260 mm treads and 1 m landings. Floor alignment, room access, headroom, guarding and escape require review."
+    },
+    {
+      "label": "Commercial feasibility",
+      "status": "unverified",
+      "detail": "Requirements, local rates, services and construction productivity are illustrative and unreviewed."
+    }
+  ]
+}

@@ -19,19 +19,30 @@
     "db:migrate": "node --env-file-if-exists=.env scripts/database.ts --migrate",
     "test:database": "node scripts/test-database.mjs",
     "test:project-intent": "node --env-file-if-exists=.env scripts/smoke-project-intent.ts",
-    "test:workspace": "node scripts/check-workspace-ui.mjs"
+    "test:workspace": "node scripts/check-workspace-ui.mjs",
+    "test:exports": "node scripts/check-exports-browser.mjs",
+    "test:home:browser": "node scripts/check-homepage-browser.mjs",
+    "test:siliguri:ai": "node --env-file-if-exists=.env scripts/check-siliguri-ai.ts",
+    "test:finished:browser": "node scripts/check-finished-browser.mjs",
+    "test:delivery:browser": "node scripts/check-delivery-browser.mjs",
+    "test:demo:browser": "node scripts/check-product-demo-browser.mjs"
   },
   "dependencies": {
+    "fflate": "0.8.2",
+    "pdf-lib": "1.17.1",
     "pg": "8.23.1",
     "react": "19.2.3",
     "react-dom": "19.2.3",
+    "three": "0.188.0",
     "zod": "3.25.76"
   },
   "devDependencies": {
     "@types/node": "22.20.3",
     "@types/pg": "8.23.1",
     "@types/react": "19.2.18",
+    "@types/three": "0.188.0",
     "@vitejs/plugin-react": "4.7.0",
+    "dxf-parser": "1.1.2",
     "typescript": "6.0.3",
     "vite": "5.4.21"
   }

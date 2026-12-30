@@ -22,11 +22,11 @@ const result=await build({stdin:{resolveDir:root,loader:'tsx',contents:`
  assert.ok(html.includes('aria-label="Main navigation"'));
  assert.ok(html.includes('aria-label="Example building use"'));
  assert.ok(html.includes('aria-pressed="true"'));
- assert.ok(html.includes('Projects save in your browser.'));
+ assert.ok(html.includes('Sign in to save your project.'));
  assert.ok(html.includes('shared with the design assistant to prepare your suggestion'));
  assert.ok(!/(?:^|[^a-z])(?:groq|unverified|API key|harness|schema)(?:$|[^a-z])/i.test(html.replace(/<[^>]*>/g,'')));
- assert.ok(html.includes('Courtyard house'));
- assert.ok(html.includes('8 alternatives on the example plot'));
+ assert.ok(html.includes('Courtyard family home'));
+ assert.ok(html.includes(generate(defaults).length+' alternatives on the example plot'));
  assert.ok(!html.includes('NaN'));assert.ok(!html.includes('Infinity'));
  let diagrams=0;
  for(const use of buildingTypes){const brief={...defaults,use};for(const proposal of generate(brief))for(const view of ['2d','3d']){
