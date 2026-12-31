@@ -1,11 +1,11 @@
-import {useId} from 'react';
+import {memo,useId} from 'react';
 import type {CSSProperties} from 'react';
 import type {ProductDemoData} from './productDemoModel';
 import type {MepSystem} from './mepSchema';
 import {mepStyle} from './mepSchema';
 import {routeFloorSegments} from './mepDisplay';
 import {stairFor,stairSymbol} from './stairs';
-export default function ProductDemoPlan({data,floorIndex,selectedId,onSelect,services,plotOnly=false}:{data:ProductDemoData;floorIndex:number;selectedId:string;onSelect:(name:string)=>void;services?:MepSystem;plotOnly?:boolean}){
+export default memo(function ProductDemoPlan({data,floorIndex,selectedId,onSelect,services,plotOnly=false}:{data:ProductDemoData;floorIndex:number;selectedId:string;onSelect:(name:string)=>void;services?:MepSystem;plotOnly?:boolean}){
  const pattern=useId().replace(/:/g,''),b=data.model.brief,p=data.drawings[floorIndex],f=data.design.floors[floorIndex],point=(x:number,y:number)=>({x:y,y:b.width-x}),stair=stairFor(p),symbol=stair?stairSymbol(stair,floorIndex,b.floors):null;
  const palette={living:'#e0e8d4',bed:'#e9ddca',wet:'#d7e4e4',service:'#e6e5da',work:'#dfe7d7'};
  return <svg className="product-demo-plan" viewBox={`-1.6 -1.3 ${b.depth+3.2} ${b.width+2.6}`} role="group" aria-label={plotOnly?'Example plot dimensions':'Interactive example floor plan'}>
@@ -20,4 +20,4 @@ export default function ProductDemoPlan({data,floorIndex,selectedId,onSelect,ser
    {services&&<g className="product-demo-services" fill="none" stroke={mepStyle[services].color} strokeWidth=".075" strokeLinecap="round">{routeFloorSegments(data.layout,f.elevation).filter(s=>s.route.system===services).map((s,i)=>{const a=point(s.a.x,s.a.y),b=point(s.b.x,s.b.y);return <path key={s.route.id+':'+i} d={`M ${a.x} ${a.y} L ${b.x} ${b.y}`} pathLength="1" style={{'--route-order':i} as CSSProperties}/>;})}</g>}
   </>}
  </svg>;
-}
+});

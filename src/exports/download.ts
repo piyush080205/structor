@@ -1,4 +1,3 @@
-import { PDFDocument } from 'pdf-lib';
 import { exportData, safeName, type ExportInput } from './data.ts';
 import { drawingSheets, estimateSheets } from './sheets.ts';
 export type ExportFormat='drawings-pdf'|'dxf'|'estimate-xlsx'|'estimate-pdf'|'png'|'json';
@@ -12,6 +11,7 @@ export async function rasterSheet(svg:string,dpi=200){
  }finally{URL.revokeObjectURL(url);canvas.width=0;canvas.height=0;}
 }
 export async function sheetsPdf(sheets:string[],title:string){
+ const {PDFDocument}=await import('pdf-lib');
  const doc=await PDFDocument.create();doc.setTitle(title);doc.setCreator('Structor');doc.setSubject('Concept drawings and indicative estimates; not for sanction or construction.');
  for(const svg of sheets){const png=await rasterSheet(svg,300),image=await doc.embedPng(await png.arrayBuffer());const page=doc.addPage([420/25.4*72,297/25.4*72]);page.drawImage(image,{x:0,y:0,width:page.getWidth(),height:page.getHeight()});}
  return new Blob([new Uint8Array(await doc.save()).buffer],{type:'application/pdf'});

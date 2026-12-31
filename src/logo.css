@@ -1,0 +1,22 @@
+.structor-logo.structor-logo {
+  display: inline-flex;
+  position: relative;
+  width: 180px;
+  height: 36px;
+  overflow: hidden;
+  flex-shrink: 0;
+  mix-blend-mode: multiply;
+}
+
+.structor-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 49%;
+  transform: scale(1.3);
+}
+
+@media (max-width: 720px) {
+  .structor-logo.structor-logo { width: 145px; height: 30px; }
+}

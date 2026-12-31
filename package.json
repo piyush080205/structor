@@ -25,7 +25,8 @@
     "test:siliguri:ai": "node --env-file-if-exists=.env scripts/check-siliguri-ai.ts",
     "test:finished:browser": "node scripts/check-finished-browser.mjs",
     "test:delivery:browser": "node scripts/check-delivery-browser.mjs",
-    "test:demo:browser": "node scripts/check-product-demo-browser.mjs"
+    "test:demo:browser": "node scripts/check-product-demo-browser.mjs",
+    "test:routes:browser": "node scripts/check-routes-browser.mjs"
   },
   "dependencies": {
     "fflate": "0.8.2",

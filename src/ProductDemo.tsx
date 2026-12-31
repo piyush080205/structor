@@ -1,4 +1,4 @@
-import {lazy,Suspense,useEffect,useMemo,useRef,useState} from 'react';
+import {lazy,Suspense,useCallback,useEffect,useMemo,useRef,useState} from 'react';
 import {demoChapters,demoChapterStart,demoDuration,demoMoment,createProductDemo} from './productDemoModel';
 import ProductDemoPlan from './ProductDemoPlan';
 import type {AppearanceSettings} from './appearanceSchema';
@@ -11,7 +11,8 @@ export default function ProductDemo({paused,reduced,onRequestPlay}:{paused:boole
  useEffect(()=>{const observer=new IntersectionObserver(([entry])=>setVisible(entry.isIntersecting),{threshold:.18});observer.observe(root.current!);const change=()=>setForeground(!document.hidden);document.addEventListener('visibilitychange',change);change();return()=>{observer.disconnect();document.removeEventListener('visibilitychange',change);};},[]);
  useEffect(()=>{if(!playing)return;let frame=0,last=0;const tick=(now:number)=>{const dt=last?Math.min((now-last)/1000,.1):0;last=now;setTime(t=>Math.min(demoDuration,t+dt));frame=requestAnimationFrame(tick);};frame=requestAnimationFrame(tick);return()=>cancelAnimationFrame(frame);},[playing]);
  const pause=()=>setRunning(false),go=(index:number)=>{pause();setTime(demoChapterStart(index));setInside(null);},toggle=()=>{if(playing){pause();return;}if(time>=demoDuration)setTime(0);setRunning(true);onRequestPlay();},chooseFloor=(value:number)=>{pause();setFloor(value);setSelection('');};
- const stage=(chapter.id==='exterior'||chapter.id==='interior')?<Suspense fallback={<div className="product-demo-loading" role="status">Opening the 3D preview…</div>}><ProductDemoScene data={data} kind={chapter.id} floorIndex={floor} roomView={roomView} palette={palette} evening={evening} progress={moment.progress} playing={playing} onInteract={pause}/></Suspense>:<ProductDemoPlan data={data} floorIndex={floor} selectedId={room?.id??''} onSelect={name=>{pause();setSelection(name);}} services={chapter.id==='services'?system:undefined} plotOnly={chapter.id==='brief'}/>;
+ const selectRoom=useCallback((name:string)=>{setRunning(false);setSelection(name);},[]);
+ const stage=(chapter.id==='exterior'||chapter.id==='interior')?<Suspense fallback={<div className="product-demo-loading" role="status">Opening the 3D preview…</div>}><ProductDemoScene data={data} kind={chapter.id} floorIndex={floor} roomView={roomView} palette={palette} evening={evening} progress={moment.progress} playing={playing} onInteract={pause}/></Suspense>:<ProductDemoPlan data={data} floorIndex={floor} selectedId={room?.id??''} onSelect={selectRoom} services={chapter.id==='services'?system:undefined} plotOnly={chapter.id==='brief'}/>;
  return <section ref={root} className="product-demo home-container" id="product-demo" aria-labelledby="demo-heading" data-chapter={chapter.id} data-playing={playing} data-time={time.toFixed(2)}>
   <div className="product-demo-heading"><div><span className="home-eyebrow">LESS GUESSWORK. MORE POSSIBILITY.</span><h2 id="demo-heading">An idea, brought <em>to life.</em></h2></div><p>A little tour. A lot to explore.<br/>Follow along, or make it your own.</p></div>
   <div className="product-demo-shell">

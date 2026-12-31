@@ -1,3 +1,4 @@
+import Logo from '../Logo';
 import EngineeringWorkbench from './EngineeringWorkbench';
 import {interiorGeometry,defaultInteriors} from '../interior';
 import {currentMepSizing} from '../engineering/services';
@@ -42,7 +43,7 @@ function BriefDialog({saved,floorId,selected,onClose,propose}:{saved:SavedProjec
  useEffect(()=>{const dialog=ref.current!;dialog.showModal();return()=>dialog.close();},[]);
  return <dialog ref={ref} className="workspace-brief-dialog" onCancel={onClose} onClick={e=>{if(e.target===e.currentTarget)onClose();}}><div className="workspace-dialog-heading"><div><span className="workspace-kicker">PROJECT SETTINGS</span><h2>Brief & requirements</h2></div><button className="workspace-icon-button" onClick={onClose} aria-label="Close project brief" autoFocus><X size={19}/></button></div><div className="workspace-dialog-body"><ProjectBriefEditor key={saved.revisionId} model={saved.model} floorId={floorId} selectedIds={selected} propose={propose} expanded/></div></dialog>;
 }
-function Brand(){return <a className="workspace-brand" href="#/" aria-label="Structor home"><span><Building2 size={20}/></span>Structor<span className="workspace-brand-dot">.</span></a>;}
+function Brand(){return <Logo className="workspace-brand"/>;}
 
 export default function WorkspaceShell(){
  const [booting,setBooting]=useState(true),[signedIn,setSignedIn]=useState(false),[password,setPassword]=useState(''),[busy,setBusy]=useState(false),[error,setError]=useState(''),[connectionLost,setConnectionLost]=useState(false),[notice,setNotice]=useState('');
