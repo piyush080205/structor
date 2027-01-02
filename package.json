@@ -30,10 +30,12 @@
   },
   "dependencies": {
     "fflate": "0.8.2",
+    "jspdf": "4.2.1",
     "pdf-lib": "1.17.1",
     "pg": "8.23.1",
     "react": "19.2.3",
     "react-dom": "19.2.3",
+    "svg2pdf.js": "2.10.0",
     "three": "0.188.0",
     "zod": "3.25.76"
   },

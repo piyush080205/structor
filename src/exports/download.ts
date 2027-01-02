@@ -1,6 +1,6 @@
 import { exportData, safeName, type ExportInput } from './data.ts';
 import { drawingSheets, estimateSheets } from './sheets.ts';
-export type ExportFormat='drawings-pdf'|'dxf'|'estimate-xlsx'|'estimate-pdf'|'png'|'json';
+export type ExportFormat='all-pdf'|'all-zip'|'drawings-pdf'|'dxf'|'estimate-xlsx'|'estimate-pdf'|'png'|'json';
 export function saveBlob(blob:Blob,name:string){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
 export async function rasterSheet(svg:string,dpi=200){
  const width=Math.round(420/25.4*dpi),height=Math.round(297/25.4*dpi),canvas=document.createElement('canvas');canvas.width=width;canvas.height=height;
@@ -13,11 +13,18 @@ export async function rasterSheet(svg:string,dpi=200){
 export async function sheetsPdf(sheets:string[],title:string){
  const {PDFDocument}=await import('pdf-lib');
  const doc=await PDFDocument.create();doc.setTitle(title);doc.setCreator('Structor');doc.setSubject('Concept drawings and indicative estimates; not for sanction or construction.');
- for(const svg of sheets){const png=await rasterSheet(svg,300),image=await doc.embedPng(await png.arrayBuffer());const page=doc.addPage([420/25.4*72,297/25.4*72]);page.drawImage(image,{x:0,y:0,width:page.getWidth(),height:page.getHeight()});}
+ const {appendSheet}=await import('./vector.ts');
+ for(const svg of sheets)await appendSheet(doc,svg);
  return new Blob([new Uint8Array(await doc.save()).buffer],{type:'application/pdf'});
 }
 export async function downloadExport(format:ExportFormat,input:ExportInput){
  const data=exportData(input),name=safeName(data.model.brief.name)+'-'+safeName(data.design.title)+'-'+safeName(input.revisionId.slice(0,8));
+ if(format==='all-pdf'||format==='all-zip'){
+  const {drawingPackage}=await import('./drawingPackage.ts');
+  const zip=format==='all-zip';
+  saveBlob(await drawingPackage(input,zip),name+'-all-drawings.'+(zip?'zip':'pdf'));
+  return;
+ }
  if(format==='json'){saveBlob(new Blob([JSON.stringify(input.model,null,2)],{type:'application/json'}),name+'-backup.json');return;}
  if(format==='dxf'){const{drawingDxf}=await import('./dxf.ts');saveBlob(new Blob([drawingDxf(input)],{type:'application/dxf'}),name+'.dxf');return;}
  if(format==='estimate-xlsx'){const{estimateWorkbook}=await import('./excel.ts');saveBlob(new Blob([new Uint8Array(await estimateWorkbook(input)).buffer],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}),name+'-estimate.xlsx');return;}

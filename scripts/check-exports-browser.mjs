@@ -4,14 +4,16 @@ import { spawn } from 'node:child_process';
 import { mkdtemp, readFile, writeFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { pathToFileURL, fileURLToPath } from 'node:url';
+import { createServer } from 'node:http';
+import { fileURLToPath } from 'node:url';
 const root=fileURLToPath(new URL('..',import.meta.url)),temp=await mkdtemp(join(tmpdir(),'structor-export-browser-'));
-const chrome=process.env.CHROME_BINARY??'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-let child,ws;const pending=new Map();let sequence=0;
+const chrome=process.env.CHROME_BINARY??(process.platform==='linux'?'chromium':'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome');
+let child,ws,server;const pending=new Map();let sequence=0;
 try{
  const bundle=await build({stdin:{resolveDir:root,loader:'ts',contents:`
  import {defaults} from './src/model.ts';import{generate}from './src/engine.ts';import{importLegacy}from './src/buildingModel.ts';
  import{downloadExport}from './src/exports/download.ts';import{PDFDocument}from 'pdf-lib';
+ import {unzipSync} from 'fflate';
  import{designSignature}from './src/professional.ts';
  import{generateMep}from './src/mep.ts';
  import React,{useState} from 'react';import{createRoot}from'react-dom/client';import{flushSync}from'react-dom';import ProjectDelivery from './src/workspace/ProjectDelivery.tsx';
@@ -32,6 +34,21 @@ try{
  }
 
 
+ const singleBrief={...defaults,floors:1};
+ const single=importLegacy({version:1,brief:singleBrief,proposals:[generate(singleBrief)[0]],selected:0});
+ const singleDesign=single.designs[0];
+ for(const format of ['all-pdf','all-zip']){
+  await downloadExport(format,{model:single,designId:singleDesign.id,floorId:singleDesign.floors[0].id,revisionId:'single-floor'});
+  const file=files.at(-1),bytes=new Uint8Array(await file.blob.arrayBuffer());
+  const zip=format==='all-zip',docs=zip?Object.values(unzipSync(bytes)):[bytes];
+  assert(docs.length===(zip?16:1),'Wrong number of output files');
+  for(const data of docs){
+   const pdf=await PDFDocument.load(data);
+   assert(pdf.getPageCount()===(zip?1:16),'Wrong sheet count');
+   for(const page of pdf.getPages())assert(Math.abs(page.getWidth()-420/25.4*72)<.01&&Math.abs(page.getHeight()-297/25.4*72)<.01,'Expected A3 landscape');
+  }
+  results.push({format,bytes:bytes.length,name:file.name});
+ }
  const routed=structuredClone(model);routed.mepLayouts=[generateMep(routed,design.id)];const routedInput={...input,model:routed,includeMep:true};
  for(const format of ['drawings-pdf','png','dxf','estimate-xlsx']){await downloadExport(format,routedInput);const file=files.at(-1),bytes=new Uint8Array(await file.blob.arrayBuffer());assert(bytes.length>100,'Empty MEP export');if(format==='drawings-pdf'){const pdf=await PDFDocument.load(bytes);assert(pdf.getPageCount()===4,'Saved MEP must append a sheet for each floor');}if(format==='png'){assert(file.name.includes('-MEP.png'),'MEP image must be named distinctly');const image=await createImageBitmap(file.blob);assert(image.width===Math.round(420/25.4*200),'MEP PNG not high resolution');image.close();}if(format==='dxf')assert((await file.blob.text()).includes('MEP_ELECTRICAL'),'Saved MEP CAD layers missing');if(format==='estimate-xlsx')assert(bytes[0]===80&&bytes[1]===75,'Invalid MEP workbook');results.push({format:'mep-'+format,bytes:bytes.length,name:file.name});}
 
@@ -60,14 +77,20 @@ try{
  await writeFile(join(temp,'index.html'),`<!doctype html><meta charset="utf-8"><style>${css} #result{display:none}</style><pre id="result"></pre><script>${bundle.outputFiles[0].text.replace(/<\/script/gi,'<\\/script')}</script>`);
  child=spawn(chrome,['--headless','--disable-background-networking','--disable-extensions','--no-first-run','--no-default-browser-check','--remote-debugging-port=0',`--user-data-dir=${join(temp,'profile')}`,'about:blank'],{stdio:'ignore'});
  child.on('error',error=>console.error(error.message));
- let port;const deadline=Date.now()+90000;
+ let port;const deadline=Date.now()+180000;
  while(Date.now()<deadline){try{port=(await readFile(join(temp,'profile','DevToolsActivePort'),'utf8')).split('\n')[0];break;}catch{await new Promise(r=>setTimeout(r,100));}}
  if(!port)throw new Error('Could not start isolated Chrome. Set CHROME_BINARY to a Chromium executable.');
  const targets=await(await fetch(`http://127.0.0.1:${port}/json/list`)).json(),target=targets.find(t=>t.type==='page');
  ws=new WebSocket(target.webSocketDebuggerUrl);await new Promise((resolve,reject)=>{ws.onopen=resolve;ws.onerror=reject;});
  ws.onmessage=event=>{const msg=JSON.parse(event.data);if(msg.id){const handler=pending.get(msg.id);pending.delete(msg.id);if(msg.error)handler?.reject(new Error(msg.error.message));else handler?.resolve(msg.result);}};
  const send=(method,params={})=>new Promise((resolve,reject)=>{const id=++sequence;pending.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}));});
- await send('Page.navigate',{url:pathToFileURL(join(temp,'index.html')).href});
+ const html=await readFile(join(temp,'index.html'));
+ server=createServer((req,res)=>{
+  if(req.url!=='/'){res.writeHead(404);res.end();return;}
+  res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});res.end(html);
+ });
+ await new Promise((resolve,reject)=>server.once('error',reject).listen(0,'127.0.0.1',resolve));
+ await send('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+'/'});
  let result;
  while(Date.now()<deadline){try{const response=await send('Runtime.evaluate',{expression:"document.getElementById('result')?.textContent",returnByValue:true});if(response.result?.value){result=JSON.parse(response.result.value);break;}}catch{}await new Promise(r=>setTimeout(r,300));}
  if(!result?.passed)throw new Error(result?.error??'Export checks timed out.');
@@ -75,4 +98,4 @@ try{
  const mobile=await send('Runtime.evaluate',{expression:'document.documentElement.scrollWidth<=window.innerWidth+2',returnByValue:true});if(!mobile.result?.value)throw new Error('Guided approval screen overflows the mobile viewport.');
  if(process.env.EXPORT_UI_SCREENSHOT){await send('Emulation.setDeviceMetricsOverride',{width:1440,height:1100,deviceScaleFactor:1,mobile:false});const screenshot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true});await writeFile(process.env.EXPORT_UI_SCREENSHOT,Buffer.from(screenshot.data,'base64'));}
  console.log('Browser export and guided workflow checks passed:',result.results.map(r=>`${r.format} (${r.bytes} bytes)`).join(', '));
-}finally{ws?.close();if(child&&child.exitCode===null){child.kill('SIGTERM');await new Promise(r=>{const timer=setTimeout(r,3000);child.once('exit',()=>{clearTimeout(timer);r();});});}await rm(temp,{recursive:true,force:true,maxRetries:3,retryDelay:100});}
+}finally{server?.close();ws?.close();if(child&&child.exitCode===null){child.kill('SIGTERM');await new Promise(r=>{const timer=setTimeout(r,3000);child.once('exit',()=>{clearTimeout(timer);r();});});}await rm(temp,{recursive:true,force:true,maxRetries:3,retryDelay:100});}

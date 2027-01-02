@@ -19,6 +19,16 @@ The public homepage includes an interactive product tour and sample designs. The
 
 These are concept and professional-review tools. Outputs do not establish code compliance, structural safety, construction readiness or authority approval. Engineering inputs, site facts and applicable requirements need verification by the responsible professionals.
 
+## Export a complete A3 drawing set
+
+Open a saved design in **My plan** and select **Generate All Drawings (PDF)** for one A3 landscape page per drawing or schedule. Under **More exports**, choose **Individual A3 sheets (ZIP)** for separate, numbered PDFs or **Floor plans (PDF)** for the original plan export. Print at 100% to preserve marked scales.
+
+The A3 issue set starts with a numbered register. Each detailed plan uses millimetre dimension chains, room sizes in metres, proposed door swings, window symbols and opening marks that correspond to the schedule and DXF. The set includes a roof outline and two referenced cuts. Longer schedules and multiple storeys add pages automatically. Saved service layouts produce coordinated and discipline sheets. Current structural calculations add footing and reinforcement studies.
+
+Paper dimensions are 420 × 297 mm. Vector PDF output preserves selectable text for supported fonts. Sheets with unsupported characters use a browser-rendered image to preserve the original script. Wall thickness uses the submission control or an illustrative 150 mm default. Verify handing, drainage, survey data, member sizes, section levels and professional sign-off independently.
+
+The frame sheet uses the current saved grid when available. Otherwise it shows an automatic concept using 300 mm square trial columns, or explains why no grid could be generated. Stale calculations are excluded. Check placement conflicts, engineering assumptions and site information before professional review.
+
 ## Run locally
 
 ### Requirements
